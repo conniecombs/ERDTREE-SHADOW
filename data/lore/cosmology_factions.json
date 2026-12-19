@@ -1,0 +1,2283 @@
+{
+  "outer_gods_and_divine_forces": [
+    {
+      "id": "one_great",
+      "name": "The One Great",
+      "dlc": "Both",
+      "domain": "Primordial Cosmic Singularity Prior to Individuation, Birth, and Soul",
+      "champions_and_vassals": [
+        "None directly (Invoked retrospectively by the Three Fingers / Hyetta and paralleled astrophysically by Count Ymir)"
+      ],
+      "sacred_relics": [
+        "Frenzied Flame Seal",
+        "High Priest Hat"
+      ],
+      "deep_lore": "The One Great (*Ōinaru Hitotsu*) is not an active anthropomorphic deity competing for worship in the Lands Between, but the primordial, undifferentiated totality out of which the entire universe ruptured at the dawn of time. Revealed verbatim by Hyetta when divining the burned words of the Three Fingers beneath Leyndell ('All that there is came from the One Great. Then came fractures, and births, and souls'), this cosmological baseline is independently corroborated in Shadow of the Erdtree by High Priest Count Ymir's glintstone astronomy ('Long ago, we began as stardust, born of a great rupture far across the skies').\n\nEvery philosophical conflict in Elden Ring ultimately revolves around whether the fracturing of the One Great was a sublime gift or an unforgivable tragedy. To the Greater Will, Metyr, the Astrologers, and Melina, differentiation into distinct lives, stars, and births makes beauty, agency, and Order possible. To the Frenzied Flame, every sin, curse, and torment sprang from that cosmic division—demanding that everything borrowed from the One Great be melted back into one undifferentiated furnace.",
+      "citations": [
+        {
+          "type": "dialogue",
+          "source": "Hyetta",
+          "quote": "All that there is came from the One Great. Then came fractures, and births, and souls."
+        },
+        {
+          "type": "dialogue",
+          "source": "Count Ymir",
+          "quote": "Long ago, we began as stardust, born of a great rupture far across the skies. We, too, are children of the Greater Will."
+        }
+      ]
+    },
+    {
+      "id": "greater_will",
+      "name": "The Greater Will",
+      "dlc": "Both",
+      "domain": "Cosmic Order, Causation, Metaphysical Law, and the Lightless Abyss Beyond the Microcosm",
+      "champions_and_vassals": [
+        "Metyr, Mother of Fingers (First Shooting Star)",
+        "Elden Beast (Incarnation of Order / Elden Ring)",
+        "The Two Fingers",
+        "Queen Marika the Eternal & Radagon of the Golden Order",
+        "Dragonlord Placidusax & His Fled Prehistoric God"
+      ],
+      "sacred_relics": [
+        "Elden Ring",
+        "Staff of the Great Beyond",
+        "Sacred Relic Sword",
+        "Elden Stars",
+        "Coded Sword",
+        "Cipher Pata"
+      ],
+      "deep_lore": "Long misunderstood within Leyndell's orthodox catechism as an ever-watchful golden deity micromanaging daily affairs through the Two Fingers, the Greater Will (*Ōinaru Ishi*) is revealed across Base Game and Shadow of the Erdtree to be an immense, distant cosmic prime mover—symbolized on Count Ymir's High Priest Hat by a 'lightless abyss' surrounded by orbital rings rather than Erdtree gold. Rather than favouring one single species or tree, the Greater Will seeded structured Order across deep space, dispatching two historic shooting stars to the Lands Between: first its gleaming daughter Metyr, Mother of Fingers, and later a golden star bearing the Elden Beast, which became the Elden Ring.\n\nAcross epochs, the Greater Will sanctioned radically different Orders—including Dragonlord Placidusax's prehistoric Dragon Empire—and condemned the Eternal Cities underground only when the Nox forged the corpse-born Fingerslayer Blade to wound its vassal. Crucially, Staff of the Great Beyond and Count Ymir establish as proven canonical fact that Metyr was gravely broken and *abandoned* by the Greater Will ages ago, receiving no further messages across her microcosm. Consequently, the entire Golden Order under Queen Marika—and the Two Fingers' frantic schemes during the Tarnished era—operated beneath an unanswering heaven, confusing the improvisations of a damaged cosmic mother for the living voice of God.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Elden Stars",
+          "quote": "It is said that long ago, the Greater Will sent a golden star bearing a beast into the Lands Between, which would later become the Elden Ring."
+        },
+        {
+          "type": "item",
+          "source": "Remembrance of the Mother of Fingers",
+          "quote": "The mother of all Two Fingers and Fingercreepers was in turn a magnificently gleaming daughter of the Greater Will, and the first shooting star to fall upon the Lands Between."
+        },
+        {
+          "type": "item",
+          "source": "Staff of the Great Beyond",
+          "quote": "The Mother received signs from the Greater Will from the beyond of the microcosm. Despite being broken and abandoned, she kept waiting for another message to come."
+        }
+      ]
+    },
+    {
+      "id": "primordial_crucible",
+      "name": "The Primordial Crucible (Gold & Shadow Vital Current)",
+      "dlc": "Both",
+      "domain": "Blended Evolutionary Vitality, Tangled Horns, Wings, Scales, Buds, and Spiral Ascension",
+      "champions_and_vassals": [
+        "Hornsent Tower Priests & Sculpted Keepers",
+        "Divine Beast Dancing Lions & Divine Bird Warriors (Ornis)",
+        "Godfrey's Sixteen Crucible Knights (Ordovis, Siluria, Devonia)",
+        "Misbegotten & Omen (Involuntary Bearers)"
+      ],
+      "sacred_relics": [
+        "Siluria's Tree",
+        "Ordovis's Greatsword",
+        "Euporia",
+        "Spiraltree Seal",
+        "Spira",
+        "Crucible Knot Talisman"
+      ],
+      "deep_lore": "Rather than an external Outer God invading from afar, the Primordial Crucible (*Hajimari no Rutsubo*) was the terrestrial bio-spiritual form of the Erdtree's own vital energy before Queen Marika refined and constrained it into pure Order. Characterized by reddish-gold amber—the hue of primordial life alloyed with hot blood—the Crucible blended all biological forms together without hierarchy, manifesting spontaneous horns, feathers, tails, claws, scales, and blooming flowers across mortal bodies.\n\nIn the Realm of Shadow, the Hornsent of Belurat and Enir-Ilim discovered that the Crucible's wild current could be 'normalized' into an upward-twisting double helix—the Spiral (*Spira*)—forming a column of concentrated life-force stretching to the gods. When Marika usurped Enir-Ilim's Gate of Divinity, she bifurcated the Crucible's totality: its luminous, ordered vitality became the Golden Erdtree, while every dark, unruly, orderless impulse excluded by her dogma precipitated beside it as the twisted, sap-bleeding Scadutree.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Aspects of the Crucible: Horns",
+          "quote": "This is a manifestation of the Erdtree's primal vital energies—an aspect of the primordial crucible, where all life was once blended together."
+        },
+        {
+          "type": "item",
+          "source": "Spira",
+          "quote": "The spiral is a normalized Crucible current that, one day, will form a column that stretches to the gods."
+        }
+      ]
+    },
+    {
+      "id": "formless_mother",
+      "name": "The Formless Mother (Mother of Truth)",
+      "dlc": "Both",
+      "domain": "Accursed Blood, Wounds, Agony Transmuted into Ecstasy, and Bloodflame",
+      "champions_and_vassals": [
+        "Mohg, Lord of Blood",
+        "Pureblood Knights (Sir Ansbach) & Sanguine Nobles",
+        "White Mask Varré & Bloody Fingers",
+        "Chief Bloodfiend & The Scorched Hornsent Bloodfiend Clan"
+      ],
+      "sacred_relics": [
+        "Mohgwyn's Sacred Spear",
+        "Outer God Heirloom",
+        "Bloodfiend's Arm",
+        "Lord of Blood's Exultation",
+        "Reduvia",
+        "Rivers of Blood"
+      ],
+      "deep_lore": "Explicitly named an Outer God across both Base Game and Shadow of the Erdtree, the Formless Mother (*Katachinaki Haha*), also revered as the 'Mother of Truth' (*Shinjitsu no Haha*), possesses no localized physical body; instead, her invisible omnipresent corpus exists everywhere across space waiting to be pierced! When Mohg thrusts Mohgwyn's Sacred Spear—or a Bloodfiend thrusts its three-tined ritual fork—into thin air, they literally stab into the unseen flesh of the Formless Mother, showering the battlefield in searing crimson-black **Bloodflame**.\n\nPsychologically and historically, the Formless Mother manifests specifically to communities whose flesh or heritage has been crushed into intolerable shame and torment. Deep in Leyndell's sewers, she appeared before chained Omen prince Mohg, igniting his reviled Omen blood with divine fire until he fell 'besotted with the defilement that he was born into' (Bloodboon). Centuries earlier or in parallel inside the Land of Shadow, when Messmer's crusade burned a peaceful Hornsent clan out of house and home, the traumatized survivors peered into the shadow of their ancestor's corpse, beheld the Formless Mother's twisted silhouette, and mutated into the Bloodfiends (Outer God Heirloom)—proving that wherever Gold inflicts unhealed wounds, the Mother of Truth answers.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Mohgwyn's Sacred Spear",
+          "quote": "As well as serving as a weapon, it is an instrument of communion with an outer god who bestows power upon accursed blood. The mother of truth desires a wound."
+        },
+        {
+          "type": "item",
+          "source": "Bloodboon",
+          "quote": "The mother of truth craves wounds. When Mohg stood before her, deep underground, his accursed blood erupted with fire, and he was besotted with the defilement that he was born into."
+        },
+        {
+          "type": "item",
+          "source": "Outer God Heirloom",
+          "quote": "The clan, who lost everything in the great fires, peered upon the corpse of their ancestor, normally an act of sanctity, and saw in its shadow a twisted deity."
+        }
+      ]
+    },
+    {
+      "id": "outer_god_of_scarlet_rot",
+      "name": "The Outer God of Scarlet Rot",
+      "dlc": "Both",
+      "domain": "Fungal Decay, Stagnation, Abundant Microbial Rebirth, Scorpions, and Scarlet Butterflies",
+      "champions_and_vassals": [
+        "Malenia, Blade of Miquella / Goddess of Rot (Unwilling Empyrean Vessel)",
+        "Romina, Saint of the Bud (Weaver of the Divine Element in Rauh)",
+        "Sage Gowry & The Kindred of Rot (Pests)",
+        "Millicent & Her Four Sisters (Offshoots)",
+        "Moore & The Peaceful Forager Brood"
+      ],
+      "sacred_relics": [
+        "Scorpion's Stinger",
+        "Poleblade of the Bud",
+        "Scarlet Aeonia",
+        "Rotten Butterflies",
+        "Kindred of Rot's Exultation",
+        "Blue Dancer Charm (Record of its Sealing)"
+      ],
+      "deep_lore": "Among all Outer Gods contesting the Lands Between, the God of Scarlet Rot (*Akai Fuhai*) embodies the cycle of biological decomposition and fertile fungal proliferation that flourishes wherever living waters turn stagnant. In remote antiquity, this deity manifested in monstrous arachnid aspect—leaving behind the venomous tail-relic carved into the Scorpion's Stinger ('crafted from the relic of a sealed outer god')—until a legendary Blind Swordsman, gifted a flowing water-blade by a fairy in blue, defeated and sealed the ancient Rot God beneath the subterranean Grand Cloister, where its leaking essence still pools as the vast **Lake of Rot** (Blue Dancer Charm).\n\nSealing its ancient carcass could not stop its metaphysical principle from seeking fresh vessels. In the Realm of Shadow, when Messmer's flames razed the Church of the Bud in Rauh, grieving priestess **Romina** discovered 'a twisted divine element, which she weaved into the baleful scarlet rot,' gathering masterless scarlet butterflies around her centipede-scorpion frame (Remembrance of the Saint of the Bud). Later, when Marika and Radagon sired twin Empyreans from a single god, the Outer God of Rot claimed newborn **Malenia** from birth—awaited devoutly by insectoid Kindred of Rot (who in Moore's Forager Brood show gentle symbiotic care when uncorrupted by war, while under Sage Gowry plot to force Malenia and her offshoot daughters into blooming as an uncompromising Goddess of Rot).",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Blue Dancer Charm",
+          "quote": "The dancer in blue represents a fairy, who in legend bestowed a flowing sword upon a blind swordsman. Blade in hand, the swordsman sealed away an ancient god—a god that was Rot itself."
+        },
+        {
+          "type": "item",
+          "source": "Scorpion's Stinger",
+          "quote": "Dagger fashioned from a great scorpion's tail, glistening with scarlet rot. A ceremonial tool used by heretics, crafted from the relic of a sealed outer god."
+        },
+        {
+          "type": "item",
+          "source": "Remembrance of the Saint of the Bud",
+          "quote": "After the church was burned to the ground, Romina discovered a twisted divine element, which she weaved into the baleful scarlet rot."
+        }
+      ]
+    },
+    {
+      "id": "frenzied_flame",
+      "name": "The Frenzied Flame (Outer God of Chaos)",
+      "dlc": "Both",
+      "domain": "Existential Despair, Madness, Yellow Chaos Fire, and Universal Dissolution into One",
+      "champions_and_vassals": [
+        "The Three Fingers (Readerless Emissary)",
+        "Midra, Lord of Frenzied Flame (& Nanaya, Keeper of the Spine-Torch)",
+        "Shabriri (First Slanderer & Bodysnatching Demon of Chaos)",
+        "Hyetta (Finger Maiden of the Three Fingers)",
+        "Festering Fingerprint Vyke & The Entombed Great Caravan",
+        "Aging Untouchables of the Abyssal Woods"
+      ],
+      "sacred_relics": [
+        "Frenzied Flame Seal",
+        "Fingerprint Stone Shield",
+        "Nanaya's Torch",
+        "Midra's Flame of Frenzy",
+        "Madding Hand",
+        "Vyke's War Spear"
+      ],
+      "deep_lore": "Confirmed as an Outer God by Miquella's Needle ('crafted to ward away the meddling of outer gods. Capable of subduing the flame of frenzy'), the Frenzied Flame (*Kuruibi*) is the metaphysical antithesis of the Greater Will. Its emissary is the **Three Fingers**—a scorching, readerless counterpart to the Two Fingers that relays its gospel not through spoken language, but by pressing stone fingerprint burns directly onto naked flesh (Fingerprint Stone Shield) and gestating yellow embers inside the melting eyeballs of the despairing ('Shabriri Grapes').\n\nHistorically, Frenzy first sprouted in connection with the slanderous nobleman **Shabriri**, who had his eyes gouged out for his crimes only for the Flame of Frenzy to nestle inside his empty sockets. Across millennia, wherever Golden Order or Hornsent persecution pushed victims beyond human endurance, Chaos answered: in a distant land where an ancient failed Lord left behind the spine of **Nanaya's Torch**; in the **Abyssal Woods**, where Hornsent Inquisitors impaled scholar **Midra** on golden barbs until Nanaya's cursed command ('Endure') ripened him into a miniature Lord of Frenzied Flame; and beneath Leyndell, where Shabriri's false accusation caused the **Great Caravan** of Nomadic Merchants to be buried alive, chanting a collective curse of despair that summoned the Three Fingers right beneath Marika's capital.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Fingerprint Stone Shield",
+          "quote": "Part of the tomb of an ancient god, the Readerless Fingers relayed their message through these imprints, said to be the very seeds from which frenzy first sprouted."
+        },
+        {
+          "type": "item",
+          "source": "Nanaya's Torch",
+          "quote": "A torch made by attaching a dying flame of frenzy to a small spinal column. In a distant land, in an age long past, was born a man who failed to become the Lord of Frenzied Flame. All that remains of him is cradled gently by Nanaya."
+        },
+        {
+          "type": "item",
+          "source": "Miquella's Needle",
+          "quote": "One of the unalloyed gold needles that Miquella crafted to ward away the meddling of outer gods. Capable of subduing the flame of frenzy if inherited, allowing one to cheat fate and avoid becoming Lord of Frenzied Flame."
+        }
+      ]
+    },
+    {
+      "id": "twinbird_outer_god_of_death",
+      "name": "The Twinbird & Outer God of Death",
+      "dlc": "Both",
+      "domain": "Ghostflame Cremation, Funerary Ash, Spirit Rancor, and Pre-Erdtree Mortality",
+      "champions_and_vassals": [
+        "The Twinbird (Two-Headed Envoy)",
+        "Deathbirds & Death Rite Birds",
+        "Gravebirds of the Realm of Shadow",
+        "Ghostflame Dragons & Fallen Hawks",
+        "Putrescent Knight (Ghostflame Putrescence)"
+      ],
+      "sacred_relics": [
+        "Twinbird Kite Shield",
+        "Death's Poker",
+        "Death Ritual Spear",
+        "Explosive Ghostflame",
+        "Rings of Spectral Light",
+        "Putrescence Cleaver"
+      ],
+      "deep_lore": "Long before Queen Marika instituted Erdtree Burial—and completely distinct from Godwyn's later unnatural Deathroot blight—mortality in the Lands Between belonged to a sacred, orderly cosmic dispensation presided over by an unnamed Outer God of Death. Its terrestrial envoy was the **Twinbird**, depicted on the Twinbird Kite Shield in striking crimson and blue dual-headed symmetry, mother of all **Deathbirds**, **Death Rite Birds**, and the stone **Gravebirds** still standing vigil across the Gravesite Plain and Enir-Ilim.\n\nIn that pre-Erdtree epoch, 'death was burned in ghostflame. Deathbirds were the keepers of that fire' (Explosive Ghostflame). Burning cold as frostbite rather than hot like Giant-fire, pale white-violet ghostflame cleanly cremated mortal flesh into ash inside the Deathbirds' chest-kilns, raked out by barbed Death's Pokers while winged priests guided emerging rancor spirits onward—a primordial funerary science also visible in the ghostflame-imbued Putrescence pooling inside the ancient Stone Coffins of the Cerulean Coast. Only when Marika confined Destined Death and monopolized burial through the Erdtree's roots were the Twinbird's children driven into nocturnal exile.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Twinbird Kite Shield",
+          "quote": "Shield featuring a vividly painted twinbird. The twinbird is said to be the envoy of an outer god, and mother of the Deathbirds."
+        },
+        {
+          "type": "item",
+          "source": "Explosive Ghostflame",
+          "quote": "In the time when there was no Erdtree, death was burned in ghostflame. Deathbirds were the keepers of that fire."
+        },
+        {
+          "type": "item",
+          "source": "Death's Poker",
+          "quote": "The birds are graveyard fire keepers; it is said they rake out the ashen remains of the dead from their kilns."
+        }
+      ]
+    },
+    {
+      "id": "celestial_moons",
+      "name": "The Full Moon, Dark Moon & Lost Black Moon",
+      "dlc": "Both",
+      "domain": "Lunar Wisdom, Astral Fate, Cold Night, and Sorcery-Dispelling Occult Mystery",
+      "champions_and_vassals": [
+        "Rennala, Queen of the Full Moon",
+        "Lunar Princess Ranni (Vessel of the Dark Moon)",
+        "Rellana, Twin Moon Knight",
+        "High Priestesses of Nokstella (Keepers of the Lost Black Moon)"
+      ],
+      "sacred_relics": [
+        "Dark Moon Greatsword",
+        "Dark Moon Ring",
+        "Carian Regal Scepter",
+        "Moon of Nokstella",
+        "Ranni's Dark Moon",
+        "Rellana's Twin Moons"
+      ],
+      "deep_lore": "Unlike parasitic Outer Gods that infect mortal flesh with blood, rot, or frenzy, the Moons of Elden Ring operate as serene, aloof celestial intelligences floating in the night sky—guiding the stars that command destiny while demanding neither blood sacrifice nor fanatical worship. Four distinct lunar manifestations mark history across Caria, Nokstella, and the Realm of Shadow.\n\nFirst, underground Nokstella once revered a crystalline **Black Moon**, 'the guide of countless stars' (Moon of Nokstella), shattered during the Eternal City's downfall. Second, on the mountaintops and lakes of Liurnia, young **Rennala** encountered the bewitching **Full Moon**, establishing Carian royalty upon its luminous wisdom while her sister **Rellana** beheld overlapping **Twin Moons** that followed her faithfully even into Messmer's shadowed crusade. Third and deepest, Rennala led young **Ranni** by the hand to behold an even more remote presence: the **Dark Moon**—'cold, dark, and veiled in occult mystery' (Ranni's Dark Moon), capable of swallowing all sorcery and backing Ranni as a full cosmic rival to the Erdtree, sponsoring her thousand-year Age of the Stars.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Ranni's Dark Moon",
+          "quote": "This moon was encountered by a young Ranni, led by the hand of her mother, Rennala. What she beheld was cold, dark, and veiled in occult mystery."
+        },
+        {
+          "type": "item",
+          "source": "Moon of Nokstella",
+          "quote": "This talisman represents the lost black moon. The moon of Nokstella was the guide of countless stars."
+        }
+      ]
+    },
+    {
+      "id": "fell_god",
+      "name": "The Fell God of the Flame of Ruin",
+      "dlc": "Both",
+      "domain": "The Undying Mountain Forge, Solar-Whirlpool Fire, Smithing Ruin, and Erdtree Incineration",
+      "champions_and_vassals": [
+        "The Fire Giants (Last Surviving Fire Giant)",
+        "Chief Guardian Arghanthy & The Seduced Fire Monks / Prelates",
+        "Adan, Thief of Fire",
+        "Invoked Visually via Messmer's Furnace Golems (Furnace Visage)"
+      ],
+      "sacred_relics": [
+        "One-Eyed Shield",
+        "Giant's Seal",
+        "Flame of the Fell God",
+        "Burn, O Flame!",
+        "Cranial Vessel Candlestand",
+        "Furnace Visage"
+      ],
+      "deep_lore": "Worshipped solely by the ancient Fire Giants atop the northern Mountaintops—and dreaded in Hornsent folklore as a terrifying solar destroyer (Furnace Visage)—the **Fell God** (*Ashiki Kami*, literally 'Evil/Malign God' in Leyndell's hostile terminology) manifests directly inside the flesh of the Giants as a colossal, Jupiter-spotted cyclopean eye set inside a second face upon their chests.\n\nDuring Godfrey and Marika's War Against the Giants, Leyndell propaganda boasted that Queen Marika had personally slain this 'malformed one-eyed god' (One-Eyed Shield). In truth, the Fell God proved impossible to eradicate: its **Flame of Ruin** continued burning unquenchably inside the Rauh-built Forge of the Giants, and when the Tarnished corners the last crippled Fire Giant millennia later, sacrificing his own leg awakens the Fell God's roaring eye inside his torso as vividly as ever—providing the sole elemental fire in creation hot enough (when fed a Kindling Maiden) to reduce the Golden Erdtree to ash.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Flame of the Fell God",
+          "quote": "This legendary incantation is one of several that draws directly from the power of the Fire Giants. Releases a ball of raging fire said to be inhabited by a fell god. The fireball floats toward enemies and explodes, setting the area ablaze. Arghanthy, the chief guardian of the Flame, had kept this incantation a well-kept secret until it was stolen by Adan. The fell god still lurks within the Fire Giants."
+        },
+        {
+          "type": "item",
+          "source": "One-Eyed Shield",
+          "quote": "Tricksome shield made from white stone depicting a malformed one-eyed god. The barrel of a firearm pokes through the open mouth. Once worshipped by the giants, this evil deity is believed to have been slain by Queen Marika."
+        }
+      ]
+    },
+    {
+      "id": "primeval_current",
+      "name": "The Primeval Current & Voidborne Star-Beasts",
+      "dlc": "Both",
+      "domain": "Deep-Space Stellar Life-Streams, Crystallized Glintstone Amber, Gravity, and Malformed Stars",
+      "champions_and_vassals": [
+        "Primeval Sorcerer Azur",
+        "Primeval Sorcerer Lusat",
+        "Sorceress Sellen (Graven-Witch)",
+        "Astel, Naturalborn of the Void & Astel, Stars of Darkness",
+        "Fallingstar Beasts, Onyx Lords & Alabaster Lords",
+        "Demi-Human Queen Marigga & Onze's Star-Lined Lineage"
+      ],
+      "sacred_relics": [
+        "Founding Rain of Stars",
+        "Comet Azur",
+        "Stars of Ruin",
+        "Lusat's Glintstone Staff",
+        "Azur's Glintstone Staff",
+        "Bastard's Stars"
+      ],
+      "deep_lore": "In Elden Ring's astrophysics, stars are not inert balls of nuclear gas: they are living celestial organisms coursing through deep space in a terrifying river of raw cosmic vitality known as the **Primeval Current** (*Genryū*), shedding residual life-amber onto the earth as **Glintstone** (and golden **Amber Starlight**, which governs the very fate of gods). When Raya Lucaria outlawed Primeval Current research as heresy, they did so out of rational terror rather than mere politics: peering directly into the Current broke Primeval Sorcerers **Azur** and **Lusat**, crystallizing their brains and skulls into inorganic mineral clusters as they glimpsed the lightless abyss and the death-throes of star clusters, while **Sorceress Sellen's** attempt to fuse sorcerers into 'star-seeds' reduced her to an agonized **Graven-Mass**.\n\nOut of that same lightless void rain living meteoric predators in progressive stages of metamorphosis: crater-dwelling **Fallingstar Beasts** molting pupa-like into skull-faced, insectoid **Astel, Naturalborn of the Void**—the malformed star that stole the Nameless Eternal City's sky—alongside stone-skinned **Alabaster and Onyx Lords** who rose when meteors struck the earth and taught gravity magic to Radahn and Gaius.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Comet Azur",
+          "quote": "Legendary sorcery devised by Azur, primeval sorcerer. Fires a tremendous comet in a torrent akin to the distant starry expanse, the place said to be the origin of glintstone. Hold to continue releasing the sorcery's power. When Azur glimpsed into the primeval current, he saw darkness. He was left both bewitched and fearful of the abyss."
+        },
+        {
+          "type": "item",
+          "source": "Stars of Ruin",
+          "quote": "When Lusat glimpsed into the primeval current, he beheld the final moments of a great star cluster, and upon seeing it, he too was broken."
+        }
+      ]
+    },
+    {
+      "id": "serpent_divinities",
+      "name": "The Abyssal Serpent & The Immortal God-Devouring Serpent",
+      "dlc": "Both",
+      "domain": "Lightless Devouring Hunger, Shed Skins, Volcanic Magma Hexes, and Anti-Erdtree Heresy",
+      "champions_and_vassals": [
+        "Base Serpent Messmer (Unwilling Vessel of the Abyssal Serpent)",
+        "Eiglay / Rykard, Lord of Blasphemy (Fused Vessel of the God-Devouring Serpent)",
+        "Winged Serpent Companions (Wise Counter-Guardians)",
+        "Man-Serpents of Volcano Manor (Rya / Zorayas)"
+      ],
+      "sacred_relics": [
+        "Spear of the Impaler",
+        "Messmer's Kindling",
+        "Blasphemous Blade",
+        "Serpent-Hunter",
+        "Magma Whip Candlestick",
+        "Serpent-God's Curved Sword"
+      ],
+      "deep_lore": "Across Leyndell's colosseums—where gladiators once wore coiled bronze snakes so crowds could cheer at seeing the 'traitor to the Erdtree' beaten down (Duelist Helm)—serpents represent the oldest terrestrial nemesis of the World-Tree. Two titanic serpentine powers bookend canonical history. In Mt. Gelmir's volcanic depths slumbered the **Immortal Great Serpent** (whose shed temple skin near Bonny Village in the Realm of Shadow confirms serpentine presence near Marika's homeland!), worshipped through prehistoric human sacrifices (Serpent-God's Curved Sword) before devouring and fusing with **Praetor Rykard** into an undying, god-eating chimera.\n\nEven older and darker is the **Abyssal (or Base) Serpent** (*Naraku no Hebi*, 'Serpent of the Abyss/Hell') born writhing directly inside Marika's firstborn son **Messmer**—a creature 'shorn of light' that gnawed constantly at his inner kindling, terrifying Queen Marika so profoundly that she gouged out Messmer's eye, plugged the abyss with a golden Seal of Grace, and entombed her own loyal child forever behind the veil of shadow.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Remembrance of the Impaler",
+          "quote": "A malevolent snake writhed within Messmer, and so his very mother plucked out his eye and put in its place a seal of grace. Yet, having done so, her fear compelled her to secret away her child within the realm of shadow."
+        },
+        {
+          "type": "dialogue",
+          "source": "Messmer the Impaler",
+          "quote": "Soon, Tarnished. Wilt thou be taken in the jaws... Of the abyssal serpent, shorn of light."
+        },
+        {
+          "type": "item",
+          "source": "Remembrance of the Blasphemous",
+          "quote": "Rykard took the form of a giant serpent that he might devour, grow, and live eternally."
+        }
+      ]
+    },
+    {
+      "id": "blood_star",
+      "name": "The Blood Star",
+      "dlc": "Both",
+      "domain": "Blinded Sinners' Vision, Subterranean Blood-Glintstone, and Impenetrable Briars of Punishment",
+      "champions_and_vassals": [
+        "Thorn Sorcerers & Blinded Exiles of the Mountaintops",
+        "Fire Monks Guarding the Briars",
+        "Abandoned Scadutree Thorn-Casters in the Realm of Shadow"
+      ],
+      "sacred_relics": [
+        "Staff of the Guilty",
+        "Briars of Sin",
+        "Briars of Punishment",
+        "Alberich's Set",
+        "Mantle of Thorns"
+      ],
+      "deep_lore": "Glimpsed exclusively by condemned criminals who had their eyes gouged out with thorn-crowns and were banished into icy darkness alongside the Fire Monks, the **Blood Star** (*Chi no Hoshi*) is an anomalous, subterranean or extra-dimensional celestial presence where faith and glintstone bleed into one. Using the **Staff of the Guilty**—carved from a withered sapling that turns sacrificial blood directly into red glintstone—blinded penitents drew jagged, bleeding briars out of their own veins (Briars of Sin, Briars of Punishment), the exact colossal thorn-stakes seen impaling hundreds of dead Fire Giants across the Mountaintops and echoed spiritually in the Realm of Shadow when Messmer's abandoned soldiers forsook Erdtree incantations for the wounding thorns of the Scadutree.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Staff of the Guilty",
+          "quote": "A heretical staff fashioned from a smoldering, withered sapling that turns the blood of sacrifices pierced by it into glintstone. Similar to hex magic."
+        }
+      ]
+    }
+  ],
+  "factions_and_orders": [
+    {
+      "id": "golden_order_leyndell",
+      "name": "The Golden Order & Royal Court of Leyndell",
+      "dlc": "Both",
+      "era": "Era III – Era VI (Erdtree Imperial Epoch)",
+      "leaders": [
+        "Queen Marika the Eternal",
+        "Godfrey, First Elden Lord",
+        "Radagon of the Golden Order",
+        "Morgott, the Omen King"
+      ],
+      "headquarters": "Leyndell, Royal Capital (Altus Plateau)",
+      "ideology": "Veneration of Queen Marika as the one true eternal god, the Erdtree as universal giver of grace and soul-recycling burial, and an immutable cosmos purified of Destined Death and Crucible 'impurities'.",
+      "history": "Founded when Maliketh defeated the Gloam-Eyed Queen and confined Destined Death upon Marika's ascension from Enir-Ilim, the Golden Order grew from the warrior-led Age of Plenty under Godfrey into a continent-spanning bureaucratic theocracy administered from golden-roofed Leyndell. Backed militarily by Tree Sentinels, Leyndell Knights, Perfumers, and Gargoyles—and spiritually by Two Fingers and Finger Reader Crones unaware of Metyr's broken cosmic link—the Order assimilated dragons and Carian sorcerers while brutally enslaving Misbegotten, hunting Omen, and burying its Hinterland origins behind the shadow-veil. During the Shattering, only secret Omen King Morgott prevented Leyndell's collapse until the returning Tarnished burned the Erdtree and unbound Death.",
+      "citations": [
+        {
+          "type": "dialogue",
+          "source": "Melina",
+          "quote": "The Erdtree governs all. The choice is thine. Become one with the Order. Or divest thyself of it. To wallow at the fringes; a powerless upstart."
+        }
+      ]
+    },
+    {
+      "id": "golden_order_fundamentalists",
+      "name": "Golden Order Fundamentalists & Hunters of the Dead",
+      "dlc": "Base Game",
+      "era": "Era IV – Era VI",
+      "leaders": [
+        "Radagon of the Golden Order",
+        "The Ever-Brilliant Goldmask",
+        "Young Miquella (formerly)",
+        "D, Hunter of the Dead & Brother Corhyn"
+      ],
+      "headquarters": "Erdtree Sanctuary, Leyndell",
+      "ideology": "Mathematical-theological scholarship uniting Intelligence and Faith to analyze the Elden Ring through the twin Laws of Regression and Causality—later degenerating among zealots into fanatical extermination of Those Who Live in Death.",
+      "history": "Inaugurated when Marika ended the early era of 'blind belief' and sorcery-trained Radagon became second Elden Lord, Fundamentalism flourished initially as pure academic inquiry during Radagon's loving exchange of light-ring incantations with young Miquella. Yet two crises fractured the school: Miquella abandoned it entirely when Fundamentalism proved powerless to cure Malenia's Scarlet Rot, and after Godwyn's corpse spawned Deathroot, orthodox Hunters like D twisted Fundamentalist scholarship into a merciless inquisition—provoking Goldmask's lament over their fanaticism and culminating in Goldmask's own heretical Mending Rune of Perfect Order.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Golden Order Seal",
+          "quote": "Fundamentalism is scholarship in all but name. Scales incantations using both intelligence and faith."
+        },
+        {
+          "type": "item",
+          "source": "Law of Regression",
+          "quote": "The fundamentalists describe the Golden Order through the powers of regression and causality. Regression is the pull of meaning; that all things yearn eternally to converge."
+        }
+      ]
+    },
+    {
+      "id": "tarnished_roundtable_hold",
+      "name": "The Tarnished of the Roundtable Hold",
+      "dlc": "Both",
+      "era": "Era III (Exile) & Era VI – Era VII (Return)",
+      "leaders": [
+        "Godfrey / Hoarah Loux (Progenitor)",
+        "Sir Gideon Ofnir, the All-Knowing",
+        "Finger Reader Enia & The Two Fingers"
+      ],
+      "headquarters": "Roundtable Hold (Extra-Spatial Mirror of Leyndell's Fortified Manor)",
+      "ideology": "Exiled warriors stripped of Grace by Queen Marika, hardened through mortal death beyond the fog, and revived centuries later by returning Grace to slay the demigods, brandish the Elden Ring, and claim Elden Lordship.",
+      "history": "Created by Marika's calculated banishment of Godfrey and his army at the close of the Age of Plenty, the Tarnished fought and died across foreign badlands until the Shattering deadlocked. Guided back across the sea by returning rays of Grace (and served invisibly inside Roundtable Hold by chained Misbegotten smith Hewg under Marika's ancient pact to forge a god-slaying weapon, plus Crepus's shadowy Confessor assassins), generations of Tarnished like Vyke and Bernahl faltered at the last hurdle—either broken by the loss of their Finger Maidens or seduced by Chaos and Blasphemy—until a single Tarnished of no renown carried Marika's hidden gambit all the way through the Erdtree and Enir-Ilim.",
+      "citations": [
+        {
+          "type": "dialogue",
+          "source": "Melina",
+          "quote": "Then, after thy death, I will give back what I once claimed. Return to the Lands Between, wage war, and brandish the Elden Ring."
+        }
+      ]
+    },
+    {
+      "id": "crucible_knights",
+      "name": "The Crucible Knights",
+      "dlc": "Both",
+      "era": "Era III – Era VII",
+      "leaders": [
+        "Godfrey, First Elden Lord",
+        "Ordovis of the Crucible",
+        "Siluria of the Crucible",
+        "Devonia (Foremost Seeker in Rauh)"
+      ],
+      "headquarters": "Formerly Godfrey's Vanguard; scattered across Deeproot Depths, Auriza Hero's Grave, Volcano Manor, Farum Azula, and Ancient Ruins of Rauh",
+      "ideology": "Martial mastery of reddish-gold primordial Crucible vitality—manifesting sacred horns, tails, wings, and centaur forms—increasingly shunned as atavistic embarrassment by later Leyndell purists.",
+      "history": "Sixteen heavy-armored knights formed First Elden Lord Godfrey's legendary personal retinue during the wars of unification, split between Ordovis's axe-helmed company and Siluria's tree-spear company. When Godfrey was exiled and Radagon's court turned hostile toward anything horned or Crucible-linked, the sixteen dispersed across forgotten frontiers: Siluria stood eternal watch in Deeproot Depths near the Nameless Eternal City, one knight pledged to Lady Tanith at Volcano Manor, and **Devonia**—longest-serving of the order—journeyed alone into the veiled Ancient Ruins of Rauh searching for the true origin of the Crucible itself.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Siluria's Tree",
+          "quote": "The primordial form of the Erdtree is close in nature to life itself, and this spear, modeled on its crucible, is imbued with ancient holy essence."
+        }
+      ]
+    },
+    {
+      "id": "capital_ancient_dragon_cult",
+      "name": "The Capital Ancient Dragon Cult",
+      "dlc": "Both",
+      "era": "Era IV – Era VII",
+      "leaders": [
+        "Godwyn the Golden",
+        "Lichdragon Fortissax",
+        "Ancient Dragon Lansseax",
+        "Roundtable Knight Vyke",
+        "Ancient Dragon Knight Kristoff"
+      ],
+      "headquarters": "Leyndell, Royal Capital",
+      "ideology": "Chivalric synthesis of Erdtree faith and Ancient Dragon lightning mastery, grounded in the recognition that gravel-stone scales and lightning both harbor primordial gold.",
+      "history": "Born out of Godwyn the Golden's magnanimous friendship with fallen Fortissax at the close of Gransax's assault on Leyndell, the Dragon Cult became the pride of Leyndell's knighthood. Fortissax's sister Lansseax regularly assumed human priestess guise to instruct the capital's knights (favoring Vyke above all), inspiring Tree Sentinels to armor themselves as Draconic Tree Sentinels and equipping Godwyn's elite personal bodyguards—the **Death Knights**—with lost multi-crest Knight's Lightning Spears that they carried even into the Realm of Shadow after their beloved prince's murder.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Lightning Spear",
+          "quote": "Long ago, Godwyn the Golden defeated the ancient dragon Fortissax, and befriended his fallen foe—an event that gave rise to the ancient dragon cult in the capital."
+        }
+      ]
+    },
+    {
+      "id": "farum_azula_beastmen",
+      "name": "Prehistoric Empire of Farum Azula & The Beastmen",
+      "dlc": "Base Game",
+      "era": "Era I – Era VI",
+      "leaders": [
+        "Dragonlord Placidusax",
+        "Maliketh, the Black Blade / Gurranq",
+        "Beast Regent Serosh"
+      ],
+      "headquarters": "Crumbling Farum Azula & Bestial Sanctum (Dragonbarrow)",
+      "ideology": "Veneration of the immortal stone-scaled Ancient Dragons, celebration of five-fingered beast intelligence, and guardianship over royal mausoleums and sealed Destined Death.",
+      "history": "Predating the Erdtree by geological ages, Farum Azula served simultaneously as seat of Elden Lord Placidusax and sacred necropolis where intelligent Beastmen were entombed in stone masonry around their dragon sovereigns. Crippled first by Bayle the Dread's rebellion and later struck by a meteor, the city crumbled slowly through an aerial tempest outside normal time—becoming Queen Marika's chosen vault where shadowbound beast Maliketh locked away the Rune of Death until the Tarnished stormed its floating bridges.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Remembrance of the Dragonlord",
+          "quote": "The Dragonlord whose seat lies at the heart of the storm beyond time is said to have been Elden Lord in the age before the Erdtree."
+        }
+      ]
+    },
+    {
+      "id": "dragon_communion_order",
+      "name": "Altar of Dragon Communion & Drake Warriors",
+      "dlc": "Both",
+      "era": "Era I – Era VII",
+      "leaders": [
+        "Dragonlord Placidusax (Founder)",
+        "Dragon Communion Priestess Florissax",
+        "Igon",
+        "Ancient Dragon-Man",
+        "Great Wyrm Theodorix & Eleonora"
+      ],
+      "headquarters": "Grand Altar of Dragon Communion (Foot of Jagged Peak) & Churches/Cathedral of Dragon Communion (Limgrave / Caelid)",
+      "ideology": "Ritual consumption of the hearts of Bayle the Dread's mortal drake descendants to absorb draconic strength and enact Placidusax's eternal blood-vengeance—risking irreversible transformation into crawling Magma Wyrms.",
+      "history": "Shadow of the Erdtree reveals that Dragon Communion was no human invention: Dragonlord Placidusax himself instituted the rite after Bayle's treason, stationing former Ancient Dragon **Florissax** in mortal flesh beneath a gigantic slain dragon beside Jagged Peak to spur hungry human drake-warriors into slaughtering Bayle's brood. While ancient ascetics using the original **Rock Heart** achieved pure dragon-form, greedy modern partakers who gorged on lesser drake hearts succumbed to karmic curse, mutating into wingless **Magma Wyrms**—whereas broken warrior **Igon** achieved drake-warrior immortality by helping finally fell Bayle himself.",
+      "citations": [
+        {
+          "type": "dialogue",
+          "source": "Dragon Communion Priestess Florissax",
+          "quote": "Since that day, Bayle and his bloodline—the drakes— have served as sacrifices for Dragon Communion. Landbound warrior. My lord, Placidusax, has shown your kind what must be done."
+        }
+      ]
+    },
+    {
+      "id": "carian_royal_family",
+      "name": "House of Caria & Carian Glintstone Knights",
+      "dlc": "Both",
+      "era": "Era III – Era VII",
+      "leaders": [
+        "Rennala, Queen of the Full Moon",
+        "Lunar Princess Ranni",
+        "Rellana, Twin Moon Knight",
+        "War Counselor Iji & Half-Wolf Blaidd",
+        "Royal Knight Loretta"
+      ],
+      "headquarters": "Caria Manor & Three Sisters (Liurnia) / Castle Ensis (Realm of Shadow)",
+      "ideology": "Sovereign lunar sorcery guided by the Full, Twin, and Dark Moons and stellar fate; sworn egalitarian chivalry embracing humans, trolls, wolves, and Albinaurics alike.",
+      "history": "Elevated to royalty by Rennala's youthful lunar brilliance, Caria fielded fewer than twenty elite Carian Knights—including Moongrum, Moonrithyll, Loretta, and troll knight Bols—yet held Radagon's golden legions at bay through two wars before uniting with Leyndell in marriage. Though Radagon's abandonment shattered Rennala and triggered Raya Lucaria's coup (while Princess Rellana departed with Moonrithyll and Carian retainers to stand beside Messmer in Castle Ensis), Ranni secretly steered Caria's surviving household to overthrow the Two Fingers completely and inaugurate the Age of the Stars.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Remembrance of the Full Moon Queen",
+          "quote": "In her youth, Rennala was a prominent champion who charmed the academy with her lunar magic, becoming its master. She also led the Glintstone Knights and established the house of Caria as royalty."
+        }
+      ]
+    },
+    {
+      "id": "academy_of_raya_lucaria",
+      "name": "Academy of Raya Lucaria & The Conspectuses",
+      "dlc": "Base Game",
+      "era": "Era III – Era VI",
+      "leaders": [
+        "Rennala (Deposed Master)",
+        "Primeval Sorcerers Azur & Lusat (Exiled Founders)",
+        "Sorceress Sellen (Brief Usurper)"
+      ],
+      "headquarters": "Academy of Raya Lucaria (Central Liurnia)",
+      "ideology": "Institutionalized academic glintstone sorcery organized into stone-crowned Conspectuses (Karolos, Olivinus, Lazuli, Twinsage, Haima), strictly banning Primeval Current experimentation while jealously guarding political neutrality.",
+      "history": "Built by descendants of the mountaintop Astrologers over a massive glintstone deposit, Raya Lucaria bowed reluctantly to Carian Queen Rennala (establishing the heretical moon-studying Lazuli Conspectus) until Radagon departed for Leyndell. Sensing Rennala's broken spirit, the Academy's stone-masked dons hired the ruthless Knights of the Cuckoo, locked Rennala inside the Grand Library, sealed their magic gates against the entire Shattering War, mocked quiet genius Thops out of its halls, and expelled 'Graven-Witch' Sellen for murdering sorcerers in Primeval Current experiments.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Shard Spiral",
+          "quote": "A sorcery of the Karolos Conspectus, the most venerable of the academy. This was the product of a failed attempt to create a new comet."
+        }
+      ]
+    },
+    {
+      "id": "redmane_army",
+      "name": "The Redmane Army",
+      "dlc": "Both",
+      "era": "Era IV – Era VII",
+      "leaders": [
+        "Starscourge Radahn",
+        "Castellan Witch-Hunter Jerren",
+        "Redmane Knight Ogha",
+        "Redmane Freyja"
+      ],
+      "headquarters": "Redmane Castle (Southeastern Caelid)",
+      "ideology": "Fierce warrior camaraderie, gravity-and-fire martial discipline, and undying loyalty to General Radahn—choosing eternal quarantine warfare against Caelid's Scarlet Rot rather than abandoning their fallen general.",
+      "history": "Wearing fiery crimson plumes in proud solidarity with Radahn's Giant-hued red mane, the Redmanes marched as the mightiest conventional army of the Shattering—besieging Leyndell before Morgott drove them back and colliding cataclysmically with Malenia's Cleanrot legion in Aeonia. When Malenia's scarlet bloom rotted Caelid and stripped Radahn of his wits, his weeping soldiers refused to flee: igniting their own coats of arms with fire to burn back the encroaching fungus day and night, while Castellan Jerren fulfilled his sworn oath by staging the Festival of Combat so Radahn could die a warrior—a martial ethos later carried into Enir-Ilim by Redmane gladiator Freyja.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Starscourge Greatsword",
+          "quote": "Radahn earned considerable renown as the Starscourge in his youth, and it is said that it was during this time he engraved the gravity crest upon these blades."
+        }
+      ]
+    },
+    {
+      "id": "haligtree_and_cleanrot_knights",
+      "name": "Miquella's Haligtree & The Cleanrot Knights",
+      "dlc": "Both",
+      "era": "Era IV – Era VI",
+      "leaders": [
+        "Miquella the Kind",
+        "Malenia, Blade of Miquella",
+        "Cleanrot Knight Finlay",
+        "Commander O'Neil & Commander Niall",
+        "Loretta, Knight of the Haligtree"
+      ],
+      "headquarters": "Elphael, Brace of the Haligtree (North of Consecrated Snowfield)",
+      "ideology": "Unalloyed Gold sanctuary welcoming every soul spurned by the Golden Order without discrimination, defended unto slow petrifying death by Malenia's undefeated Cleanrot legion.",
+      "history": "Watered from saplinghood with Miquella's own blood after he forsook Fundamentalism, the Haligtree drew mocked Albinaurics, enslaved Misbegotten, exiled Castle Sol veterans, and Carian knight Loretta across the secret snowfields. Its military spine, the **Cleanrot Knights**, willingly accepted inevitable infection from fighting beside Malenia, wearing unalloyed gold halos to stave off rot as they marched undefeated down to Caelid—culminating in Finlay's legendary solo carry of sleeping Malenia back home. Yet once Mohg ripped Miquella's cocoon from the tree's roots (serving Miquella's own secret departure to the Land of Shadow), the abandoned Haligtree hollowed out into a decaying husk of dashed hopes.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Haligtree Crest Surcoat",
+          "quote": "Though watered with Miquella's own blood since it was a sapling, the Haligtree ultimately failed to grow into an Erdtree."
+        }
+      ]
+    },
+    {
+      "id": "volcano_manor_recusants",
+      "name": "Volcano Manor, The Gelmir Inquisition & The Recusants",
+      "dlc": "Base Game",
+      "era": "Era IV – Era VI",
+      "leaders": [
+        "Praetor Rykard / Eiglay, Lord of Blasphemy",
+        "Lady Tanith",
+        "Recusant Bernahl",
+        "Inquisitor Ghiza"
+      ],
+      "headquarters": "Volcano Manor (Mt. Gelmir)",
+      "ideology": "Radical armed insurrection against the Greater Will, the Erdtree, and the Two Fingers—rejecting grace for ruthless Darwinian predation ('devouring the gods') by hunting down fellow Tarnished champions.",
+      "history": "Originally Leyndell's feared judicial Inquisition deploying wheeled Abductor Virgins and Ghiza's flaying wheels, Mt. Gelmir broke openly with the Erdtree when Praetor Rykard revived prehistoric serpent-hexes and withstood Leyndell's horrific siege. Once Rykard fed himself to Eiglay and degenerated from revolutionary hero into an insatiable devourer, his honorable Gelmir Knights deserted—replaced by Lady Tanith's **Recusants** (including embittered near-Lord Bernahl, Patches, and briefly Diallos), who assassinated Roundtable champions across the continent to feed Rykard's Blasphemous Blade until the Tarnished slew the serpent from within.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Remembrance of the Blasphemous",
+          "quote": "\"I understand. The road of blasphemy is long and perilous. One cannot walk it unprepared to sin.\""
+        }
+      ]
+    },
+    {
+      "id": "mohgwyn_dynasty_bloody_fingers",
+      "name": "Mohgwyn Dynasty, Pureblood Knights & Bloody Fingers",
+      "dlc": "Both",
+      "era": "Era IV – Era VII",
+      "leaders": [
+        "Mohg, Lord of Blood",
+        "Pureblood Knight Commander Sir Ansbach",
+        "White Mask Varré",
+        "Sanguine Nobles (incl. Nataan)"
+      ],
+      "headquarters": "Mohgwyn Dynasty Mausoleum (Above Siofra River)",
+      "ideology": "Overthrow of the Golden Order in favor of a coming Blood Dynasty ('Mohgwyn') consecrated to the Formless Mother, recruiting Tarnished as Finger-Maiden-slaying Bloody Fingers to drench Miquella's cocoon in blood.",
+      "history": "Founded underground when sewer-chained Mohg communed with the Formless Mother, the fledgling dynasty originally included chivalrous aristocratic retainers like Pureblood Knight Commander **Sir Ansbach** alongside aristocratic Sanguine Nobles. Everything warped when Mohg fell under **Miquella's** bewitching charm (whom Ansbach failed to break free in combat): obsessed wholly with awakening unresponsive Miquella as his god, Mohg deputized **White Mask Varré** and cursed warriors like Okina and Eleonora to harvest rivers of blood—only for Mohg to be slain by the Tarnished and have his soulless corpse stripped for Miquella's true consort, Radahn.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Lord of Blood's Exultation",
+          "quote": "\"Render up your offerings of blood to your Lord. Drench my consort's chamber. Slake his cocoon's thirst. His awakening shall herald the dawn of our dynasty.\""
+        },
+        {
+          "type": "item",
+          "source": "Ansbach's Attire",
+          "quote": "Ansbach understood that keeping his oath to his old master was not an act of logic, nor would it bear any justice, but it was for these very reasons he was unable to let go."
+        }
+      ]
+    },
+    {
+      "id": "black_knife_assassins",
+      "name": "The Black Knife Assassins",
+      "dlc": "Base Game",
+      "era": "Era V – Era VI",
+      "leaders": [
+        "Alecto, Black Knife Ringleader",
+        "Black Knife Tiche",
+        "Lunar Princess Ranni (Ritual Architect)"
+      ],
+      "headquarters": "Dispersed (Formerly Eternal City / Leyndell; remnants at Ordina Liturgical Town, Sainted Hero's Grave, Sage's Cave, and Moonlight Altar Evergaol)",
+      "ideology": "Clandestine sisterhood of Numen shadow-killers wielding daggers imbued with stolen Destined Death to topple the Golden Lineage's immortality.",
+      "history": "All women, scions of the Eternal City, and rumored to be Numen closely tied to Queen Marika herself, the Black Knife Assassins executed Godwyn the Golden on the Night of the Black Knives using blades forged in Ranni's dark ritual. Yet Ranni's simultaneous self-slaying split the Cursemark and shattered their alliance: Tiche died shielding Ringleader Alecto during their flight from Leyndell, Alecto ended up locked inside Carian Moonlight Altar's Evergaol, surviving sisters guarded Ordina's portal to Miquella's Haligtree, and an assassin squad ultimately hunted down Ranni's loyal retainers Blaidd and Iji in fiery vengeance.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Black Knife Armor",
+          "quote": "The assassins that carried out the deeds of the Night of the Black Knives were all women, and rumored to be Numen who had close ties with Marika herself."
+        }
+      ]
+    },
+    {
+      "id": "nox_eternal_cities",
+      "name": "The Nox of the Eternal Cities & Nightfolk",
+      "dlc": "Both",
+      "era": "Era I – Era VII",
+      "leaders": [
+        "Nox Swordstresses, Nightmaidens & Monks",
+        "Mimic Tear / Silver Tear Creators",
+        "Swordhands of Night Jolán & Anna (DLC Heir Tradition)"
+      ],
+      "headquarters": "Nokron, Nokstella & The Nameless Eternal City (Underground)",
+      "ideology": "Cold-blooded defiance of the Greater Will and its Fingers; pursuit of artificial life (Silver Tears/Albinauric precursors) and patient vigil beneath false stars for an Age of Night and a Lord of Night.",
+      "history": "Driven deep underground after committing high treason by forging the Fingerslayer Blade from a corpse, the silver-blooded Nox built towering subterranean cities lit by artificial starlight, mourned Nokstella's shattered Black Moon after Astel's devastating impact, and tried repeatedly to mold liquid-silver Mimic Tears into a synthetic sovereign. Above ground, their diaspora founded **Sellia, Town of Sorcery** in Caelid and echoed into the Realm of Shadow's chilling gaol custom whereby cold-raised **Swordhands of Night** like Jolán and her puppeted sister Anna wore armor forged in lightless prisons.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Fingerslayer Blade",
+          "quote": "This blood-drenched fetish is proof of the high treason committed by the Eternal City and symbolizes its downfall."
+        }
+      ]
+    },
+    {
+      "id": "godskin_apostles_blackflame",
+      "name": "The Godskin Apostles & Blackflame Monks",
+      "dlc": "Base Game",
+      "era": "Era I / Era III – Era VI",
+      "leaders": [
+        "The Gloam-Eyed Queen (Defeated Empyrean Founder)",
+        "Godskin Apostles & Godskin Nobles",
+        "Blackflame Monk Amon"
+      ],
+      "headquarters": "Divine Tower of Caelid Basement, Dominula Windmill Village, Volcano Manor Temple of Eiglay, Crumbling Farum Azula",
+      "ideology": "Ancient god-hunting cult clothed in stitched divine skin, channeling Black Flame once powered by Destined Death to flay deities and await the unbinding of mortality.",
+      "history": "Swaddled from infancy by the Finger-chosen Empyrean **Gloam-Eyed Queen**—whose Crucible-era antiquity survives in the Nobles' scaly serpentine tails—the Godskins waged terrorizing God Hunts until Maliketh defeated their Queen and sealed the Rune of Death, draining their Black Flame of its true god-slaying crimson edge. Refusing extinction, they seduced deserting Fire Monks led by **Amon** into becoming Blackflame Monks, harvested festive sacrifices at Dominula, guarded the Godslayer's Greatsword in Caelid, and infiltrated Farum Azula itself seeking Maliketh's sealed rune.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Godskin Apostle Robe",
+          "quote": "The apostles, once said to serve Destined Death, are wielders of the god-slaying black flame. But after their defeat by Maliketh, the Black Blade, the source of their power was sealed away."
+        }
+      ]
+    },
+    {
+      "id": "fire_monks_and_thorn_penitents",
+      "name": "The Fire Monks, Fire Prelates & Blinded Thorn Sinners",
+      "dlc": "Base Game",
+      "era": "Era III – Era VI",
+      "leaders": [
+        "Chief Guardian Arghanthy",
+        "Fire Prelates",
+        "Adan, Thief of Fire (Apostate)"
+      ],
+      "headquarters": "Guardians' Garrison (Mountaintops of the Giants) & Fort Laiedd (Mt. Gelmir)",
+      "ideology": "Ascetic military monasticism charged by Leyndell with watching over the unquenchable Flame of Ruin—corrupted from within into covert worship of the very Giant-flame they guarded, while driving blinded convicts with whips across the snows.",
+      "history": "Stationed on the freezing peaks at the close of the War Against the Giants, the Fire Monks etched the Fell God's terrifying visage onto their own breastplates specifically to instill fear of fire—only to succumb over centuries to pyromaniac awe. While Amon deserted to the Black Flame and Adan stole Arghanthy's secret incantation into Liurnia, the garrison pressed blinded Blood-Star convicts into brutal labor beneath thorny iron whips.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Burn, O Flame!",
+          "quote": "The Fire Giants borrowed from the power of a fell god, and still they were defeated. Yet their failure released them from their solitary curse: to serve as keepers of the Flame for eternity."
+        }
+      ]
+    },
+    {
+      "id": "those_who_live_in_death",
+      "name": "Those Who Live in Death, Deathbed Companions & Death Knights",
+      "dlc": "Both",
+      "era": "Era V – Era VII",
+      "leaders": [
+        "Godwyn, Prince of Death (Soulless Figurehead)",
+        "Fia, the Deathbed Companion",
+        "Godwyn's Personal Death Knights (DLC)",
+        "Tibia Mariners"
+      ],
+      "headquarters": "Deeproot Depths (Prince of Death's Throne) & Fog Rift / Scorpion River Catacombs (Realm of Shadow)",
+      "ideology": "Vindication of soulless undead risen via Deathroot not as evil monsters, but as involuntary victims of a broken cosmic law deserving legal personhood under an Age of the Duskborn.",
+      "history": "Spawned across every catacomb when Godwyn's half-slain corpse infected the Erdtree's Greatroots, skeletal undead were ruthlessly hunted by Golden Order Fundamentalists until exiled Deathbed Companion **Fia** embraced their cause—uniting Ranni and Godwyn's half-wheel cursemarks into the Mending Rune of the Death-Prince. In the Realm of Shadow, Godwyn's own elite **Death Knights** shed their golden dragon-cult crests for skeletal death-masks, standing eternal guard over Godwyn's creeping cadaver surrogates in patient faith that their beloved prince would usher in the Duskborn age.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Mending Rune of the Death-Prince",
+          "quote": "Formed of the two hallowbrand half-wheels combined, it will embed the principle of life within Death into Order."
+        }
+      ]
+    },
+    {
+      "id": "servants_and_kindred_of_rot",
+      "name": "Servants of Rot, Kindred of Rot & The Forager Brood",
+      "dlc": "Both",
+      "era": "Era II – Era VII",
+      "leaders": [
+        "Romina, Saint of the Bud",
+        "Sage Gowry",
+        "Moore (Friend of the Forager Brood)",
+        "Maleigh Marais (Aristocratic Devotee)"
+      ],
+      "headquarters": "Church of the Bud (Rauh), Swamp of Aeonia / Sellia (Caelid), Shaded Castle (Altus), Grand Cloister (Lake of Rot)",
+      "ideology": "Veneration of the Scarlet Rot as a sacred cycle of decay and abundant rebirth—diverging sharply between Gowry's cruel manipulation of Malenia's offshoots and Moore's peaceful, foraging pest-kinship.",
+      "history": "Spanning from Romina's burned Church of the Bud in Rauh and the subterranean Scorpion-dagger priests of the Grand Cloister to the obsessed noble House Marais at Shaded Castle, Rot worship takes its strangest form in the shrimp-like **Kindred of Rot** ('Pests'), born spontaneously out of scarlet mire yet aching like abandoned children for their reluctant mother Malenia. While **Sage Gowry** wears human disguise to drive Millicent toward tragic betrayal and scarlet bloom, **Moore** and the Realm of Shadow's peaceful **Forager Brood** reveal that when met with kindness rather than disgust, the Kindred gladly share pickled remedies with travelers.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Unalloyed Gold Needle",
+          "quote": "An intricately crafted needle of unalloyed gold. Removed by Millicent from her flesh. Bears no trace of befouled blood, but is faintly moist with dew. \"There is something I must return to Malenia. The dignity, the sense of self, that allowed her to resist the call of the scarlet rot.\""
+        }
+      ]
+    },
+    {
+      "id": "disciples_of_frenzied_flame",
+      "name": "Disciples of the Frenzied Flame & The Entombed Caravan",
+      "dlc": "Both",
+      "era": "Era II – Era VII",
+      "leaders": [
+        "Shabriri",
+        "Hyetta",
+        "Midra, Lord of Frenzied Flame (& Nanaya)",
+        "Nomadic Merchants of the Great Caravan"
+      ],
+      "headquarters": "Frenzied Flame Proscription (Beneath Leyndell) & Midra's Manse (Abyssal Woods)",
+      "ideology": "Compassionate-nihilist apocalypse: melting away every torment, curse, birth, and distinction back into the primordial One Great through the yellow flame of Chaos.",
+      "history": "Propagated across ages by whisperers like Nanaya (cradling an ancient failed Lord's spine-torch while urging impaled Midra to 'Endure' until agony ripened his frenzy) and the bodysnatching spirit **Shabriri**, the Frenzied Flame gained its greatest terrestrial anchor when Shabriri's slander provoked Leyndell into burying the entire **Great Caravan** of violin-playing Nomadic Merchants alive beneath the Shunning-Grounds—where their howling collective despair summoned the Three Fingers to await a Tarnished Lord.",
+      "citations": [
+        {
+          "type": "dialogue",
+          "source": "Hyetta",
+          "quote": "Those who gave me grapes howled without words. Saying they wished they were never born. Become their lord."
+        }
+      ]
+    },
+    {
+      "id": "ancestral_followers_uhl",
+      "name": "The Ancestral Followers & Uhl/Uld River Remnants",
+      "dlc": "Base Game",
+      "era": "Era I – Era VI",
+      "leaders": [
+        "Ancestral Shamans",
+        "Ancestor Spirit & Regal Ancestor Spirit"
+      ],
+      "headquarters": "Siofra River, Nokron's Hallowhorn Grounds & Uld Palace Ruins (Liurnia)",
+      "ideology": "Rejection of metal, scripture, and the Erdtree in favor of primal horn-budding nature worship, where fresh life sprouts straight from the bones of horned Ancestor Spirits.",
+      "history": "Inhabiting the moss-draped colonnades left behind by the ancient bearded-patriarch dynasty of Uhl and Uld (whose mud-formed Claymen priests still wander lower Ainsel bubbles), the muscular, horned Ancestral Followers keep complete distance from Golden Order civilization—venerating horned cervine totems whose budding antlers demonstrate an older Crucible-adjacent cycle of death and rebirth untouched by Marika's tree.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Ancestral Infant's Head",
+          "quote": "Skull of a very young ancestral spirit. Just think how many sproutings It might bear."
+        }
+      ]
+    },
+    {
+      "id": "hornsent_tower_theocracy",
+      "name": "The Hornsent Tower Theocracy (Belurat & Enir-Ilim)",
+      "dlc": "Shadow of the Erdtree",
+      "era": "Era II – Era VII",
+      "leaders": [
+        "Hornsent Grandam (Empyrean Grandam)",
+        "Sculpted Keepers (Dancing Lions)",
+        "Ornis & Divine Bird Warriors",
+        "Elder Inquisitor Jori",
+        "Curseblades Labirith & Meera"
+      ],
+      "headquarters": "Belurat, Tower Settlement & Enir-Ilim (Realm of Shadow)",
+      "ideology": "Veneration of tangled Crucible horns, storm-invoking tutelary asceticism, spiral tower architecture stretching toward heaven, and brutal jar-saint alchemy performed upon captured Hinterland Shamans.",
+      "history": "Dominant rulers of the central highlands prior to the Erdtree, the Hornsent synthesized Rauh scholarship with fierce inquisitorial orthodoxy—impaling Midra in the Abyssal Woods, locking failed hornless ascetics like the Curseblades and Lamenter in freezing gaols, and abducting Queen Marika's Shaman kin into Bonny Village's Greatjars while constructing Enir-Ilim's corpse-pillar Gate of Divinity. Betrayed at their own gateway by Marika and subsequently decimated by Messmer's fiery crusade, surviving Hornsent clung to ruined Belurat invoking vengeful Omen curses upon Marika's bloodline.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Remembrance of the Dancing Lion",
+          "quote": "When the Impaler's army assailed the tower, the ritual of the lion dance was turned toward martial ends—its divinity, its fury, its light-footed beauty."
+        }
+      ]
+    },
+    {
+      "id": "messmer_crusading_army",
+      "name": "Messmer's Crusading Host (Fire Knights & Black Knights)",
+      "dlc": "Shadow of the Erdtree",
+      "era": "Era II – Era VII",
+      "leaders": [
+        "Messmer the Impaler",
+        "Rellana, Twin Moon Knight",
+        "Commander Gaius",
+        "Chief Sage Salza & Captain Kood (Fire Knights)",
+        "Black Knight Commander Andreas & Captain Huw"
+      ],
+      "headquarters": "Shadow Keep & Castle Ensis (Scadu Altus)",
+      "ideology": "Unflinching prosecution of Queen Marika's unacknowledged war of extermination against every being stripped of the Grace of Gold—enduring eternal exile and universal revulsion on their abandoned master's behalf.",
+      "history": "Assembled from aristocratic Leyndell youths who sacrificed noble status to become serpent-crested **Fire Knights**, heavy **Black Knights** (whose commander Andreas eventually mutinied upon learning of Messmer's Base Serpent and was locked in Fog Rift Catacombs, leaving loyal Huw in command), Carian Princess **Rellana's** sorcery-knights, **Gaius's** gravity-boar riders, and giant **Furnace Golems**, Messmer's army razed Belurat and the Church of the Bud—only to be sealed forever behind Marika's shadow-veil, driving some despairing soldiers to Scadutree thorn-heresy while Fire Knight Queelign and Salza held faith to the bitter end.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Winged Serpent Helm",
+          "quote": "The winged serpent is the token creature of Messmer's military forces. It is a wise friend which keeps the base serpent at bay and holds its power in check."
+        }
+      ]
+    },
+    {
+      "id": "miquella_fellowship_needle_knights",
+      "name": "Miquella's Charmed Fellowship & The Needle Knights",
+      "dlc": "Shadow of the Erdtree",
+      "era": "Era VII",
+      "leaders": [
+        "Miquella the Kind",
+        "Needle Knight Leda",
+        "Dryleaf Dane (Dryleaf Sect)",
+        "Temporarily Charmed: Sir Ansbach, Redmane Freyja, Thiollier, Moore, Hornsent"
+      ],
+      "headquarters": "Itinerant along Miquella's Crosses from Gravesite Plain to Enir-Ilim",
+      "ideology": "Ushering in Miquella's thousand-year Age of Compassion where no living thing is denied—enforced prior to the breaking of Miquella's Great Rune by supernatural heart-stealing affection, and afterward by Leda's paranoid blade.",
+      "history": "Before entering the Realm of Shadow, Needle Knight Leda had already culled every comrade in her chalk-white **Needle Knight** order whom she deemed insufficiently pure for Kindly Miquella (Leda's Sword). Guided by Miquella's Crosses, her eclectic band of charmed former enemies fractured instantly once Miquella shattered his Great Rune outside Shadow Keep—pitting fanatical loyalists (Leda, silent monk Dryleaf Dane, lonely Moore, war-eager Freyja) against champions of free will and conscience (**Sir Ansbach** and St. Trina's champion **Thiollier**) in the bloodstained sand of Enir-Ilim.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Leda's Armor",
+          "quote": "\"Kindly Miquella fashioned us as his needles to quell all, to ward away all.\""
+        },
+        {
+          "type": "item",
+          "source": "Leda's Sword",
+          "quote": "Though polished to a mirror sheen, this blade still reeks with the stench of crusted blood that lingers from the cull of her knightly comrades."
+        }
+      ]
+    },
+    {
+      "id": "cathedral_of_manus_metyr",
+      "name": "Cathedral of Manus Metyr & Finger Sorcerers",
+      "dlc": "Shadow of the Erdtree",
+      "era": "Era I / Era IV – Era VII",
+      "leaders": [
+        "Metyr, Mother of Fingers",
+        "Count Ymir, Mother of Fingers",
+        "Swordhand of Night Jolán (& Anna)"
+      ],
+      "headquarters": "Cathedral of Manus Metyr & Finger Ruins of Miyr (Scadu Altus)",
+      "ideology": "Glintstone astrological revelation that all stardust-born mortals are children of the Greater Will, paired with Count Ymir's mad ambition to supplant broken Metyr as the sole, sane Mother of Fingers.",
+      "history": "Once Carian princess Rellana's former glintstone tutor before abandoning the Moon for the deeper truth of the Greater Will's lightless abyss, **Count Ymir** established seat over the buried cavern of **Metyr**, nursing dead or malformed finger-child 'Yuri' in grief while manipulating the Tarnished into sounding the three Finger Ruin bells so Metyr could be eliminated and Ymir—guarded by Night-born sisters Jolán and puppeted Anna—could claim maternal cosmic succession.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Maternal Staff",
+          "quote": "Staff of Count Ymir, who made himself a Mother of Fingers. Carried for want of tail-fingers of his own. Enhances finger sorceries. The crystal ball, though representative of a microcosm, would not receive any sign."
+        }
+      ]
+    },
+    {
+      "id": "shamans_and_living_jars",
+      "name": "The Hinterland Shamans & The Two Traditions of Living Jars",
+      "dlc": "Both",
+      "era": "Era II – Era VII",
+      "leaders": [
+        "The Grandmother Tree & Queen Marika (Shaman Origin)",
+        "Iron Fist Alexander",
+        "Jar-Bairn & Potentate Diallos Hoslow"
+      ],
+      "headquarters": "Shaman Village (Hinterland) / Bonny Gaols (Corrupted) / Jarburg (Liurnia)",
+      "ideology": "Contrast between the peaceful tree-venerating Numen Shamans whose flesh melded harmoniously, their horrific exploitation inside Hornsent saint-jars, and the redeemed, honorable Warrior Jars of the Lands Between.",
+      "history": "Annihilated in their homeland when Bonny Village's caterpillar-masked Potentates stuffed them alive with criminals into subterranean Greatjars, the Shamans left a dual legacy: their descendant Queen Marika banned living-victim jar torture across the Lands Between, transforming **Living Jars** instead into gentle, sentient funerary guardians who gathered *already-fallen* battlefield corpses to nourish Minor Erdtrees—producing peaceful **Jarburg** (defended to the death by smooth-handed Potentate Diallos for young Jar-Bairn) and the mighty champion **Iron Fist Alexander**.",
+      "citations": [
+        {
+          "type": "item",
+          "source": "Greatjar",
+          "quote": "They offer their prayers to the innards of the greatjars, such that they might be reborn one day into sainthood. This is the cycle of death and rebirth, taken into the hands of mortal men."
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "limgrave",
+      "name": "Limgrave",
+      "dlc": "Base Game",
+      "overview": "The temperate, emerald-cliffed southern threshold of the Lands Between where newly awakened Tarnished first step into the light of the Erdtree. Once an ancient kingdom of raging tempests ruled by the Storm Lord and the proud Stormhawks before First Elden Lord Godfrey conquered its heights, Limgrave fell during the Shattering under the decadent, limb-harvesting tyranny of Godrick the Grafted until Nepheli Loux restored honorable governance.",
+      "subregions": [
+        {
+          "name": "Chapel of Anticipation & Stranded Graveyard",
+          "lore": "Sea-girt cliffside chapel where returning Tarnished awaken beside their murdered Finger Maiden before washing ashore into the Fringefolk Hero's Grave cavern where Torrent and Melina first find them."
+        },
+        {
+          "name": "West Limgrave & Stormhill",
+          "lore": "Rolling plains dotted with the ruined Church of Elleh, Gatefront garrison, Agheel's shallow lake, Limgrave Colosseum, and Stormhill Shack where Roderika mourns her grafted chrysalid companions."
+        },
+        {
+          "name": "Mistwood & Fort Haight",
+          "lore": "Dense eastern forest haunted by Half-Wolf Blaidd atop the Uhl-era Mistwood Ruins—later pierced by the falling-star crater leading into Nokron—bordering the Third Church of Marika and Kenneth Haight's blood-knight-occupied fort."
+        },
+        {
+          "name": "Stormveil Castle",
+          "lore": "Ancient wind-carved fortress pocked by Shattering siege scars; hides Godwyn's sprouting Deathroot corpse-visage in its deepest cellar beneath Godrick the Grafted's limb-strewn court."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Margit, the Fell Omen",
+        "Godrick the Grafted",
+        "Melina",
+        "White Mask Varré",
+        "Half-Wolf Blaidd",
+        "Nepheli Loux",
+        "Kenneth Haight",
+        "Gatekeeper Gostoc",
+        "Roderika",
+        "Sorcerer Rogier",
+        "Flying Dragon Agheel"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "The Stormhawk King",
+          "quote": "Ashes of a hawk revered by all others as sovereign back in the days when Stormveil's winds still raged like no other."
+        }
+      ]
+    },
+    {
+      "id": "weeping_peninsula",
+      "name": "Weeping Peninsula",
+      "dlc": "Base Game",
+      "overview": "A rain-lashed, melancholy headland south of Limgrave across the Bridge of Sacrifice, named for its unceasing downpours. Historically the final southern holdout crushed by Godfrey's unification campaign and the site where Queen Marika promised returning Grace to her exiled warriors after death, the peninsula now festers with Misbegotten slave rebellion and the earliest stirrings of the Frenzied Flame.",
+      "subregions": [
+        {
+          "name": "Church of Pilgrimage & Fourth Church of Marika",
+          "lore": "Northern cliffside sanctuaries preserving Queen Marika's Spoken Echoes to Godfrey's banished warriors alongside ancient ghostflame Deathbird hunting grounds."
+        },
+        {
+          "name": "Ailing Village & Callu Baptismal Church",
+          "lore": "Rat-and-peasant settlement above the central bluff driven mad by the yellow sickness of the Frenzied Flame."
+        },
+        {
+          "name": "Castle Morne",
+          "lore": "Sea-battered southern fortress commanded by Edgar during a bloody Leonine Misbegotten uprising over the legendary revenger's blade, the Grafted Blade Greatsword."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Leonine Misbegotten",
+        "Castellan Edgar",
+        "Irina of Morne",
+        "Ancient Hero of Zamor (Weeping Evergaol)"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Grafted Blade Greatsword",
+          "quote": "The storied sword of Castle Morne. A revenger's weapon, it is burdened with oceans of anger and regret."
+        }
+      ]
+    },
+    {
+      "id": "liurnia_of_the_lakes",
+      "name": "Liurnia of the Lakes",
+      "dlc": "Base Game",
+      "overview": "A vast, mist-veiled basin of silver wetlands, sheer glintstone cliffs, and slowly sinking alabaster towns stretching north of Stormveil. Homeland of both the fiercely independent Academy of Raya Lucaria and the lunar House of Caria, Liurnia embodies the historic rivalry and marriage between celestial sorcery and Erdtree faith.",
+      "subregions": [
+        {
+          "name": "Academy of Raya Lucaria & Academy Gate Town",
+          "lore": "Sprawling island university towering over sunken rooftops; ruled by stone-crowned Conspectus scholars who locked broken-hearted Queen Rennala inside the Grand Library."
+        },
+        {
+          "name": "Caria Manor & Three Sisters",
+          "lore": "Ancestral northern seat of the Carian queens guarded by spectral Fingercreepers and Royal Knight Loretta, leading out to Ranni's, Renna's, and Seluvis's Rises."
+        },
+        {
+          "name": "Eastern Plateau, Church of Vows & Jarburg",
+          "lore": "Highland ridge housing Turtle Pope Miriel at the Church of Vows—where Radagon wed Rennala—the Carian Study Hall, Festering Vyke's Frenzied Flame Village outskirts, and peaceful Jarburg tucked down the cliff."
+        },
+        {
+          "name": "Village of the Albinaurics & Moonlight Altar",
+          "lore": "Dark cavern village of persecuted first-generation Albinaurics tucked beneath the towering southwest plateau of Moonlight Altar—Caria's starlight wedding plateau and Cathedral of Manus Celes accessible only past Astel."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Rennala, Queen of the Full Moon",
+        "Lunar Princess Ranni",
+        "War Counselor Iji",
+        "Preceptor Seluvis & Pidia",
+        "Miriel, Pastor of Vows",
+        "Sorcerer Thops",
+        "Latenna & Old Albus",
+        "Hyetta",
+        "Blackguard Big Boggart",
+        "Jar-Bairn",
+        "Glintstone Dragon Smarag & Adula",
+        "Alecto, Black Knife Ringleader"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Celestial Dew",
+          "quote": "Allows one to carry out an Absolution at the Church of Vows, reversing all antagonizations. Once upon a time, the stars of the night sky guided fate, and this is a recollection of those times."
+        }
+      ]
+    },
+    {
+      "id": "caelid_and_dragonbarrow",
+      "name": "Caelid & Greyoll's Dragonbarrow",
+      "dlc": "Base Game",
+      "overview": "Once a rugged arid wildland of gravity sorcerers and ancient dragon roosts east of Limgrave, Caelid was transformed at the climax of the Shattering into a crimson fungal wasteland when Malenia unleashed the first Scarlet Aeonia upon Starscourge Radahn—leaving Redmane survivors burning endless quarantine fires against giant mutated crows, dogs, and Kindred of Rot.",
+      "subregions": [
+        {
+          "name": "Swamp of Aeonia & Heart of Aeonia",
+          "lore": "Boiling crimson lake of Scarlet Rot marking ground zero of Malenia's first bloom, still patrolled by lone Cleanrot survivor Commander O'Neil."
+        },
+        {
+          "name": "Sellia, Town of Sorcery",
+          "lore": "Hillside town founded by Nox descendants who mastered invisible night-sorceries and hosted the Alabaster mentor who taught young Radahn and Gaius gravitational magic; bordered by Sage Gowry's shack and Millicent's church."
+        },
+        {
+          "name": "Redmane Castle & The Wailing Dunes",
+          "lore": "Sea-cliff fortress where Castellan Jerren hosts the Radahn Festival overlooking the vast sand battlefield roamed by rot-crazed Starscourge Radahn."
+        },
+        {
+          "name": "Greyoll's Dragonbarrow & Bestial Sanctum",
+          "lore": "High northern plateau inhabited by gigantic mother-of-drakes Greyoll, Fort Faroth, the Divine Tower of Caelid (hiding the Godslayer's Greatsword), and Farum-styled Bestial Sanctum where Gurranq/Maliketh devours Deathroot."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Starscourge Radahn",
+        "Commander O'Neil",
+        "Millicent",
+        "Sage Gowry",
+        "Witch-Hunter Jerren",
+        "Iron Fist Alexander",
+        "Beast Clergyman Gurranq",
+        "Elder Dragon Greyoll & Decaying Ekzykes"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Remembrance of the Starscourge",
+          "quote": "The Red Lion General wielded gravitational powers which he learned in Sellia during his younger days."
+        }
+      ]
+    },
+    {
+      "id": "altus_plateau",
+      "name": "Altus Plateau",
+      "dlc": "Base Game",
+      "overview": "The sun-drenched, autumn-gold imperial heartland surrounding the Royal Capital, reached via the rune-powered Grand Lift of Dectus or the Magma Wyrm's Ruin-Strewn Precipice. Beneath its gilded wheatfields and highway monuments lie eerie pockets of decay: wormface-haunted valleys, skin-flaying windmill festivals, and rot-poisoned border castles.",
+      "subregions": [
+        {
+          "name": "Altus Highway & Minor Erdtree Valley",
+          "lore": "Monumental royal avenue where Goldmask contemplates the Golden Order, Ancient Dragon Lansseax swoops down in red lightning, and Death-blighted Wormfaces prowl the misty wood below."
+        },
+        {
+          "name": "Dominula, Windmill Village",
+          "lore": "Flower-crowned hilltop village whose laughing maidens perform pagan skin-flaying dances under the tutelage of a resident Godskin Apostle."
+        },
+        {
+          "name": "The Shaded Castle",
+          "lore": "Swamp-sunk northern keep of executioner House Marais—where rot-obsessed Maleigh Marais lost his ancestral castle and sword to condemned killer Elemer of the Briar."
+        },
+        {
+          "name": "Capital Outskirts & Minor Erdtree Church",
+          "lore": "Heavily fortified twin-wall glacis scarred by Radahn's Second Siege of Leyndell, preserving Marika's Spoken Echo inaugurating Fundamentalist inquiry."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Ancient Dragon Lansseax",
+        "Elemer of the Briar",
+        "Godskin Apostle (Dominula)",
+        "Draconic Tree Sentinel",
+        "Goldmask & Brother Corhyn",
+        "Millicent",
+        "Boc the Seamster"
+      ],
+      "citations": [
+        {
+          "type": "dialogue",
+          "source": "Melina",
+          "quote": "I declare mine intent, to search the depths of the Golden Order. Through understanding of the proper way, our faith, our grace, is increased."
+        }
+      ]
+    },
+    {
+      "id": "mt_gelmir",
+      "name": "Mt. Gelmir",
+      "dlc": "Base Game",
+      "overview": "Jagged basalt volcano towering northwest of Altus Plateau, scarred by the bloodiest, madness-inducing siege of the Shattering Wars and ruled from within its magma caldera by Praetor Rykard, Eiglay the God-Devouring Serpent, and Lady Tanith's Tarnished-hunting Recusants.",
+      "subregions": [
+        {
+          "name": "Seethewater River & Hermit Village",
+          "lore": "Boiling sulfur canyon wrapping around the volcano's flank to a ruined sorcerers' hamlet where crystallized Primeval Sorcerer Azur sits in eternal silent meditation."
+        },
+        {
+          "name": "Siege Campsites & Ninth Mt. Gelmir Campsite",
+          "lore": "Ash-choked vertical battlegrounds strewn with broken siege towers, Abductor Virgins, Frenzied Leyndell troops, and a crater-rim Full-Grown Fallingstar Beast."
+        },
+        {
+          "name": "Volcano Manor & Prison Town",
+          "lore": "Velvet-draped noble estate masking subterranean torture cages, the Temple of Eiglay's shed serpent skin, and Rykard's skull-carpeted magma lair."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Rykard, Lord of Blasphemy / God-Devouring Serpent",
+        "Godskin Noble (Temple of Eiglay)",
+        "Lady Tanith",
+        "Rya / Zorayas",
+        "Knight Bernahl",
+        "Diallos Hoslow",
+        "Patches",
+        "Primeval Sorcerer Azur"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Blasphemous Blade",
+          "quote": "Sacred sword of Rykard, Lord of Blasphemy. Remains of the countless heroes he has devoured writhe upon the surface of this blade."
+        }
+      ]
+    },
+    {
+      "id": "leyndell_royal_capital",
+      "name": "Leyndell, Royal Capital & Subterranean Shunning-Grounds",
+      "dlc": "Base Game",
+      "overview": "The golden metropolis built directly at the foot of the Erdtree—crown jewel of Queen Marika's empire, pierced in antiquity by the petrified carcass of Ancient Dragon Gransax, defended in secret by Veiled Monarch Morgott, hollowed underneath by the Omen prison of the Shunning-Grounds and the tomb of the Three Fingers, and ultimately buried beneath mountains of grey ash once Maliketh's Rune of Death is unbound.",
+      "subregions": [
+        {
+          "name": "Royal Quarters, Fortified Manor & Gransax's Bolt",
+          "lore": "Gilded avenues sealed behind corpse-wax doors, dominated by Gransax's colossal stone spear and the original earthly Fortified Manor upon which Roundtable Hold is modeled."
+        },
+        {
+          "name": "Erdtree Sanctuary, Queen's Bedchamber & Elden Throne",
+          "lore": "Upper sacred precinct housing Godfrey's Golden Shade, the Golden Order Principia, Marika's bedchamber echoes, Morgott's throne arena, and the Radagon-latticed doorway into the Erdtree's stone interior."
+        },
+        {
+          "name": "Subterranean Shunning-Grounds & Frenzied Flame Proscription",
+          "lore": "Labyrinthine sewer gaol where royal Omen twins Morgott and Mohg were chained and the Dung Eater festers—plunging past Mohg's illusion into the tragic mass grave of the Nomadic Merchants' Great Caravan and the Three Fingers."
+        },
+        {
+          "name": "Leyndell, Ashen Capital",
+          "lore": "Post-Farum Azula ruin of the capital drowned beneath towering dunes of Erdtree ash, setting the stage for final duels against Sir Gideon Ofnir and Godfrey / Hoarah Loux."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Morgott, the Omen King",
+        "Godfrey, First Elden Lord / Hoarah Loux",
+        "Sir Gideon Ofnir, the All-Knowing",
+        "Radagon of the Golden Order & Elden Beast",
+        "Mohg, the Omen",
+        "Dung Eater",
+        "Goldmask",
+        "Hyetta & The Three Fingers"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Remembrance of the Omen King",
+          "quote": "Though born one of the graceless Omen, Morgott took it upon himself to become the Erdtree's protector."
+        }
+      ]
+    },
+    {
+      "id": "mountaintops_and_snowfield",
+      "name": "Mountaintops of the Giants & Consecrated Snowfield",
+      "dlc": "Base Game",
+      "overview": "Forbidden, blizzard-scoured northern roof of the continent beyond the Grand Lift of Rold. Its eastern peaks hold the ancient Astrologers' Stargazers' Ruins, the massacred corpses of the Fire Giants, and the undying Forge of the Flame of Ruin, while its western hidden valley—the Consecrated Snowfield—shelters the secret path to both Mohgwyn Palace and Miquella's Haligtree.",
+      "subregions": [
+        {
+          "name": "Zamor Ruins & Guardians' Garrison",
+          "lore": "Frost-cursed stronghold of Leyndell's ancient Zamor allies leading past Chief Guardian Arghanthy's Fire Monk fortress and the First Church of Marika."
+        },
+        {
+          "name": "Castle Sol",
+          "lore": "Spectral mountain keep commanded by peg-legged Veteran Niall, where Miquella's followers failed to summon a solar Eclipse to restore Godwyn's lost soul."
+        },
+        {
+          "name": "Flame Peak & Forge of the Giants",
+          "lore": "Colossal Rauh-masonry cauldron tended eternally by the last cursed Fire Giant, where Melina burns as Kindling Maiden to ignite the Erdtree."
+        },
+        {
+          "name": "Consecrated Snowfield & Ordina, Liturgical Town",
+          "lore": "Whiteout valley accessible only with both halves of the Haligtree Secret Medallion; home to Yelough Anix's frenzy ruin, Apostate Derelict's giant Albinauric Phillia, and Ordina's invisible Black Knife evergaol."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Fire Giant",
+        "Commander Niall",
+        "Borealis the Freezing Fog",
+        "Great Wyrm Theodorix",
+        "Astel, Stars of Darkness",
+        "Shabriri",
+        "Latenna & Phillia"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Remembrance of the Fire Giant",
+          "quote": "Upon realizing the flames of their forge would never die, Queen Marika marked him with a curse. \"O trifling giant, mayest thou tend thy flame for eternity.\""
+        }
+      ]
+    },
+    {
+      "id": "miquellas_haligtree",
+      "name": "Miquella's Haligtree & Elphael",
+      "dlc": "Base Game",
+      "overview": "Towering white sanctuary-tree planted on the northern Arctic coast and watered from saplinghood with Empyrean Miquella's own blood to offer a haven free of Golden Order prejudice—now hollowed out and decaying from Scarlet Rot since Mohg ripped Miquella's cocoon from its roots while Malenia slept.",
+      "subregions": [
+        {
+          "name": "Haligtree Canopy & Haligtree Town",
+          "lore": "High white boughs patrolled by Oracle Envoys trumpeting a new age above timber cottages sheltering Misbegotten and Royal Knight Loretta."
+        },
+        {
+          "name": "Elphael, Brace of the Haligtree",
+          "lore": "Magnificent semi-circular flying-buttress fortress bracing the splitting trunk of the Haligtree, garrisoned by Cleanrot Knights and rotten Crystalians."
+        },
+        {
+          "name": "Roots of the Haligtree",
+          "lore": "Subterranean root-chamber hollowed into Miquella's human-shaped bark silhouette where Malenia awaits her brother's return and blooms into the Goddess of Rot."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Loretta, Knight of the Haligtree",
+        "Malenia, Blade of Miquella / Goddess of Rot",
+        "Millicent"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Scarlet Aeonia",
+          "quote": "Each time the scarlet flower blooms, Malenia's rot advances. It has bloomed twice already. With the third bloom, she will become a true goddess."
+        }
+      ]
+    },
+    {
+      "id": "crumbling_farum_azula",
+      "name": "Crumbling Farum Azula",
+      "dlc": "Base Game",
+      "overview": "Prehistoric aerial capital and royal mausoleum of the Ancient Dragons and five-fingered Beastmen, shattered by a falling star in antiquity and suspended perpetually inside an eastern cyclone warping time itself—vault of Maliketh's sealed Destined Death and seat of Dragonlord Placidusax.",
+      "subregions": [
+        {
+          "name": "Tempest-Facing Balcony & Beastman Mausoleums",
+          "lore": "Orbiting rings of entombment masonry packed with thousands of interred Beastman skeletons and swooping red-lightning Ancient Dragons."
+        },
+        {
+          "name": "Dragon Temple & Maliketh's Sanctum",
+          "lore": "Central liturgical halls contested by the infiltrating Godskin Duo, leading up the great bridge to Maliketh's chamber beneath the primeval Elden Ring relief."
+        },
+        {
+          "name": "Heart of the Storm Beyond Time",
+          "lore": "Time-rewound colosseum floating inside the eye of the central tornado where two-headed Dragonlord Placidusax meditates—the sole place where Miquella's Needle can subdue Chaos."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Godskin Duo",
+        "Maliketh, the Black Blade",
+        "Dragonlord Placidusax",
+        "Iron Fist Alexander",
+        "Recusant Bernahl"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Placidusax's Ruin",
+          "quote": "These are the dying wails of the Dragonlord who once dwelled eternally beyond time."
+        }
+      ]
+    },
+    {
+      "id": "siofra_and_nokron",
+      "name": "Siofra River, Nokron & Mohgwyn Palace",
+      "dlc": "Both",
+      "overview": "Vast eastern subterranean cavern illuminated by a counterfeit starry firmament. Along its lower riverbanks stand Uhl/Uld ruins tended by horned Ancestral Followers; along its upper cliffs sprawl the treasonous Nox towers of Nokron; and across an abyssal blood-swamp rises Mohgwyn Dynasty Mausoleum—gateway via Miquella's withered arm into the Realm of Shadow.",
+      "subregions": [
+        {
+          "name": "Siofra River Bank & Hallowhorn Grounds",
+          "lore": "Verdant underground river basin dotted with eight flame-pillars and the deer-carcasses of the Ancestor Spirit and Regal Ancestor Spirit."
+        },
+        {
+          "name": "Nokron, Eternal City & Night's Sacred Ground",
+          "lore": "Upper Nox metropolis unlocked by Radahn's falling star, guarded by Silver Tears, the Mimic Tear, and a giant dead Finger-slaying throne housing the Fingerslayer Blade."
+        },
+        {
+          "name": "Mohgwyn Dynasty Mausoleum",
+          "lore": "Crimson acropolis adapted from ancient Uhl masonry where Mohg, Lord of Blood communed with the Formless Mother before Miquella's abducted cocoon—later visited by Needle Knight Leda."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Mohg, Lord of Blood",
+        "Mimic Tear",
+        "Regal Ancestor Spirit",
+        "Valiant Gargoyles",
+        "White Mask Varré",
+        "Needle Knight Leda"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Remembrance of the Blood Lord",
+          "quote": "Wishing to raise Miquella to full godhood, Mohg wished to become his consort, taking the role of monarch."
+        }
+      ]
+    },
+    {
+      "id": "ainsel_nokstella_lake_of_rot",
+      "name": "Ainsel River, Nokstella & Lake of Rot",
+      "dlc": "Base Game",
+      "overview": "Western subterranean waterway flowing beneath Liurnia from Uhl Palace Ruins and Dragonkin caverns down through the silver waterways of Nokstella into the toxic scarlet subterranean sea where the Blind Swordsman sealed the ancient God of Rot—plunging finally into Astel's starry void.",
+      "subregions": [
+        {
+          "name": "Ainsel River & Uhl Palace Ruins",
+          "lore": "Giant ant tunnels and Claymen temple ruins overseen by an unfinished Dragonkin Soldier beneath a giant seated skeleton throne."
+        },
+        {
+          "name": "Nokstella, Eternal City",
+          "lore": "Water-channeled sister city to Nokron that once venerated the lost Black Moon; scene of Miniature Ranni's confrontation with the Two Fingers' Baleful Shadow."
+        },
+        {
+          "name": "Lake of Rot, Grand Cloister & Astel's Cavern",
+          "lore": "Boiling subterranean ocean of pure Scarlet Rot pooling above the sealed Outer God of Rot, ending in a waterfall coffin drop into the cosmic lair of Astel, Naturalborn of the Void."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Dragonkin Soldier of Nokstella",
+        "Baleful Shadow",
+        "Astel, Naturalborn of the Void",
+        "Miniature Ranni"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Moon of Nokstella",
+          "quote": "This talisman represents the lost black moon. The moon of Nokstella was the guide of countless stars."
+        }
+      ]
+    },
+    {
+      "id": "deeproot_depths",
+      "name": "Deeproot Depths",
+      "dlc": "Base Game",
+      "overview": "Sacred subterranean nexus directly beneath Leyndell and the Erdtree where the Greatroots once connected every catacomb in the Lands Between—now choked by black Deathroot cysts radiating outward from Godwyn's monstrous living cadaver atop the ruins of the buried Nameless Eternal City.",
+      "subregions": [
+        {
+          "name": "The Nameless Eternal City",
+          "lore": "Third ruined Nox metropolis stripped of its artificial starry sky by Astel and crushed beneath the Erdtree's roots, guarded by Crucible Knight Siluria and headless Mausoleum Soldiers."
+        },
+        {
+          "name": "Prince of Death's Throne",
+          "lore": "Cavernous root-altar dominated by the colossal clam-faced, fish-tailed corpse of Godwyn the Golden, where Fia slumbers to face Lichdragon Fortissax and gestate the Duskborn Mending Rune."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Lichdragon Fortissax",
+        "Crucible Knight Siluria",
+        "Fia, the Deathbed Companion",
+        "D's Twin Brother Devin"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Remembrance of the Lichdragon",
+          "quote": "After Godwyn the Golden became the Prince of Death, the ancient dragon fought long and hard against the Death within its companion."
+        }
+      ]
+    },
+    {
+      "id": "gravesite_plain",
+      "name": "Gravesite Plain & Belurat, Tower Settlement",
+      "dlc": "Shadow of the Erdtree",
+      "overview": "Ash-darkened southern plateau of the veiled Realm of Shadow strewn with tens of thousands of glowing spirit-gravestones, stalking Furnace Golems, and the Suppressing Pillar marking the ancient geographic center of the Lands Between—rising west into the ruined Hornsent metropolis of Belurat and northeast into Rellana's moon-lit bastion of Castle Ensis.",
+      "subregions": [
+        {
+          "name": "Scorched Ruins, Three-Path Cross & Suppressing Pillar",
+          "lore": "Entry plains burned flat by Messmer's vanguard, where Miquella's charmed followers first gather around his earliest divested-flesh Crosses and the ancient tower proclaiming where all manners of Death wash up."
+        },
+        {
+          "name": "Belurat, Tower Settlement & Belurat Gaol",
+          "lore": "Sprawling Hornsent lower city beneath shadow-wrapped Enir-Ilim; home to the bitter Hornsent Grandam, spider-scorpions, and the rooftop Divine Beast Dancing Lion, with a freezing jar-saint dungeon beneath."
+        },
+        {
+          "name": "Ellac River & Castle Ensis",
+          "lore": "Deep waterfall gorge spanned by the fortified Carian-Crusader bridge-keep where Princess Rellana, Twin Moon Knight guards the pass into Scadu Altus."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Divine Beast Dancing Lion",
+        "Rellana, Twin Moon Knight",
+        "Blackgaol Knight",
+        "Needle Knight Leda",
+        "Redmane Freyja",
+        "Pureblood Knight Sir Ansbach",
+        "Moore",
+        "Hornsent",
+        "Hornsent Grandam",
+        "Thiollier"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Divine Beast Head",
+          "quote": "Ritual headwear in the form of a divine beast's head, used to perform the lion dance. Worn by the very finest of the sculpted keepers."
+        }
+      ]
+    },
+    {
+      "id": "cerulean_coast_and_fissure",
+      "name": "Cerulean Coast, Charo's Hidden Grave & Stone Coffin Fissure",
+      "dlc": "Shadow of the Erdtree",
+      "overview": "Breathtaking dual-hued southern coastline of the Realm of Shadow carpeted on its lower shelf in glowing blue spirit-blossoms and beached prehistoric Stone Coffins, crowned above by crimson spirit-poppies at Charo's Hidden Grave—and cleft at its southernmost tip by the subterranean chasm where Miquella abandoned St. Trina.",
+      "subregions": [
+        {
+          "name": "Cerulean Coast & Finger Ruins of Rhia",
+          "lore": "Azure flower fields littered with titanic stone bull-ships and guarded by a Ghostflame Dragon, bordering the vast eastern impact crater of Metyr's first Finger Ruin."
+        },
+        {
+          "name": "Charo's Hidden Grave & Lamenter's Gaol",
+          "lore": "Blood-red upper plateau of Tibia Mariners, Death Rite Birds, and ancient Gravebirds overlooking the sea."
+        },
+        {
+          "name": "Stone Coffin Fissure & Garden of Deep Purple",
+          "lore": "Abyssal underground shipyard of stacked megalithic coffins oozing silver-blue Putrescence; where Miquella abandoned 'my love' and the Putrescent Knight guards dying St. Trina."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Putrescent Knight",
+        "St. Trina",
+        "Thiollier",
+        "Ghostflame Dragon",
+        "Demi-Human Queen Marigga",
+        "Dancer of Ranah",
+        "Lamenter"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Velvet Sword of St. Trina",
+          "quote": "When St. Trina was abandoned, the faint, light-purple mists coalesced into an intoxicating deep-purple cloud."
+        }
+      ]
+    },
+    {
+      "id": "jagged_peak",
+      "name": "Jagged Peak & Foot of the Jagged Peak",
+      "dlc": "Shadow of the Erdtree",
+      "overview": "Apocalyptic southeastern volcanic mountain perpetually hammered by crimson lightning storms and strewn with the torn carcasses of lesser drakes—refuge of ancient traitor Bayle the Dread since his prehistoric duel with Dragonlord Placidusax, and birthplace of Dragon Communion.",
+      "subregions": [
+        {
+          "name": "Dragon's Pit & Grand Altar of Dragon Communion",
+          "lore": "Subterranean drake-warrior trial cavern opening onto the gigantic petrified corpse of an ancient dragon where Priestess Florissax tends the eternal Communion flame."
+        },
+        {
+          "name": "Jagged Peak Ascent & Summit Crater",
+          "lore": "Vertiginous spiritspring ridges guarded by Ancient Dragon Senessax, culminating in the scorched caldera where Igon and the Tarnished confront Bayle the Dread."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Bayle the Dread",
+        "Ancient Dragon Senessax",
+        "Ancient Dragon-Man",
+        "Igon",
+        "Dragon Communion Priestess Florissax"
+      ],
+      "citations": [
+        {
+          "type": "dialogue",
+          "source": "Dragon Communion Priestess Florissax",
+          "quote": "Now, seek the jagged peak. There you will find Bayle, the oldest, and vilest, of all dragons."
+        }
+      ]
+    },
+    {
+      "id": "scadu_altus_and_shadow_keep",
+      "name": "Scadu Altus, Shadow Keep & The Hinterland",
+      "dlc": "Shadow of the Erdtree",
+      "overview": "Strategic and historical nexus of the Realm of Shadow sitting directly beneath the sap-bleeding Scadutree. Encompasses Messmer's military encampments, the jar-butchery horrors of Bonny Village, Count Ymir's Cathedral above buried Metyr, the labyrinthine archives of the Shadow Keep, and—hidden behind a secret prayer to Marika's statue—the quiet golden flowers of Queen Marika's ancestral Shaman Village.",
+      "subregions": [
+        {
+          "name": "Moorth Ruins & Bonny Village",
+          "lore": "Shattered town where Dryleaf Dane spars, bordering the ravine village where caterpillar-masked Greater Potentates whipped and butchered Hinterland Shamans into Greatjars."
+        },
+        {
+          "name": "Cathedral of Manus Metyr & Finger Ruins of Miyr",
+          "lore": "Gothic star-cathedral of High Priest Count Ymir and Swordhand Jolán built directly over the submerged cosmic microcosm of broken Metyr, Mother of Fingers."
+        },
+        {
+          "name": "Shadow Keep, Specimen Storehouse & Scadutree Base",
+          "lore": "Colossal black fortress housing the Golden Hippopotamus, flooded Church District, seven-story Hornsent archive where Ansbach reads the Secret Rite Scroll, Messmer's Dark Chamber, Gaius's courtyard, and the bleeding Scadutree Avatar."
+        },
+        {
+          "name": "Hinterland, Shaman Village & Finger Ruins of Dheo",
+          "lore": "Secret northeastern pasture watched by Fallingstar Beasts and Tree Sentinels where empty Shaman Village preserves Marika's Minor Erdtree and her severed Golden Braid beside the vast Dheo Finger crater."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Messmer the Impaler / Base Serpent Messmer",
+        "Metyr, Mother of Fingers",
+        "Commander Gaius",
+        "Scadutree Avatar",
+        "Golden Hippopotamus",
+        "Count Ymir & Swordhand of Night Jolán",
+        "Pureblood Knight Sir Ansbach",
+        "Redmane Freyja",
+        "Fire Knight Queelign",
+        "Dryleaf Dane"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Minor Erdtree",
+          "quote": "Marika bathed the village of her home in gold, knowing full well that there was no one to heal."
+        }
+      ]
+    },
+    {
+      "id": "abyssal_woods",
+      "name": "Abyssal Woods & Midra's Manse",
+      "dlc": "Shadow of the Erdtree",
+      "overview": "Lightless, quarantined sunken forest deep south of Shadow Keep's Darklight Catacombs where even spectral steed Torrent is too terrified to materialize. Infected thoroughly by the yellow spores of the Frenzied Flame, its misty fern-groves are patrolled by Aging Untouchables guarding the Hornsent-condemned estate of Midra and Nanaya.",
+      "subregions": [
+        {
+          "name": "Forsaken Graveyard & Abandoned Church",
+          "lore": "Entry cliff below Elder Inquisitor Jori's catacomb exit where Hornsent warning-stelae forbid any soul from disturbing the sealed contagion."
+        },
+        {
+          "name": "Midra's Manse",
+          "lore": "Decaying aristocratic library filled with decapitated inquisitor victims, veiled portraits, Nanaya's spine-torch corpse, and impaled scholar Midra awakening as Lord of Frenzied Flame."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Midra, Lord of Frenzied Flame",
+        "Jori, Elder Inquisitor",
+        "Nanaya (Remains)",
+        "Madding Hand"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Remembrance of the Lord of Frenzied Flame",
+          "quote": "As the golden barbs inflicted eternal agony upon him, Midra held fast to Nanaya's entreaty: \"Endure.\" The word was a curse."
+        }
+      ]
+    },
+    {
+      "id": "ancient_ruins_of_rauh",
+      "name": "Ancient Ruins of Rauh & Rauh Base",
+      "dlc": "Shadow of the Erdtree",
+      "overview": "Verdant, waterfall-draped cyclopean ruins towering northwest of Shadow Keep—the oldest surviving architectural monument in Elden Ring, predating Hornsent and Erdtree alike with octagonal aqueducts, sprite-burrow sanctuaries, Crucible seeker Devonia, and the scorched Church of the Bud housing Enir-Ilim's Sealing Tree.",
+      "subregions": [
+        {
+          "name": "Rauh Base & Temple Town Ruins",
+          "lore": "Lush canyon floor at the mountain's foot scattered with giant golems, Taylew's Ruined Forge, and ancient two-handed sword talismans."
+        },
+        {
+          "name": "Rauh East & West Viaducts",
+          "lore": "Sky-high hanging jungle galleries teeming with elemental sprites, Scarlet Rot indoor marshes, Furnace Golems, and Crucible Knight Devonia."
+        },
+        {
+          "name": "Church of the Bud & The Sealing Tree",
+          "lore": "Fire-gutted sanctuary where Romina wove Scarlet Rot out of ruin, standing directly before the black Sealing Tree burned by Messmer's Kindling."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Romina, Saint of the Bud",
+        "Crucible Knight Devonia",
+        "Rugalea the Great Red Bear"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Messmer's Kindling",
+          "quote": "Burns the sealing tree said to be found at the old Rauh ruins."
+        }
+      ]
+    },
+    {
+      "id": "enir_ilim",
+      "name": "Enir-Ilim & The Gate of Divinity",
+      "dlc": "Shadow of the Erdtree",
+      "overview": "Gleaming white spiral acropolis crowning Belurat above the clouds, unveiled only after Messmer's Kindling burns the Sealing Tree. Constructed out of tens of thousands of fused, petrified Hornsent ascetics to channel a normalized Crucible spiral straight into heaven, Enir-Ilim culminates at the blood-soaked Gate of Divinity where both Queen Marika and Miquella the Kind ascended to godhood.",
+      "subregions": [
+        {
+          "name": "Spiral Tower Colonnades & Rooftops",
+          "lore": "Sunlit ash-and-marble staircases where praying corpses meld into living trees, patrolled by Spira priests, Horned Warriors, and golden Divine Bird Warriors."
+        },
+        {
+          "name": "Cleansing Chamber Anteroom",
+          "lore": "Sand-floored ritual rotunda where Needle Knight Leda and Miquella's loyalists fight to the death against the Tarnished, Sir Ansbach, and Thiollier."
+        },
+        {
+          "name": "The Gate of Divinity",
+          "lore": "Twin sky-scraping monoliths of entwined human corpses opening onto a churning firmament—site of Marika's ancient seduction and betrayal, Miquella and Promised Consort Radahn's last stand, and the quiet memory of Miquella's childhood Vow."
+        }
+      ],
+      "key_bosses_and_npcs": [
+        "Promised Consort Radahn / Radahn, Consort of Miquella",
+        "Miquella the Kind",
+        "Needle Knight Leda & Allies",
+        "Pureblood Knight Sir Ansbach",
+        "Thiollier"
+      ],
+      "citations": [
+        {
+          "type": "item",
+          "source": "Secret Rite Scroll",
+          "quote": "Few can decipher the scroll, which describes the secret rite of the divine gateway said to be found at the tower enshrouded by shadow. \"A lord will usher in a god's return, and the lord's soul will require a vessel.\""
+        }
+      ]
+    }
+  ],
+  "lineage_graph": {
+    "nodes": [
+      {
+        "id": "greater_will",
+        "name": "The Greater Will",
+        "group": "Cosmic & Outer Gods",
+        "title": "Demiurge of Order Beyond the Microcosm"
+      },
+      {
+        "id": "metyr",
+        "name": "Metyr, Mother of Fingers",
+        "group": "Cosmic & Outer Gods",
+        "title": "First Shooting Star & Abandoned Daughter"
+      },
+      {
+        "id": "elden_beast",
+        "name": "Elden Beast",
+        "group": "Cosmic & Outer Gods",
+        "title": "Vassal Beast & Living Elden Ring"
+      },
+      {
+        "id": "formless_mother",
+        "name": "The Formless Mother",
+        "group": "Cosmic & Outer Gods",
+        "title": "Outer God of Accursed Blood & Truth"
+      },
+      {
+        "id": "outer_god_of_scarlet_rot",
+        "name": "Outer God of Scarlet Rot",
+        "group": "Cosmic & Outer Gods",
+        "title": "Sealed Ancient God of Decay & Rebirth"
+      },
+      {
+        "id": "celestial_moons",
+        "name": "The Dark Moon",
+        "group": "Cosmic & Outer Gods",
+        "title": "Occult Lunar Guide of Cold Night"
+      },
+      {
+        "id": "frenzied_flame",
+        "name": "Three Fingers / Frenzied Flame",
+        "group": "Cosmic & Outer Gods",
+        "title": "Emissary of Yellow Chaos"
+      },
+      {
+        "id": "serpent_divinities",
+        "name": "Abyssal Serpent",
+        "group": "Cosmic & Outer Gods",
+        "title": "Lightless Base Serpent Within Messmer"
+      },
+      {
+        "id": "placidusax",
+        "name": "Dragonlord Placidusax",
+        "group": "Prehistoric Sovereigns & Dragons",
+        "title": "Pre-Erdtree Elden Lord Beyond Time"
+      },
+      {
+        "id": "bayle",
+        "name": "Bayle the Dread",
+        "group": "Prehistoric Sovereigns & Dragons",
+        "title": "Vile Traitor & Progenitor of Modern Drakes"
+      },
+      {
+        "id": "fortissax",
+        "name": "Lichdragon Fortissax",
+        "group": "Prehistoric Sovereigns & Dragons",
+        "title": "Mightiest Boulderstone & Sworn Friend of Godwyn"
+      },
+      {
+        "id": "lansseax",
+        "name": "Ancient Dragon Lansseax",
+        "group": "Prehistoric Sovereigns & Dragons",
+        "title": "Sister of Fortissax & Capital Cult Priestess"
+      },
+      {
+        "id": "florissax",
+        "name": "Priestess Florissax",
+        "group": "Prehistoric Sovereigns & Dragons",
+        "title": "Ancient Dragon Turned Communion Priestess"
+      },
+      {
+        "id": "gloam_eyed_queen",
+        "name": "The Gloam-Eyed Queen",
+        "group": "Prehistoric Sovereigns & Dragons",
+        "title": "Rival Empyrean of Destined Death"
+      },
+      {
+        "id": "marika",
+        "name": "Queen Marika the Eternal",
+        "group": "Godhead & Royal Consorts",
+        "title": "Shaman of the Hinterland & Vessel of the Elden Ring"
+      },
+      {
+        "id": "radagon",
+        "name": "Radagon of the Golden Order",
+        "group": "Godhead & Royal Consorts",
+        "title": "Marika's Other Self & Second Elden Lord"
+      },
+      {
+        "id": "godfrey",
+        "name": "Godfrey / Hoarah Loux",
+        "group": "Godhead & Royal Consorts",
+        "title": "First Elden Lord & Progenitor of the Tarnished"
+      },
+      {
+        "id": "serosh",
+        "name": "Beast Regent Serosh",
+        "group": "Godhead & Royal Consorts",
+        "title": "Golden Lion Counselor Bound to Godfrey"
+      },
+      {
+        "id": "rennala",
+        "name": "Rennala, Queen of the Full Moon",
+        "group": "Carian Royal House",
+        "title": "Matriarch of Caria & Master of Raya Lucaria"
+      },
+      {
+        "id": "rellana",
+        "name": "Rellana, Twin Moon Knight",
+        "group": "Carian Royal House",
+        "title": "Younger Sister of Rennala & Sword of Messmer"
+      },
+      {
+        "id": "maliketh",
+        "name": "Maliketh, the Black Blade",
+        "group": "Godhead & Royal Consorts",
+        "title": "Marika's Shadowbound Half-Brother & Keeper of Death"
+      },
+      {
+        "id": "messmer",
+        "name": "Messmer the Impaler",
+        "group": "Hidden Children of Fire",
+        "title": "Marika's Veiled Son & Leader of the Crusade"
+      },
+      {
+        "id": "melina",
+        "name": "Melina",
+        "group": "Hidden Children of Fire",
+        "title": "Messmer's Younger Sister & Kindling Maiden"
+      },
+      {
+        "id": "godwyn",
+        "name": "Godwyn the Golden",
+        "group": "Golden Lineage",
+        "title": "Scion of Gold & Soulless Prince of Death"
+      },
+      {
+        "id": "morgott",
+        "name": "Morgott, the Omen King",
+        "group": "Golden Lineage",
+        "title": "Omen Twin & Veiled Grace-Given Monarch"
+      },
+      {
+        "id": "mohg",
+        "name": "Mohg, Lord of Blood",
+        "group": "Golden Lineage",
+        "title": "Omen Twin, Monarch of Blood & Vessel Corpse"
+      },
+      {
+        "id": "godefroy",
+        "name": "Godefroy the Grafted",
+        "group": "Golden Lineage",
+        "title": "Imprisoned Scion of the First Leyndell Siege"
+      },
+      {
+        "id": "godrick",
+        "name": "Godrick the Grafted",
+        "group": "Golden Lineage",
+        "title": "Distant Golden Lineage Descendant of Stormveil"
+      },
+      {
+        "id": "nepheli_loux",
+        "name": "Nepheli Loux",
+        "group": "Golden Lineage",
+        "title": "Badlands Kin of Hoarah Loux & Lady of Limgrave"
+      },
+      {
+        "id": "ranni",
+        "name": "Lunar Princess Ranni",
+        "group": "Carian Demigods",
+        "title": "Empyrean of the Dark Moon"
+      },
+      {
+        "id": "blaidd",
+        "name": "Half-Wolf Blaidd",
+        "group": "Carian Demigods",
+        "title": "Ranni's Shadowbound Stepbrother"
+      },
+      {
+        "id": "radahn",
+        "name": "Starscourge / Promised Consort Radahn",
+        "group": "Carian Demigods",
+        "title": "Conqueror of the Stars & Consort of Miquella"
+      },
+      {
+        "id": "rykard",
+        "name": "Praetor Rykard",
+        "group": "Carian Demigods",
+        "title": "Lord of Blasphemy"
+      },
+      {
+        "id": "eiglay",
+        "name": "Eiglay, God-Devouring Serpent",
+        "group": "Carian Demigods",
+        "title": "Immortal Great Serpent of Mt. Gelmir"
+      },
+      {
+        "id": "lady_tanith",
+        "name": "Lady Tanith",
+        "group": "Carian Demigods",
+        "title": "Consort of Rykard & Matriarch of Volcano Manor"
+      },
+      {
+        "id": "rya_zorayas",
+        "name": "Rya / Zorayas",
+        "group": "Carian Demigods",
+        "title": "Adopted Daughter Born of Serpent Ritual"
+      },
+      {
+        "id": "miquella",
+        "name": "Miquella the Kind",
+        "group": "Twin Prodigies & Offshoots",
+        "title": "Empyrean of Unalloyed Gold & Ascended God"
+      },
+      {
+        "id": "st_trina",
+        "name": "St. Trina",
+        "group": "Twin Prodigies & Offshoots",
+        "title": "Miquella's Divested Love & Lady of Velvet Sleep"
+      },
+      {
+        "id": "malenia",
+        "name": "Malenia, Blade of Miquella",
+        "group": "Twin Prodigies & Offshoots",
+        "title": "Twin Empyrean & Goddess of Rot"
+      },
+      {
+        "id": "millicent",
+        "name": "Millicent",
+        "group": "Twin Prodigies & Offshoots",
+        "title": "Proud Offshoot Daughter of Malenia"
+      },
+      {
+        "id": "tarnished_of_no_renown",
+        "name": "The Tarnished Champion",
+        "group": "Lords of the New Age",
+        "title": "Third Elden Lord / Consort Eternal / Lord of Chaos"
+      }
+    ],
+    "edges": [
+      {
+        "from": "greater_will",
+        "to": "metyr",
+        "relation": "Sent as First Shooting Star Daughter (Later Abandoned)"
+      },
+      {
+        "from": "greater_will",
+        "to": "elden_beast",
+        "relation": "Sent via Golden Star as Living Elden Ring"
+      },
+      {
+        "from": "metyr",
+        "to": "marika",
+        "relation": "Guided via Unripe Two Fingers"
+      },
+      {
+        "from": "elden_beast",
+        "to": "marika",
+        "relation": "Inhabited & Later Crucified as Vessel"
+      },
+      {
+        "from": "placidusax",
+        "to": "bayle",
+        "relation": "Maimed in Mutual Prehistoric Rebellion"
+      },
+      {
+        "from": "placidusax",
+        "to": "florissax",
+        "relation": "Sworn Dragonlord & Founder of Communion"
+      },
+      {
+        "from": "fortissax",
+        "to": "lansseax",
+        "relation": "Ancient Dragon Siblings"
+      },
+      {
+        "from": "marika",
+        "to": "radagon",
+        "relation": "Same Vessel / Divided Other Self ('Radagon is Marika')"
+      },
+      {
+        "from": "marika",
+        "to": "maliketh",
+        "relation": "Empyrean & Shadowbound Half-Brother"
+      },
+      {
+        "from": "maliketh",
+        "to": "gloam_eyed_queen",
+        "relation": "Defeated & Confined Her Destined Death"
+      },
+      {
+        "from": "marika",
+        "to": "messmer",
+        "relation": "Mother (Sealed His Eye & Veiled Him in Shadow)"
+      },
+      {
+        "from": "radagon",
+        "to": "messmer",
+        "relation": "Implicit Red-Haired Single-God Parentage"
+      },
+      {
+        "from": "serpent_divinities",
+        "to": "messmer",
+        "relation": "Writhed Within From Birth"
+      },
+      {
+        "from": "marika",
+        "to": "melina",
+        "relation": "Mother ('Inside the Erdtree')"
+      },
+      {
+        "from": "messmer",
+        "to": "melina",
+        "relation": "Elder Brother & Younger Sister Sharing Vision of Fire"
+      },
+      {
+        "from": "marika",
+        "to": "godfrey",
+        "relation": "First Royal Marriage (Later Exiled as Tarnished)"
+      },
+      {
+        "from": "serosh",
+        "to": "godfrey",
+        "relation": "Bound Regent Suppressing Hoarah Loux's Bloodlust"
+      },
+      {
+        "from": "marika",
+        "to": "godwyn",
+        "relation": "Mother (Golden Lineage)"
+      },
+      {
+        "from": "godfrey",
+        "to": "godwyn",
+        "relation": "Father (Golden Lineage)"
+      },
+      {
+        "from": "godwyn",
+        "to": "fortissax",
+        "relation": "Defeated & Befriended (Corrupted in Death-Dream)"
+      },
+      {
+        "from": "marika",
+        "to": "morgott",
+        "relation": "Mother (Imprisoned Omen Twin)"
+      },
+      {
+        "from": "godfrey",
+        "to": "morgott",
+        "relation": "Father (Mourned at Elden Throne)"
+      },
+      {
+        "from": "marika",
+        "to": "mohg",
+        "relation": "Mother (Imprisoned Omen Twin)"
+      },
+      {
+        "from": "godfrey",
+        "to": "mohg",
+        "relation": "Father (Golden Lineage)"
+      },
+      {
+        "from": "formless_mother",
+        "to": "mohg",
+        "relation": "Bestowed Bloodflame Communion"
+      },
+      {
+        "from": "godwyn",
+        "to": "godefroy",
+        "relation": "Distant Golden Lineage Descent"
+      },
+      {
+        "from": "godefroy",
+        "to": "godrick",
+        "relation": "Distant Golden Lineage Kin"
+      },
+      {
+        "from": "godfrey",
+        "to": "nepheli_loux",
+        "relation": "Hoarah Loux Badlands Kinship"
+      },
+      {
+        "from": "rennala",
+        "to": "rellana",
+        "relation": "Elder & Younger Carian Royal Sisters"
+      },
+      {
+        "from": "rellana",
+        "to": "messmer",
+        "relation": "Renounced Caria to Stand as Sword of Messmer"
+      },
+      {
+        "from": "radagon",
+        "to": "rennala",
+        "relation": "First Marriage at Church of Vows (Abandoned)"
+      },
+      {
+        "from": "radagon",
+        "to": "ranni",
+        "relation": "Father"
+      },
+      {
+        "from": "rennala",
+        "to": "ranni",
+        "relation": "Mother (Introduced Her to the Dark Moon)"
+      },
+      {
+        "from": "celestial_moons",
+        "to": "ranni",
+        "relation": "Celestial Patron of the Age of Stars"
+      },
+      {
+        "from": "ranni",
+        "to": "blaidd",
+        "relation": "Empyrean & Loyal Shadowbound Stepbrother"
+      },
+      {
+        "from": "ranni",
+        "to": "godwyn",
+        "relation": "Split Cursemark of Death (Night of Black Knives)"
+      },
+      {
+        "from": "radagon",
+        "to": "radahn",
+        "relation": "Father"
+      },
+      {
+        "from": "rennala",
+        "to": "radahn",
+        "relation": "Mother"
+      },
+      {
+        "from": "messmer",
+        "to": "radahn",
+        "relation": "Acted as Elder Brother Figure in Youth (with Gaius)"
+      },
+      {
+        "from": "radagon",
+        "to": "rykard",
+        "relation": "Father"
+      },
+      {
+        "from": "rennala",
+        "to": "rykard",
+        "relation": "Mother"
+      },
+      {
+        "from": "eiglay",
+        "to": "rykard",
+        "relation": "Devoured & Fused Into One Chimera"
+      },
+      {
+        "from": "rykard",
+        "to": "lady_tanith",
+        "relation": "Lord & Devoted Consort"
+      },
+      {
+        "from": "lady_tanith",
+        "to": "rya_zorayas",
+        "relation": "Adoptive Mother"
+      },
+      {
+        "from": "radagon",
+        "to": "marika",
+        "relation": "Second Elden Lord Consort (Single Godhead)"
+      },
+      {
+        "from": "marika",
+        "to": "miquella",
+        "relation": "Mother (Single-God Union)"
+      },
+      {
+        "from": "radagon",
+        "to": "miquella",
+        "relation": "Father (Fundamentalist Rings Exchange)"
+      },
+      {
+        "from": "miquella",
+        "to": "st_trina",
+        "relation": "Other Self / Divested Love Cast Into Stone Coffin Fissure"
+      },
+      {
+        "from": "marika",
+        "to": "malenia",
+        "relation": "Mother (Single-God Union)"
+      },
+      {
+        "from": "radagon",
+        "to": "malenia",
+        "relation": "Father"
+      },
+      {
+        "from": "outer_god_of_scarlet_rot",
+        "to": "malenia",
+        "relation": "Cursed From Birth as Reluctant Vessel"
+      },
+      {
+        "from": "miquella",
+        "to": "malenia",
+        "relation": "Twin Prodigies (Empyrean & Loyal Blade)"
+      },
+      {
+        "from": "malenia",
+        "to": "millicent",
+        "relation": "Progenitor & Scarlet-Bloom Offshoot Daughter"
+      },
+      {
+        "from": "malenia",
+        "to": "radahn",
+        "relation": "Fought & Whispered Miquella's Vow in Aeonia"
+      },
+      {
+        "from": "miquella",
+        "to": "mohg",
+        "relation": "Charmed & Repurposed Slain Corpse as Consort Vessel"
+      },
+      {
+        "from": "miquella",
+        "to": "radahn",
+        "relation": "Ascended God & Resurrected Promised Consort"
+      },
+      {
+        "from": "tarnished_of_no_renown",
+        "to": "marika",
+        "relation": "Elden Lord Consort (Fracture / Duskborn / Order / Despair)"
+      },
+      {
+        "from": "tarnished_of_no_renown",
+        "to": "ranni",
+        "relation": "Dear Consort Eternal (Age of the Stars)"
+      },
+      {
+        "from": "frenzied_flame",
+        "to": "tarnished_of_no_renown",
+        "relation": "Potential Vessel as Lord of Chaos"
+      }
+    ]
+  }
+}

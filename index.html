@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Codex of the Erdtree &amp; Land of Shadow — Complete History of Elden Ring</title>
+  <meta name="description" content="Complete offline searchable historical chronicle, character encyclopedia, royal lineage graph, verbatim dialogue archive, and item compendium for Elden Ring &amp; Shadow of the Erdtree." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0c10'/%3E%3Ccircle cx='32' cy='30' r='17' fill='none' stroke='%23cfa858' stroke-width='2.6'/%3E%3Ccircle cx='25' cy='35' r='11' fill='none' stroke='%23cfa858' stroke-width='1.8' opacity='.85'/%3E%3Ccircle cx='39' cy='35' r='11' fill='none' stroke='%23cfa858' stroke-width='1.8' opacity='.85'/%3E%3Cpath d='M12 18 Q32 30 52 18' fill='none' stroke='%23ecd08b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cline x1='32' y1='8' x2='32' y2='56' stroke='%23ecd08b' stroke-width='2.4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <!-- Inline Offline SVG Sprite Definitions -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="icon-elden-ring" viewBox="0 0 64 64">
+      <path d="M10 17 Q32 31 54 17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M15 12 Q32 23 49 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+      <line x1="32" y1="6" x2="32" y2="58" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="32" cy="27" r="13.5" fill="none" stroke="currentColor" stroke-width="2.1"/>
+      <circle cx="24.5" cy="34.5" r="11.5" fill="none" stroke="currentColor" stroke-width="1.7" opacity="0.88"/>
+      <circle cx="39.5" cy="34.5" r="11.5" fill="none" stroke="currentColor" stroke-width="1.7" opacity="0.88"/>
+      <circle cx="32" cy="39.5" r="11.5" fill="none" stroke="currentColor" stroke-width="1.7" opacity="0.85"/>
+      <path d="M20 51 Q32 43 44 51" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+    </symbol>
+    <symbol id="icon-overview" viewBox="0 0 24 24">
+      <path d="M12 2L15 8.5L22 9.5L17 14.5L18.2 21.5L12 18.2L5.8 21.5L7 14.5L2 9.5L9 8.5L12 2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-story" viewBox="0 0 24 24">
+      <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <line x1="8.5" y1="8" x2="16" y2="8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="8.5" y1="12" x2="14.5" y2="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-mysteries" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      <circle cx="12" cy="12" r="2" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-characters" viewBox="0 0 24 24">
+      <path d="M12 3l2.6 3.8L19 5.5l-1.5 5.5H6.5L5 5.5l4.4 1.3L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M5 19.5c1.5-3.3 4.1-5 7-5s5.5 1.7 7 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-lineage" viewBox="0 0 24 24">
+      <circle cx="12" cy="5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <circle cx="6" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <circle cx="18" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M12 7.5V12M12 12H6v3.5M12 12h6v3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-endings" viewBox="0 0 24 24">
+      <path d="M12 2.5C7 2.5 3 6.5 3 11.5c0 4.2 2.9 7.8 6.8 8.7-.9-1.5-1.3-3.2-1.3-5 0-5 4-9 9-9 .6 0 1.2.1 1.8.2C17.8 4 15.1 2.5 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      <circle cx="16.5" cy="14.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="icon-dialogue" viewBox="0 0 24 24">
+      <path d="M4 5h16a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 20 17H9l-5 4v-4H4a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 4 5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      <line x1="7.5" y1="9.5" x2="16.5" y2="9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="7.5" y1="13" x2="13.5" y2="13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-items" viewBox="0 0 24 24">
+      <path d="M14.5 4.5l5 5-9.5 9.5H5v-5l9.5-9.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      <line x1="12" y1="7" x2="17" y2="12" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M4 20h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-world" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <line x1="3.5" y1="9" x2="20.5" y2="9" stroke="currentColor" stroke-width="1.5"/>
+      <line x1="3.5" y1="15" x2="20.5" y2="15" stroke="currentColor" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <line x1="15.8" y1="15.8" x2="21" y2="21" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <line x1="4" y1="7" x2="20" y2="7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="4" y1="17" x2="20" y2="17" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24">
+      <rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" fill="none" stroke="currentColor" stroke-width="1.7"/>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <div class="codex-shell" id="codex-shell">
+    <!-- Mobile Sidebar Backdrop -->
+    <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Left Illuminated Navigation Sidebar -->
+    <aside class="codex-sidebar" id="codex-sidebar" aria-label="Primary Codex Navigation">
+      <a href="#overview" class="brand-header" id="brand-home-link">
+        <div class="brand-crest" aria-hidden="true">
+          <svg width="42" height="42"><use href="#icon-elden-ring"></use></svg>
+        </div>
+        <div class="brand-titles">
+          <span class="brand-kicker">THE CODEX OF THE</span>
+          <span class="brand-main">Erdtree &amp; Shadow</span>
+          <span class="brand-sub">Complete History of Elden Ring</span>
+        </div>
+      </a>
+
+      <div class="sidebar-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-diamond"></span>
+        <span class="divider-line"></span>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <div class="nav-group-label">Chronicle &amp; Lore</div>
+        <a href="#overview" class="nav-link active" data-route="overview">
+          <svg class="nav-icon"><use href="#icon-overview"></use></svg>
+          <span class="nav-label">Overview</span>
+        </a>
+        <a href="#story" class="nav-link" data-route="story">
+          <svg class="nav-icon"><use href="#icon-story"></use></svg>
+          <span class="nav-label">Complete Story</span>
+          <span class="nav-badge" id="badge-eras">7 Eras</span>
+        </a>
+        <a href="#mysteries" class="nav-link" data-route="mysteries">
+          <svg class="nav-icon"><use href="#icon-mysteries"></use></svg>
+          <span class="nav-label">Mysteries Resolved</span>
+          <span class="nav-badge" id="badge-mysteries">—</span>
+        </a>
+        <a href="#endings" class="nav-link" data-route="endings">
+          <svg class="nav-icon"><use href="#icon-endings"></use></svg>
+          <span class="nav-label">All Endings</span>
+          <span class="nav-badge" id="badge-endings">—</span>
+        </a>
+
+        <div class="nav-group-label">Dramatis Personae</div>
+        <a href="#characters" class="nav-link" data-route="characters">
+          <svg class="nav-icon"><use href="#icon-characters"></use></svg>
+          <span class="nav-label">Characters</span>
+          <span class="nav-badge" id="badge-characters">—</span>
+        </a>
+        <a href="#lineage" class="nav-link" data-route="lineage">
+          <svg class="nav-icon"><use href="#icon-lineage"></use></svg>
+          <span class="nav-label">Lineage Graph</span>
+          <span class="nav-badge" id="badge-lineage">—</span>
+        </a>
+        <a href="#world" class="nav-link" data-route="world">
+          <svg class="nav-icon"><use href="#icon-world"></use></svg>
+          <span class="nav-label">World &amp; Factions</span>
+          <span class="nav-badge" id="badge-world">—</span>
+        </a>
+
+        <div class="nav-group-label">Verbatim Primary Texts</div>
+        <a href="#dialogue" class="nav-link" data-route="dialogue">
+          <svg class="nav-icon"><use href="#icon-dialogue"></use></svg>
+          <span class="nav-label">Dialogue Archive</span>
+          <span class="nav-badge" id="badge-dialogue">—</span>
+        </a>
+        <a href="#items" class="nav-link" data-route="items">
+          <svg class="nav-icon"><use href="#icon-items"></use></svg>
+          <span class="nav-label">Item Compendium</span>
+          <span class="nav-badge" id="badge-items">—</span>
+        </a>
+        <a href="#search" class="nav-link" data-route="search">
+          <svg class="nav-icon"><use href="#icon-search"></use></svg>
+          <span class="nav-label">Global Search</span>
+          <span class="nav-kbd">Ctrl+K</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="archive-seal">
+          <span class="seal-dot" aria-hidden="true"></span>
+          <span>100% Offline Verbatim Codex</span>
+        </div>
+        <div class="archive-meta" id="sidebar-build-meta">
+          Base Game &amp; Shadow of the Erdtree
+        </div>
+      </div>
+    </aside>
+
+    <!-- Primary Content Area -->
+    <div class="codex-workspace">
+      <!-- Sticky Top Command & Search Bar -->
+      <header class="codex-topbar" id="codex-topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation">
+            <svg width="22" height="22"><use href="#icon-menu"></use></svg>
+          </button>
+          <div class="breadcrumb-trail" id="breadcrumb-trail" aria-label="Breadcrumb">
+            <span class="crumb-root">Codex</span>
+            <span class="crumb-sep">/</span>
+            <span class="crumb-current" id="crumb-current">Overview Dashboard</span>
+          </div>
+        </div>
+
+        <div class="topbar-search-wrap" role="search">
+          <svg class="topbar-search-icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+          <input
+            type="search"
+            id="global-search-input"
+            class="topbar-search-input"
+            placeholder="Search all items, verbatim dialogue, characters, eras &amp; endings..."
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Global Archive Search"
+          />
+          <button type="button" class="search-clear-btn hidden" id="global-search-clear" aria-label="Clear search">
+            <svg width="15" height="15"><use href="#icon-close"></use></svg>
+          </button>
+          <kbd class="topbar-kbd" id="topbar-kbd-hint" title="Press Ctrl+K or / to focus search">Ctrl+K</kbd>
+        </div>
+
+        <div class="topbar-right">
+          <span class="dlc-pill-indicator" title="Includes Elden Ring Base Game and Shadow of the Erdtree">
+            <span class="pill-gold">Base</span>
+            <span class="pill-sep">+</span>
+            <span class="pill-sote">Shadow of the Erdtree</span>
+          </span>
+        </div>
+      </header>
+
+      <!-- Dynamic Route Viewport -->
+      <main class="codex-main" id="codex-main" tabindex="-1">
+        <noscript>
+          <div class="empty-panel">
+            <h2>JavaScript Required</h2>
+            <p>The Codex of the Erdtree loads its offline primary-source bundles via local JavaScript shards. Please enable JavaScript in your browser.</p>
+          </div>
+        </noscript>
+        <div class="loading-veil" id="initial-loading">
+          <svg class="loading-crest" width="64" height="64"><use href="#icon-elden-ring"></use></svg>
+          <p>Unsealing the Archives of the Erdtree &amp; Land of Shadow…</p>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Primary-Source Detail & Citation Slide-Over Drawer -->
+  <div class="drawer-backdrop hidden" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="detail-drawer hidden" id="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <header class="drawer-header">
+      <div class="drawer-header-meta" id="drawer-kicker">Primary Source</div>
+      <button type="button" class="icon-btn drawer-close-btn" id="drawer-close-btn" aria-label="Close detail drawer">
+        <svg width="20" height="20"><use href="#icon-close"></use></svg>
+      </button>
+    </header>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <!-- Toast Notification for Citation Copy -->
+  <div class="codex-toast hidden" id="codex-toast" role="status" aria-live="polite"></div>
+
+  <!-- Offline Pre-Compiled Dataset Shards (file:/// & http:// Dual Compatible, Zero CORS) -->
+  <script src="assets/data/er_story.js"></script>
+  <script src="assets/data/er_characters.js"></script>
+  <script src="assets/data/er_endings.js"></script>
+  <script src="assets/data/er_world.js"></script>
+  <script src="assets/data/er_items.js"></script>
+  <script src="assets/data/er_dialogue.js"></script>
+  <script src="assets/data/er_xref.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
