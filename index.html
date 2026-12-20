@@ -7,6 +7,7 @@
   <meta name="description" content="Complete offline searchable historical chronicle, character encyclopedia, royal lineage graph, verbatim dialogue archive, and item compendium for Elden Ring &amp; Shadow of the Erdtree." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0c10'/%3E%3Ccircle cx='32' cy='30' r='17' fill='none' stroke='%23cfa858' stroke-width='2.6'/%3E%3Ccircle cx='25' cy='35' r='11' fill='none' stroke='%23cfa858' stroke-width='1.8' opacity='.85'/%3E%3Ccircle cx='39' cy='35' r='11' fill='none' stroke='%23cfa858' stroke-width='1.8' opacity='.85'/%3E%3Cpath d='M12 18 Q32 30 52 18' fill='none' stroke='%23ecd08b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cline x1='32' y1='8' x2='32' y2='56' stroke='%23ecd08b' stroke-width='2.4'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="stylesheet" href="assets/reader.css" />
 </head>
 <body>
   <!-- Inline Offline SVG Sprite Definitions -->
@@ -88,11 +89,13 @@
   </svg>
 
   <div class="codex-shell" id="codex-shell">
+    <a class="skip-reader" href="#codex-main" onclick="event.preventDefault(); document.getElementById('codex-main').focus()">Skip to reading</a>
     <!-- Mobile Sidebar Backdrop -->
     <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
 
     <!-- Left Illuminated Navigation Sidebar -->
     <aside class="codex-sidebar" id="codex-sidebar" aria-label="Primary Codex Navigation">
+      <button class="btn-outline" id="close-sidebar" type="button">Close menu</button>
       <a href="#overview" class="brand-header" id="brand-home-link">
         <div class="brand-crest" aria-hidden="true">
           <svg width="42" height="42"><use href="#icon-elden-ring"></use></svg>
@@ -100,7 +103,7 @@
         <div class="brand-titles">
           <span class="brand-kicker">THE CODEX OF THE</span>
           <span class="brand-main">Erdtree &amp; Shadow</span>
-          <span class="brand-sub">Complete History of Elden Ring</span>
+          <span class="brand-sub">Elden Ring lore archive</span>
         </div>
       </a>
 
@@ -123,12 +126,12 @@
         </a>
         <a href="#mysteries" class="nav-link" data-route="mysteries">
           <svg class="nav-icon"><use href="#icon-mysteries"></use></svg>
-          <span class="nav-label">Mysteries Resolved</span>
+          <span class="nav-label">Mysteries</span>
           <span class="nav-badge" id="badge-mysteries">—</span>
         </a>
         <a href="#endings" class="nav-link" data-route="endings">
           <svg class="nav-icon"><use href="#icon-endings"></use></svg>
-          <span class="nav-label">All Endings</span>
+          <span class="nav-label">Endings &amp; epilogues</span>
           <span class="nav-badge" id="badge-endings">—</span>
         </a>
 
@@ -170,7 +173,7 @@
       <div class="sidebar-footer">
         <div class="archive-seal">
           <span class="seal-dot" aria-hidden="true"></span>
-          <span>100% Offline Verbatim Codex</span>
+          <span>Offline edition available</span>
         </div>
         <div class="archive-meta" id="sidebar-build-meta">
           Base Game &amp; Shadow of the Erdtree
@@ -183,9 +186,10 @@
       <!-- Sticky Top Command & Search Bar -->
       <header class="codex-topbar" id="codex-topbar">
         <div class="topbar-left">
-          <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation">
+          <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation" aria-controls="codex-sidebar" aria-expanded="false">
             <svg width="22" height="22"><use href="#icon-menu"></use></svg>
           </button>
+          <a class="mobile-brand" href="#overview">Elden Ring</a>
           <div class="breadcrumb-trail" id="breadcrumb-trail" aria-label="Breadcrumb">
             <span class="crumb-root">Codex</span>
             <span class="crumb-sep">/</span>
@@ -199,7 +203,7 @@
             type="search"
             id="global-search-input"
             class="topbar-search-input"
-            placeholder="Search all items, verbatim dialogue, characters, eras &amp; endings..."
+            placeholder="Search the codex"
             autocomplete="off"
             spellcheck="false"
             aria-label="Global Archive Search"
@@ -259,5 +263,7 @@
   <script src="assets/data/er_dialogue.js"></script>
   <script src="assets/data/er_xref.js"></script>
   <script src="assets/app.js"></script>
+  <script src="assets/media.js"></script>
+  <script src="assets/reader.js"></script>
 </body>
 </html>

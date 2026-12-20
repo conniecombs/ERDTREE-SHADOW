@@ -1,6 +1,6 @@
 /* ==========================================================================
    THE CODEX OF THE ERDTREE & LAND OF SHADOW — FRONTEND APPLICATION ENGINE
-   100% Offline, Zero-CORS, Sub-50ms Faceted Search & Interactive Lineage SVG
+   Offline, Zero-CORS, Faceted Search & Interactive Lineage SVG
    ========================================================================== */
 
 (function () {
@@ -56,12 +56,12 @@
     charFilter: { q: '', dlc: 'All', category: 'All', affiliation: 'All', page: 1 },
     charSubtab: 'biography',
     itemFilter: { q: '', dlc: 'All', category: 'All', subcategory: 'All', page: 1 },
-    dialogueFilter: { speakerId: null, speakerSearch: '', quoteSearch: '', dlc: 'All', sort: 'lines', page: 1 },
+    dialogueFilter: { speakerId: null, speakerSearch: '', quoteSearch: '', dlc: 'All', sort: 'lines', page: 1, cut: 'all' },
     worldTab: 'gods',
     worldDlc: 'All',
     worldQuery: '',
     lineageGroup: 'All',
-    searchFilter: { q: '', type: 'All', dlc: 'All', subfilter: 'All', page: 1 },
+    searchFilter: { q: '', type: 'All', dlc: 'All', subfilter: 'All', page: 1, cut: 'all' },
     unlockChecks: loadSavedChecks()
   };
 
@@ -102,17 +102,9 @@
   }
 
   function fold(str) {
-    if (!str) return '';
-    return String(str)
-      .toLowerCase()
-      .replace(/[’‘`]/g, "'")
-      .replace(/[“”]/g, '"')
-      .replace(/[éèêë]/g, 'e')
-      .replace(/[áàâä]/g, 'a')
-      .replace(/[íìîï]/g, 'i')
-      .replace(/[óòôö]/g, 'o')
-      .replace(/[úùûü]/g, 'u')
-      .replace(/ñ/g, 'n');
+    return String(str ?? '').normalize('NFKC').toLowerCase().normalize('NFD')
+      .replace(/(\p{Script=Latin})\p{M}+/gu, '$1')
+      .normalize('NFC').replace(/[’‘\x60]/g, "'").replace(/[“”]/g, '"');
   }
 
   function slugify(str) {
@@ -157,7 +149,21 @@
 
   function renderParagraphs(text) {
     if (!text) return '';
-    const blocks = String(text).split(/\n{2,}/);
+    const blocks = String(text).split(/\n{2,}/).flatMap(block => {
+      // Keep quotations and marked-up passages intact when breaking up essays.
+      const groups = [];
+      let current = '';
+      for (const sentence of block.split(/(?<=[.!?])\s+(?=[A-Z])/)) {
+        if (current.length >= 390 && !/(?:\bSt|\bMt)\.$/.test(current) &&
+            !/[*\x60]/.test(current.replace(/\*[^*]*\*|\x60[^\x60]*\x60/g, '')) &&
+            (current.match(/"/g) || []).length % 2 === 0 && (current.match(/[“”]/g) || []).length % 2 === 0) {
+          groups.push(current);
+          current = '';
+        }
+        current += (current ? ' ' : '') + sentence;
+      }
+      return [...groups, current];
+    });
     return blocks
       .map((p) => p.trim())
       .filter(Boolean)
@@ -166,45 +172,28 @@
   }
 
   function highlightText(rawText, query) {
-    if (!rawText) return '';
-    const text = String(rawText);
-    const cleanQ = String(query || '').trim().replace(/^"+|"+$/g, '');
-    if (!cleanQ) return esc(text);
-
-    // Build regex for full phrase or individual tokens (>=2 chars)
-    const tokens = cleanQ
-      .split(/\s+/)
-      .map((t) => t.replace(/^[,.;:!?()[\]]+|[,.;:!?()[\]]+$/g, ''))
-      .filter((t) => t.length >= 2);
-    const candidates = [cleanQ, ...tokens].filter(Boolean);
-    // Sort longest first so full phrases match before sub-tokens
-    candidates.sort((a, b) => b.length - a.length);
-
-    const escapedParts = [];
-    const seen = new Set();
-    for (const c of candidates) {
-      const cl = c.toLowerCase();
-      if (seen.has(cl)) continue;
-      seen.add(cl);
-      let pat = c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      pat = pat
-        .replace(/['’]/g, "['’]")
-        .replace(/[eé]/gi, '[eéÉ]')
-        .replace(/[aá]/gi, '[aáÁ]')
-        .replace(/[oó]/gi, '[oóÓ]');
-      escapedParts.push(pat);
+    const text = String(rawText || '');
+    const q = fold(query).trim().replace(/^"+|"+$/g, '');
+    if (!q) return esc(text);
+    const terms = [...new Set([q, ...q.split(/\s+/).filter(t => t.length > 1)])];
+    const pattern = terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+    // Translate positions back to the original graphemes, including combining accents.
+    const offsets = [];
+    let normalized = '';
+    for (const part of text.matchAll(/\P{M}\p{M}*|\p{M}+/gu)) {
+      const chunk = fold(part[0]);
+      normalized += chunk;
+      for (let n = 0; n < chunk.length; n++) offsets.push(part.index);
     }
-    if (!escapedParts.length) return esc(text);
-
-    try {
-      const rx = new RegExp(`(${escapedParts.join('|')})`, 'gi');
-      const parts = text.split(rx);
-      return parts
-        .map((part, idx) => (idx % 2 === 1 ? `<mark>${esc(part)}</mark>` : esc(part)))
-        .join('');
-    } catch (_e) {
-      return esc(text);
+    offsets.push(text.length);
+    let html = '', pos = 0;
+    for (const match of normalized.matchAll(new RegExp(pattern, 'gu'))) {
+      const start = offsets[match.index], end = offsets[match.index + match[0].length];
+      if (start < pos || end === start) continue;
+      html += esc(text.slice(pos, start)) + '<mark>' + esc(text.slice(start, end)) + '</mark>';
+      pos = end;
     }
+    return html + esc(text.slice(pos));
   }
 
   function extractSnippet(rawBody, query, maxLen = 240) {
@@ -217,7 +206,7 @@
     const bodyFold = fold(body);
     let idx = bodyFold.indexOf(cleanQ);
     if (idx === -1) {
-      const toks = cleanQ.split(/\s+/).map((t) => t.replace(/[^a-z0-9']/g, '')).filter((t) => t.length >= 2);
+      const toks = cleanQ.match(/[\p{L}\p{N}\p{M}']+/gu) || [];
       for (const t of toks) {
         idx = bodyFold.indexOf(t);
         if (idx !== -1) break;
@@ -338,9 +327,8 @@
     for (const it of ITEMS_BUNDLE.items || []) {
       ITEM_BY_ID.set(it.id, it);
       const nf = fold(it.name);
-      if (!ITEM_BY_NAME_FOLD.has(nf)) {
-        ITEM_BY_NAME_FOLD.set(nf, it);
-      }
+      if (ITEM_BY_NAME_FOLD.has(nf)) duplicateItems.add(nf);
+      else ITEM_BY_NAME_FOLD.set(nf, it);
       const rawBody = [it.info, it.caption].filter(Boolean).join('\n\n');
       const sub = `${it.category}${it.subcategory && it.subcategory !== it.category ? ' • ' + it.subcategory : ''}`;
       const fmgStr = String(it.fmg_id || '');
@@ -382,17 +370,17 @@
       });
     }
 
-    // 3. Dialogue Speakers & Verbatim Lines
+    // 3. Dialogue Speakers & Text records
     for (const sp of DIALOGUE_BUNDLE.speakers || []) {
       SPEAKER_BY_ID.set(sp.speaker_id, sp);
       SPEAKER_BY_NAME_FOLD.set(fold(sp.name), sp);
       for (const sec of sp.sections || []) {
-        for (const ln of sec.lines || []) {
-          const fmgStr = String(ln.fmg_id || '');
+          for (const ln of sec.lines || []) {
+            const fmgStr = String(ln.fmg_id ?? '');
           const title = `${sp.name}`;
           const sub = `${sec.context}${fmgStr ? ' • FMG #' + fmgStr : ''}`;
           SEARCH_DOCS.push({
-            type: 'Dialogue',
+            type: 'Dialogue', cut: !!ln.cut,
             dlc: sp.dlc || 'Base Game',
             subcat: sp.name,
             speakerId: sp.speaker_id,
@@ -413,14 +401,13 @@
 
     // 4. Story Eras, Chapters & Mysteries
     for (const era of STORY.eras || []) {
-      const eraDlc = era.order === 7 || era.order === 2 ? 'Shadow of the Erdtree' : 'Both';
       for (const ch of era.chapters || []) {
         const citeText = (ch.citations || []).map((c) => `${c.source}: ${c.quote}`).join(' ');
         const rawBody = `${ch.content}\n${citeText}`;
         const sub = `${era.era_label}: ${era.title}`;
         SEARCH_DOCS.push({
           type: 'Story',
-          dlc: eraDlc,
+          dlc: ch.dlc || era.dlc || 'Both',
           subcat: era.era_label,
           speakerId: '',
           fmgStr: '',
@@ -439,20 +426,20 @@
 
     for (const myst of STORY.mysteries_resolved || []) {
       MYSTERY_BY_ID.set(myst.id, myst);
-      const rawBody = `${myst.summary}\n\n${myst.content}`;
+      const rawBody = [myst.answer_short, myst.source_note, myst.reading, myst.content].join('\n');
       SEARCH_DOCS.push({
         type: 'Story',
         dlc: myst.dlc || 'Both',
-        subcat: 'Mysteries Resolved',
+        subcat: 'Mysteries',
         speakerId: '',
         fmgStr: '',
         title: myst.title,
-        sub: 'Central Mystery Resolved',
+        sub: myst.evidence,
         rawBody,
         idFold: fold(myst.id),
         titleFold: fold(myst.title),
         aliasFold: fold((myst.key_figures || []).join(' ')),
-        subFold: 'central mystery resolved',
+        subFold: fold(myst.evidence),
         bodyFold: fold(rawBody),
         action: { kind: 'route', hash: `#mysteries/${myst.id}` }
       });
@@ -581,7 +568,7 @@
     if (metaEl) {
       metaEl.textContent = `${fmtNum((ITEMS_BUNDLE.items || []).length)} Items • ${fmtNum(
         (DIALOGUE_BUNDLE.meta && DIALOGUE_BUNDLE.meta.total_lines) || 0
-      )} Verbatim Lines`;
+      )} Text records`;
     }
   }
 
@@ -611,12 +598,12 @@
 
     const cleanSlug = cleanPhrase.replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
     const escapedRx = cleanPhrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const wholeWordRx = cleanPhrase ? new RegExp(`(^|[^a-z0-9'])${escapedRx}([^a-z0-9']|$)`) : null;
+    const wholeWordRx = cleanPhrase ? new RegExp(`(^|[^\\p{L}\\p{N}'])${escapedRx}([^\\p{L}\\p{N}']|$)`, 'u') : null;
     const matches = [];
 
     for (let i = 0; i < SEARCH_DOCS.length; i++) {
       const doc = SEARCH_DOCS[i];
-      if (!matchesDlcFilter(doc.dlc, dlcFilter)) continue;
+      if (!matchesDlcFilter(doc.dlc, dlcFilter) || !includeLine(doc, state.searchFilter.cut)) continue;
       if (subfilter && subfilter !== 'All' && doc.subcat !== subfilter && doc.speakerId !== subfilter) continue;
 
       let score = 0;
@@ -760,74 +747,25 @@
   }
 
   function resolveItemByName(name) {
-    if (!name) return null;
-    const rawClean = String(name).trim();
-    const noParens = rawClean.replace(/\s*\([^)]*\)\s*/g, ' ').trim();
-    const candidates = [
-      rawClean,
-      noParens,
-      ...noParens.split(/\s*[/,;+&]\s*/).map((s) => s.trim())
-    ].filter(Boolean);
-
-    for (const cand of candidates) {
-      const nf = fold(cand);
-      if (ITEM_BY_NAME_FOLD.has(nf)) return ITEM_BY_NAME_FOLD.get(nf);
-    }
-
-    let best = null;
-    for (const cand of candidates) {
-      const nf = fold(cand);
-      if (nf.length < 4) continue;
-      for (const it of ITEMS_BUNDLE.items || []) {
-        const itf = fold(it.name);
-        if (itf === nf) return it;
-        if (itf.includes(nf) || nf.includes(itf)) {
-          if (!best || Math.abs(itf.length - nf.length) < Math.abs(fold(best.name).length - nf.length)) {
-            best = it;
-          }
-        }
-      }
-      if (best) return best;
-    }
-    return null;
+    const key = fold(name).trim();
+    if (!key) return null;
+    const result = ITEM_BY_NAME_FOLD.get(key);
+    return result && !duplicateItems.has(key) ? result : null;
   }
 
-  function resolveSpeakerByName(name, quoteHint) {
-    const rawClean = String(name || '').trim();
-    const nf = fold(rawClean);
-    const noParens = fold(rawClean.replace(/\s*\([^)]*\)\s*/g, ' ').trim());
-    if (SPEAKER_BY_ID.has(slugify(rawClean))) return SPEAKER_BY_ID.get(slugify(rawClean));
-    if (SPEAKER_BY_NAME_FOLD.has(nf)) return SPEAKER_BY_NAME_FOLD.get(nf);
-    if (noParens && SPEAKER_BY_NAME_FOLD.has(noParens)) return SPEAKER_BY_NAME_FOLD.get(noParens);
-
-    if (nf.includes('marika')) {
-      for (const sp of DIALOGUE_BUNDLE.speakers || []) {
-        if (sp.speaker_id === 'marika' || fold(sp.name + ' ' + sp.title).includes('marika')) return sp;
-      }
+  const duplicateItems = new Set();
+  const loadingById = new Map(ITEMS_BUNDLE.loading_screens.map(ls => [ls.id, ls]));
+  let opener, underlay, pendingItem;
+  function trapFocus(ev, container) {
+    if (ev.key !== 'Tab') return;
+    const controls = [...container.querySelectorAll('a[href],button:not([disabled]),input,summary,select,textarea,[tabindex="0"]')]
+      .filter(el => el.getClientRects().length && !el.closest('[inert]'));
+    if (!controls.length) return;
+    const first = controls[0], last = controls[controls.length - 1];
+    if (!container.contains(document.activeElement) || document.activeElement === (ev.shiftKey ? first : last)) {
+      ev.preventDefault();
+      (ev.shiftKey ? last : first).focus();
     }
-    for (const sp of DIALOGUE_BUNDLE.speakers || []) {
-      const sf = fold(sp.name);
-      const sfNoParens = fold(sp.name.replace(/\s*\([^)]*\)\s*/g, ' ').trim());
-      if (sp.speaker_id.length >= 4 && nf.includes(fold(sp.speaker_id.replace(/_/g, ' ')))) return sp;
-      if (nf.length >= 3 && (sf.includes(nf) || nf.includes(sf) || (sfNoParens && nf.includes(sfNoParens)))) return sp;
-    }
-    // Search by verbatim quote snippet (or individual sentence clauses) if provided
-    if (quoteHint && quoteHint.length >= 10) {
-      const qf = fold(quoteHint.slice(0, 32));
-      const clauses = String(quoteHint)
-        .split(/[.?!;—]+/)
-        .map((s) => fold(s.trim()))
-        .filter((s) => s.length >= 10);
-      for (const sp of DIALOGUE_BUNDLE.speakers || []) {
-        for (const sec of sp.sections || []) {
-          for (const ln of sec.lines || []) {
-            const lf = fold(ln.text);
-            if (lf.includes(qf) || clauses.some((cl) => lf.includes(cl))) return sp;
-          }
-        }
-      }
-    }
-    return null;
   }
 
   function openDrawer(kickerText, innerHtml) {
@@ -836,18 +774,62 @@
     const kicker = document.getElementById('drawer-kicker');
     const body = document.getElementById('drawer-body');
     if (!drawer || !body) return;
+    if (drawer.classList.contains('hidden')) opener = document.activeElement;
     if (kicker) kicker.textContent = kickerText || 'Primary Source';
     body.innerHTML = innerHtml;
     body.scrollTop = 0;
     backdrop.classList.remove('hidden');
     drawer.classList.remove('hidden');
+    updateDrawerFocus();
+  }
+
+  function updateDrawerFocus() {
+    const drawer = document.getElementById('detail-drawer');
+    const visible = !drawer.matches('.hidden,.ar-hidden');
+    document.getElementById('codex-shell').inert = visible;
+    document.body.classList.toggle('drawer-open', visible);
+    if (visible && !drawer.contains(document.activeElement) && !document.querySelector('dialog[open]')) {
+      document.getElementById('drawer-close-btn').focus({preventScroll:true});
+    }
   }
 
   function closeDrawer() {
-    const backdrop = document.getElementById('drawer-backdrop');
     const drawer = document.getElementById('detail-drawer');
-    if (backdrop) backdrop.classList.add('hidden');
-    if (drawer) drawer.classList.add('hidden');
+    if (drawer.classList.contains('hidden')) return;
+    document.getElementById('drawer-backdrop').classList.add('hidden');
+    drawer.classList.add('hidden');
+    document.getElementById('drawer-body').replaceChildren();
+    document.getElementById('codex-shell').inert = false;
+    document.body.classList.remove('drawer-open');
+    if (opener?.isConnected) opener.focus({preventScroll:true});
+    opener = null;
+  }
+
+  function dismissDrawer() {
+    if (underlay) {
+      history.back();
+    } else {
+      closeDrawer();
+      if (state.route === 'items' && (ITEM_BY_ID.has(state.params[0]) || loadingById.has(state.params[0]))) {
+        history.replaceState(null, '', '#items');
+        handleRouteChange();
+        document.getElementById('codex-main').focus();
+      }
+    }
+  }
+
+  function copyLink(path) {
+    return new URL(path, location.href).href;
+  }
+
+  function itemLink(id) {
+    return `#items/${encodeURIComponent(id)}`;
+  }
+
+  function showItem(id, quote = '') {
+    const dest = itemLink(id);
+    pendingItem = { dest, quote, from: location.hash || '#overview', y: window.scrollY, title: document.title };
+    location.hash = dest;
   }
 
   function openItemDrawer(itemId, highlightQuote) {
@@ -863,7 +845,7 @@
       )
       .join('');
 
-    const citationString = `${it.name} (${it.category}, ${it.dlc}) [FMG #${it.fmg_id}]: "${it.caption.replace(/\s+/g, ' ')}"`;
+    const citationString = `Elden Ring · ${it.name} (${it.category}, ${it.dlc}) [FMG #${it.fmg_id}] ${(it.caption || it.info).replace(/\s+/g, ' ')}\n${copyLink(itemLink(itemId))}`;
     const captionHtml = highlightQuote ? highlightText(it.caption || it.info, highlightQuote) : esc(it.caption || 'No extended lore caption.');
 
     openDrawer(
@@ -875,7 +857,7 @@
           ${it.subcategory && it.subcategory !== it.category ? `<span class="badge badge-cat">${esc(it.subcategory)}</span>` : ''}
           <span class="badge-fmg">FMG #${esc(it.fmg_id)}</span>
         </div>
-        <h2 class="drawer-title" id="drawer-title">${esc(it.name)}</h2>
+        <header data-archive-item="${esc(it.id)}"><h2 class="drawer-title" id="drawer-title">${esc(it.name)}</h2></header>
         ${it.info ? `<p style="color:var(--gold-bright);font-size:0.92rem;margin:0 0 12px;">${esc(it.info)}</p>` : ''}
         <div class="verbatim-caption-box">${captionHtml}</div>
         <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
@@ -909,7 +891,7 @@
           ${dlcBadge(ls.dlc)}
           <span class="badge badge-cat">Loading Screen</span>
         </div>
-        <h2 class="drawer-title" id="drawer-title">${esc(ls.title)}</h2>
+        <header data-archive-item="${esc(ls.id)}"><h2 class="drawer-title" id="drawer-title">${esc(ls.title)}</h2></header>
         <div class="verbatim-caption-box">${esc(ls.text)}</div>
       `
     );
@@ -942,127 +924,50 @@
     );
   }
 
-  function openCitationDrawer(type, source, quote) {
-    // 1. Try direct item resolution first if type === 'item' or matching item exists
-    const parts = String(source || '').split(/\s*[/,;]\s*/).filter(Boolean);
-    if (type === 'item') {
-      const primaryItem = resolveItemByName(source) || (parts[0] && resolveItemByName(parts[0]));
-      if (primaryItem) {
-        openItemDrawer(primaryItem.id, quote);
-        return;
-      }
-    }
-
-    // 2. Try speaker / dialogue resolution
-    const speaker = resolveSpeakerByName(source, quote);
-    if (type === 'dialogue' && speaker) {
-      openSpeakerExcerptDrawer(speaker, quote);
-      return;
-    }
-
-    // 3. Cross-check item if type wasn't strictly item
-    const fallbackItem = resolveItemByName(source) || (parts[0] && resolveItemByName(parts[0]));
-    if (fallbackItem) {
-      openItemDrawer(fallbackItem.id, quote);
-      return;
-    }
-    if (speaker) {
-      openSpeakerExcerptDrawer(speaker, quote);
-      return;
-    }
-
-    // 4. Clean primary-source citation placard
-    openDrawer(
-      `Primary Citation • ${type.toUpperCase()}`,
-      `
-        <span class="badge badge-cat">${esc(type.toUpperCase())}</span>
-        <h2 class="drawer-title" id="drawer-title">${esc(source)}</h2>
-        ${quote ? `<div class="verbatim-caption-box">“${esc(quote)}”</div>` : ''}
-        <div style="margin-top:16px;">
-          <button type="button" class="btn-outline" data-search-jump="${esc(source)}">
-            Search Archive for “${esc(source)}”
-          </button>
-        </div>
-      `
-    );
+  function linePath(speaker, line) {
+    return `#dialogue/${encodeURIComponent(speaker)}/${line}`;
   }
 
-  function openSpeakerExcerptDrawer(speaker, quoteHint) {
-    const qf = fold((quoteHint || '').slice(0, 28));
-    const clauses = String(quoteHint || '')
-      .split(/[.?!;—]+/)
-      .map((s) => fold(s.trim()))
-      .filter((s) => s.length >= 10);
-    let matchedSections = [];
-    if (qf || clauses.length) {
-      for (const sec of speaker.sections || []) {
-        const hits = (sec.lines || []).filter((ln) => {
-          const lf = fold(ln.text);
-          return (qf && lf.includes(qf)) || clauses.some((cl) => lf.includes(cl));
-        });
-        if (hits.length) {
-          matchedSections.push(sec);
-        }
-      }
+  function cutBadge(line) {
+    return line.cut ? '<span class="badge badge-cut">Unused / draft</span> ' : '';
+  }
+
+  function copyLine(sp, sec, ln) {
+    const credit = `Elden Ring · ${sp.name} · ${sec.context} · FMG ${ln.fmg_id}${ln.cut ? ' (unused / draft)' : ''}`;
+    return esc(`${credit}\n“${ln.text}”\n${copyLink(linePath(sp.speaker_id, ln.fmg_id))}`);
+  }
+
+  function openCitationDrawer(btn) {
+    const {citeType, citeSource, citeQuote, citeItem, citeSpeaker, citeLines} = btn.dataset;
+    if (citeType === 'item') {
+      const it = citeItem ? ITEM_BY_ID.get(citeItem) : resolveItemByName(citeSource);
+      if (it) return showItem(it.id, citeQuote);
     }
-    if (!matchedSections.length) {
-      matchedSections = (speaker.sections || []).slice(0, 3);
+    const speaker = SPEAKER_BY_ID.get(citeSpeaker);
+    const ids = (citeLines || '').split(',').filter(Boolean);
+    const scene = speaker?.sections.find(s => s.lines.some(l => String(l.fmg_id) === ids[0]));
+    if (!scene) {
+      openDrawer('Source lookup', `<h2 class="drawer-title" id="drawer-title">${esc(citeSource)}</h2>
+        <p>This name has no unique record. Compare the matching entries before citing it.</p>
+        <button class="btn-outline" data-search-jump="${esc(citeSource)}">Search this name</button>`);
+      return;
     }
-
-    const linkedChars = (XREF.speaker_to_chars && XREF.speaker_to_chars[speaker.speaker_id]) || [];
-    const charBtns = linkedChars
-      .map((cid) => CHAR_BY_ID.get(cid))
-      .filter(Boolean)
-      .map(
-        (c) =>
-          `<button type="button" class="btn-outline" data-nav-hash="#characters/${esc(c.id)}">View ${esc(c.name)} Dossier</button>`
-      )
-      .join('');
-
-    const sectionsHtml = matchedSections
-      .slice(0, 4)
-      .map(
-        (sec) => `
-        <div class="dialogue-section-box" style="margin-top:14px;">
-          <div class="dialogue-section-head">
-            <span>${esc(sec.context)}</span>
-            <span class="badge-fmg">${sec.lines.length} lines</span>
-          </div>
-          ${sec.lines
-            .slice(0, 18)
-            .map(
-              (ln) => `
-              <div class="dialogue-line-row">
-                <span class="badge-fmg">#${esc(ln.fmg_id)}</span>
-                <div class="dialogue-line-text">${quoteHint ? highlightText(ln.text, quoteHint) : esc(ln.text)}</div>
-              </div>
-            `
-            )
-            .join('')}
-        </div>
-      `
-      )
-      .join('');
-
-    openDrawer(
-      'Verbatim Dialogue Record',
-      `
-        <div class="card-badges">
-          ${dlcBadge(speaker.dlc)}
-          <span class="badge badge-cat">${fmtNum(speaker.line_count)} Verbatim Lines</span>
-        </div>
-        <h2 class="drawer-title" id="drawer-title">${esc(speaker.name)}</h2>
-        ${speaker.title ? `<p style="color:var(--gold-primary);margin:0 0 12px;">${esc(speaker.title)}</p>` : ''}
-        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
-          <button type="button" class="btn-gold" data-nav-hash="#dialogue/${esc(speaker.speaker_id)}">
-            Open Full Transcript (${fmtNum(speaker.line_count)} lines)
-          </button>
-          ${charBtns}
-        </div>
-        ${quoteHint ? `<div class="quote-placard"><p class="quote-text">“${esc(quoteHint)}”</p><div class="quote-attr">Cited Excerpt</div></div>` : ''}
-        ${sectionsHtml}
-      `
-    );
+    const selected = scene.lines.filter(ln => ids.includes(String(ln.fmg_id)));
+    const link = linePath(citeSpeaker, ids[0]);
+    openDrawer('Dialogue source', `
+      <h2 class="drawer-title" id="drawer-title">${esc(speaker.name)}</h2>
+      <p>${esc(scene.context)}</p>
+      <div class="dialogue-section-box">
+        ${selected.map(ln => `<div class="dialogue-line-row" data-archive-line="${ln.fmg_id}" data-archive-speaker="${esc(citeSpeaker)}">
+          <a class="badge-fmg" href="${linePath(citeSpeaker, ln.fmg_id)}">#${ln.fmg_id}</a>
+          <div class="dialogue-line-text">${cutBadge(ln)}${esc(ln.text)}</div>
+          <button class="copy-mini-btn" data-copy-line="${copyLine(speaker, scene, ln)}">Copy</button>
+        </div>`).join('')}
+      </div>
+      <div class="hero-actions">
+        <a class="btn-gold" data-nav-hash="${link}" href="${link}">Read in context</a>
+        <button class="btn-outline" data-copy-link="${link}">Copy link</button>
+      </div>`);
   }
 
   function handleEntityChipClick(rawName) {
@@ -1075,7 +980,7 @@
     }
     const it = resolveItemByName(clean) || resolveItemByName(rawName);
     if (it) {
-      openItemDrawer(it.id);
+      showItem(it.id);
       return;
     }
     for (const g of WORLD.outer_gods_and_divine_forces || []) {
@@ -1086,6 +991,21 @@
     }
     closeDrawer();
     triggerGlobalSearch(clean);
+  }
+
+  function chapterWithSources(ch) {
+    const paragraphs = ch.content.split(/\n{2,}/);
+    const refs = paragraphs.map(() => []);
+    for (const cite of ch.citations) {
+      const phrase = fold(cite.quote.slice(0,32));
+      let index = paragraphs.findIndex(p => fold(p).includes(phrase));
+      if (index < 0) index = paragraphs.findIndex(p => fold(p).includes(fold(cite.source)));
+      if (index < 0) index = paragraphs.length - 1;
+      refs[index].push(cite);
+    }
+    return paragraphs.map((p,i) =>
+      `<div class="prose-body">${renderParagraphs(p)}</div>${renderCitationsBlock(refs[i])}`
+    ).join('');
   }
 
   function renderCitationsBlock(citations, keyFigures) {
@@ -1117,13 +1037,16 @@
                      <button
                        type="button"
                        class="cite-chip"
+                       data-cite-item="${esc(c.item_id)}"
+                       data-cite-speaker="${esc(c.speaker_id)}"
+                       data-cite-lines="${esc(c.line_ids?.join(','))}"
                        data-cite-type="${esc(c.type || 'item')}"
                        data-cite-source="${esc(c.source)}"
                        data-cite-quote="${esc(c.quote || '')}"
                        title="${esc(c.quote ? c.source + ' — "' + c.quote + '"' : 'Inspect ' + c.source)}"
                      >
                        <span class="cite-chip-type">${esc(c.type || 'src')}</span>
-                       <span>${esc(c.source)}</span>
+                       <span>${esc(c.source)}${c.cut ? ' · Unused' : ''}</span>
                      </button>`
                    )
                    .join('')}
@@ -1198,7 +1121,7 @@
         <div class="codex-card" data-nav-hash="#mysteries/${esc(m.id)}">
           <div class="card-badges">
             ${dlcBadge(m.dlc)}
-            <span class="badge badge-cat">Mystery Resolved</span>
+            <span class="badge badge-cat">${esc(m.evidence)}</span>
           </div>
           <h3 class="card-title">${esc(m.title)}</h3>
           <p class="card-excerpt">${esc(m.summary || m.content)}</p>
@@ -1214,7 +1137,7 @@
     return `
       <section class="hero-codex">
         <svg class="hero-watermark" aria-hidden="true"><use href="#icon-elden-ring"></use></svg>
-        <div class="hero-kicker">COMPLETE PRIMARY-SOURCE ARCHIVE • BASE GAME &amp; SHADOW OF THE ERDTREE</div>
+        <div class="hero-kicker">ELDEN RING &amp; SHADOW OF THE ERDTREE</div>
         <h1 class="hero-title" style="max-width:34ch;font-size:clamp(1.55rem,2.4vw,2.15rem);">${esc(ov.title || 'The Codex of the Erdtree & Land of Shadow')}</h1>
         ${
           cleanEpigraph
@@ -1255,18 +1178,18 @@
         </div>
         <div class="metric-card" data-nav-hash="#items">
           <div class="metric-value">${fmtNum(totalItems + totalLoading)}</div>
-          <div class="metric-label">Verbatim Item Records</div>
+          <div class="metric-label">Items &amp; related texts</div>
           <div class="metric-sub">${fmtNum(counts.base_items || 0)} Base • ${fmtNum(counts.dlc_items || 0)} SotE • ${fmtNum(totalLoading)} Load Screens</div>
         </div>
         <div class="metric-card sote-accent" data-nav-hash="#dialogue">
           <div class="metric-value">${fmtNum(totalLines)}</div>
-          <div class="metric-label">Verbatim Dialogue Lines</div>
-          <div class="metric-sub">${fmtNum(totalSpeakers)} Speakers • Full TalkMsg Corpus</div>
+          <div class="metric-label">Dialogue &amp; text records</div>
+          <div class="metric-sub">${fmtNum(totalSpeakers)} groups including prompts and unused lines</div>
         </div>
         <div class="metric-card" data-nav-hash="#endings">
           <div class="metric-value">${fmtNum(totalEndings)}</div>
-          <div class="metric-label">Endings &amp; Conclusions</div>
-          <div class="metric-sub">All Mending Runes, Stars, Flame &amp; SotE</div>
+          <div class="metric-label">Endings &amp; epilogues</div>
+          <div class="metric-sub">6 endings, 1 variant and 1 expansion finale</div>
         </div>
         <div class="metric-card" data-nav-hash="#lineage">
           <div class="metric-value">${fmtNum(((WORLD.lineage_graph || {}).nodes || []).length)}</div>
@@ -1316,9 +1239,9 @@
             <div class="portal-icon-box"><svg width="20" height="20"><use href="#icon-mysteries"></use></svg></div>
             <span class="badge badge-sote">${fmtNum(totalMysteries)} Deep Dives</span>
           </div>
-          <h3 class="portal-title">Central Mysteries Resolved</h3>
-          <p class="portal-desc">Scholarly proofs resolving “Radagon is Marika”, Metyr's broken link to the Greater Will, Miquella's vow with Radahn, Messmer &amp; Melina, and the Gloam-Eyed Queen.</p>
-          <span class="portal-cta">Inspect Revelations →</span>
+          <h3 class="portal-title">Central Mysteries</h3>
+          <p class="portal-desc">Weigh Marika’s words, Messmer’s kindling and the memories of Miquella against competing readings.</p>
+          <span class="portal-cta">Follow the evidence →</span>
         </div>
 
         <div class="portal-card" data-nav-hash="#characters">
@@ -1344,10 +1267,10 @@
         <div class="portal-card" data-nav-hash="#dialogue">
           <div class="portal-card-top">
             <div class="portal-icon-box"><svg width="20" height="20"><use href="#icon-dialogue"></use></svg></div>
-            <span class="badge badge-both">${fmtNum(totalLines)} Lines</span>
+            <span class="badge badge-both">${fmtNum(totalLines)} text records</span>
           </div>
-          <h3 class="portal-title">Complete Dialogue Archive</h3>
-          <p class="portal-desc">Every non-empty spoken line, cutscene subtitle, Marika echo, ghost monologue, and DLC NPC encounter organized by speaker with FMG IDs.</p>
+          <h3 class="portal-title">Dialogue archive</h3>
+          <p class="portal-desc">Browse spoken lines, subtitles, prompts and unused writing by speaker, scene and game text ID.</p>
           <span class="portal-cta">Browse Speakers &amp; Quotes →</span>
         </div>
 
@@ -1356,8 +1279,8 @@
             <div class="portal-icon-box"><svg width="20" height="20"><use href="#icon-items"></use></svg></div>
             <span class="badge badge-both">${fmtNum(totalItems)} Items</span>
           </div>
-          <h3 class="portal-title">Complete Item Compendium</h3>
-          <p class="portal-desc">Unabridged lore captions for every weapon, armor piece, talisman, spell, spirit ash, skill, remembrance, key item, and loading screen.</p>
+          <h3 class="portal-title">Item compendium</h3>
+          <p class="portal-desc">Read item descriptions and weapon skills, or browse the separate collection of loading-screen texts.</p>
           <span class="portal-cta">Open Item Compendium →</span>
         </div>
       </section>
@@ -1375,8 +1298,8 @@
       ${
         mysteriesPreview
           ? `<div class="section-head">
-               <div class="section-kicker">CANONICAL REVELATIONS</div>
-               <h2 class="section-title">Featured Mysteries Resolved</h2>
+               <div class="section-kicker">EVIDENCE AND INTERPRETATION</div>
+               <h2 class="section-title">Featured Mysteries</h2>
              </div>
              <div class="cards-grid">${mysteriesPreview}</div>`
           : ''
@@ -1433,23 +1356,15 @@
 
     const chaptersHtml = (activeEra.chapters || [])
       .map((ch, idx) => {
-        const bodyHtml =
-          ch.sections && ch.sections.length > 0
-            ? ch.sections
-                .map(
-                  (s) =>
-                    `${s.heading ? `<h4 class="prose-subheading">${esc(s.heading)}</h4>` : ''}${renderParagraphs(s.body)}`
-                )
-                .join('')
-            : renderParagraphs(ch.content);
+
 
         return `
-          <article class="chapter-block" id="chap-${esc(ch.id)}">
+          <article class="chapter-block" id="chap-${esc(ch.id)}" data-archive-chapter="${esc(ch.id)}">
             <div class="chapter-num">${esc(activeEra.era_label)} • Chapter ${idx + 1}</div>
             <h3 class="chapter-title">${esc(ch.title)}</h3>
             ${ch.subtitle ? `<p class="era-subtitle" style="font-size:0.96rem;">${esc(ch.subtitle)}</p>` : ''}
-            <div class="prose-body">${bodyHtml}</div>
-            ${renderCitationsBlock(ch.citations, ch.key_figures)}
+            ${chapterWithSources(ch)}
+            ${renderCitationsBlock([],ch.key_figures)}
           </article>
         `;
       })
@@ -1459,9 +1374,7 @@
       .map(
         (ch, idx) => `
         <li>
-          <button type="button" class="toc-link" data-scroll-target="chap-${esc(ch.id)}">
-            ${idx + 1}. ${esc(ch.title)}
-          </button>
+          <a class="toc-link" href="#story/${esc(activeEra.id)}/${esc(ch.id)}">${esc(ch.title)}</a>
         </li>
       `
       )
@@ -1470,18 +1383,21 @@
     setTimeout(() => {
       if (chapterIdParam) {
         const targetEl = document.getElementById(`chap-${chapterIdParam}`);
-        if (targetEl) targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (targetEl) targetEl.scrollIntoView({ behavior: 'instant', block: 'start' });
       }
     }, 30);
 
     return `
       <div class="section-head">
-        <div class="section-kicker">CHRONOLOGICAL MASTER CHRONICLE</div>
-        <h1 class="section-title">The Complete Story of Elden Ring &amp; Shadow of the Erdtree</h1>
-        <p class="section-desc">Select any Era along the timeline rail below. Click any golden citation chip or figure pill to inspect the exact verbatim item description, dialogue line, or character dossier.</p>
+        <div class="section-kicker">ELDEN RING &amp; SHADOW OF THE ERDTREE</div>
+        <h1 class="section-title">Chronicle of the Lands Between</h1>
+        <p class="section-desc">Choose an era, then follow the gold source buttons to check the story against the game text.</p>
       </div>
 
-      <nav class="era-timeline-rail" aria-label="Historical Eras">${railHtml}</nav>
+      <details class="era-picker" ${innerWidth > 820 ? 'open' : ''}>
+        <summary>Choose an era · ${esc(activeEra.era_label)}</summary>
+        <nav class="era-timeline-rail" aria-label="Historical Eras">${railHtml}</nav>
+      </details>
 
       <div class="reader-grid">
         <div class="reader-article">
@@ -1504,20 +1420,20 @@
             ${
               nextEra
                 ? `<button type="button" class="btn-gold" data-nav-hash="#story/${esc(nextEra.id)}">${esc(nextEra.era_label)}: ${esc(nextEra.title)} →</button>`
-                : `<button type="button" class="btn-gold" data-nav-hash="#endings">Explore All Possible Endings →</button>`
+                : `<button type="button" class="btn-gold" data-nav-hash="#endings">Explore Endings and epilogues →</button>`
             }
           </div>
         </div>
 
-        <aside class="reader-toc" aria-label="Chapter Table of Contents">
-          <h3 class="toc-heading">${esc(activeEra.era_label)} Chapters</h3>
+        <details class="reader-toc">
+          <summary class="toc-heading">Contents · ${esc(activeEra.era_label)}</summary>
           <ul class="toc-list">${tocHtml}</ul>
           <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border-subtle);">
             <button type="button" class="btn-outline" style="width:100%;justify-content:center;" data-nav-hash="#mysteries">
               Central Mysteries (${fmtNum((STORY.mysteries_resolved || []).length)})
             </button>
           </div>
-        </aside>
+        </details>
       </div>
     `;
   }
@@ -1529,7 +1445,7 @@
   function renderMysteriesView(focusId) {
     const mysteries = STORY.mysteries_resolved || [];
     if (!mysteries.length) {
-      return `<div class="empty-panel"><h2>Mysteries Resolved</h2><p>No mystery entries compiled yet.</p></div>`;
+      return `<div class="empty-panel"><h2>Mysteries</h2><p>No mystery entries compiled yet.</p></div>`;
     }
 
     const articlesHtml = mysteries
@@ -1545,16 +1461,24 @@
             : renderParagraphs(m.content);
 
         return `
-          <article class="ending-card" id="myst-${esc(m.id)}">
+          <article class="ending-card" id="myst-${esc(m.id)}" data-archive-mystery="${esc(m.id)}">
             <div class="card-badges" style="margin-bottom:8px;">
-              <span class="badge badge-base">Revelation #${idx + 1}</span>
+              <span class="badge badge-base">Question ${idx + 1}</span>
               ${dlcBadge(m.dlc)}
               ${m.verdict ? `<span class="badge badge-cat">${esc(m.verdict)}</span>` : ''}
             </div>
             <h2 class="chapter-title" style="margin-top:4px;">${esc(m.title)}</h2>
-            ${m.summary ? `<p class="era-subtitle" style="font-size:0.98rem;margin-bottom:16px;">${escMd(m.summary)}</p>` : ''}
-            <div class="prose-body">${bodyHtml}</div>
-            ${renderCitationsBlock(m.citations, m.key_figures)}
+            <p class="era-subtitle short-answer">${esc(m.answer_short)}</p>
+            <h3 class="prose-subheading">What the sources say</h3>
+            <div class="prose-body">${renderParagraphs(m.source_note)}</div>
+            ${renderCitationsBlock(m.citations)}
+            <h3 class="prose-subheading">How else could we read it?</h3>
+            <div class="prose-body">${renderParagraphs(m.reading)}</div>
+            ${renderCitationsBlock([],m.key_figures)}
+            ${m.content === m.source_note + '\n\n' + m.reading ? '' : `<details class="long-reading">
+              <summary>Read the extended interpretation</summary>
+              <div class="prose-body">${bodyHtml}</div>
+            </details>`}
           </article>
         `;
       })
@@ -1564,9 +1488,7 @@
       .map(
         (m, idx) => `
         <li>
-          <button type="button" class="toc-link" data-scroll-target="myst-${esc(m.id)}">
-            ${idx + 1}. ${esc(m.title)}
-          </button>
+          <a class="toc-link" href="#mysteries/${esc(m.id)}">${idx + 1}. ${esc(m.title)}</a>
         </li>
       `
       )
@@ -1575,23 +1497,23 @@
     setTimeout(() => {
       if (focusId) {
         const el = document.getElementById(`myst-${focusId}`);
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (el) el.scrollIntoView({ behavior: 'instant', block: 'start' });
       }
     }, 30);
 
     return `
       <div class="section-head">
         <div class="section-kicker">SCHOLARLY LORE SYNTHESIS &amp; EVIDENCE</div>
-        <h1 class="section-title">Central Mysteries Resolved</h1>
-        <p class="section-desc">Deep evidentiary breakdowns of Elden Ring's greatest theological, genealogical, and cosmic enigmas—linking Base Game clues to Shadow of the Erdtree revelations.</p>
+        <h1 class="section-title">Central Mysteries</h1>
+        <p class="section-desc">Each answer distinguishes the surviving evidence from one possible reading of it.</p>
       </div>
 
       <div class="reader-grid">
         <div>${articlesHtml}</div>
-        <aside class="reader-toc">
-          <h3 class="toc-heading">Mysteries Index</h3>
+        <details class="reader-toc">
+          <summary class="toc-heading">Contents · Mysteries</summary>
           <ul class="toc-list">${tocHtml}</ul>
-        </aside>
+        </details>
       </div>
     `;
   }
@@ -1647,7 +1569,7 @@
             <p class="card-excerpt">${escMd(c.summary)}</p>
             <div class="card-footer">
               <span>${(c.biography || []).length} Sections • ${itemIds.length} Items</span>
-              <span>${spIds.length ? 'Verbatim Audio/Text • ' : ''}Dossier →</span>
+              <span>${spIds.length ? 'Dialogue • ' : ''}Dossier →</span>
             </div>
           </article>
         `;
@@ -1887,7 +1809,7 @@
                 <div>
                   <div class="card-badges" style="margin-bottom:6px;">
                     ${dlcBadge(sp.dlc)}
-                    <span class="badge badge-cat">${fmtNum(sp.line_count)} Verbatim Lines</span>
+                    <span class="badge badge-cat">${fmtNum(sp.line_count)} Text records</span>
                     ${sp.region ? `<span class="badge badge-cat">${esc(sp.region)}</span>` : ''}
                   </div>
                   <h3 class="chapter-title" style="margin:0;">${esc(sp.name)}</h3>
@@ -1908,10 +1830,10 @@
                     ${sec.lines
                       .map(
                         (ln) => `
-                        <div class="dialogue-line-row">
-                          <span class="badge-fmg">#${esc(ln.fmg_id)}</span>
-                          <div class="dialogue-line-text">${esc(ln.text)}</div>
-                          <button type="button" class="copy-mini-btn" data-copy-line="${esc(`${sp.name} [FMG #${ln.fmg_id}]: "${ln.text}"`)}">Copy</button>
+                        <div class="dialogue-line-row" data-archive-line="${ln.fmg_id}" data-archive-speaker="${esc(sp.speaker_id)}">
+                          <a class="badge-fmg" href="${linePath(sp.speaker_id,ln.fmg_id)}">#${ln.fmg_id}</a>
+                          <div class="dialogue-line-text">${cutBadge(ln)}${esc(ln.text)}</div>
+                          <button type="button" class="copy-mini-btn" data-copy-line="${copyLine(sp,sec,ln)}">Copy</button>
                         </div>
                       `
                       )
@@ -2212,7 +2134,7 @@
       <div class="section-head">
         <div class="section-kicker">GENEALOGY OF GODS, DEMIGODS, CONSORTS &amp; COSMIC FORCES</div>
         <h1 class="section-title">Interactive Royal &amp; Cosmic Lineage Graph</h1>
-        <p class="section-desc">Drag to pan, scroll to zoom, hover any figure to illuminate their bloodline and cosmic bonds, or click any node to open their complete Character Dossier.</p>
+        <p class="section-desc">Drag to pan or use the zoom buttons. Focus a figure to see its connections and press Enter to read about it. Long dashed lines mark inferred connections.</p>
       </div>
 
       <div class="filter-bar">
@@ -2230,7 +2152,7 @@
       </div>
 
       <div class="lineage-inspector" id="lineage-inspector">
-        <span style="overflow:hidden;text-overflow:ellipsis;"><strong style="color:var(--gold-bright);">Lineage Inspector:</strong> Hover any figure or bond to reveal relationship labels • Click any node to open Dossier</span>
+        <span>Focus a figure or point to a bond to see its connections.</span>
       </div>
 
       <div class="lineage-stage-wrap" id="lineage-stage-wrap">
@@ -2240,7 +2162,7 @@
           <button type="button" class="btn-outline" id="lineage-reset" style="padding:5px 11px;font-size:0.78rem;">Fit Graph</button>
         </div>
 
-        <svg class="lineage-svg" id="lineage-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive Elden Ring Royal and Cosmic Lineage Graph">
+        <svg class="lineage-svg" id="lineage-svg" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Royal and cosmic lineage">
           <defs>
             <marker id="arrow-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
               <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#cfa858" />
@@ -2355,7 +2277,7 @@
         const t = posById.get(e.to);
         if (!s || !t) return '';
         const col = edgeColor(e.category);
-        const dash = e.category === 'identity' ? 'stroke-dasharray="6,4"' : e.category === 'conflict' ? 'stroke-dasharray="3,4"' : '';
+        const dash = e.evidence ? 'stroke-dasharray="12,7"' : '';
         let pathD = '';
         let midX = (s.x + t.x) / 2;
         let midY = (s.y + t.y) / 2;
@@ -2412,7 +2334,7 @@
 
         return `
           <g
-            class="lineage-node-group"
+            class="lineage-node-group" role="link" tabindex="0" aria-label="${esc(n.name)}"
             transform="translate(${n.x - nodeW / 2}, ${n.y - nodeH / 2})"
             data-node-id="${esc(n.id)}"
             data-char-id="${esc(n.char_id || '')}"
@@ -2473,13 +2395,15 @@
     let startY = 0;
     let moved = false;
 
-    svg.addEventListener('mousedown', (ev) => {
+    svg.addEventListener('pointerdown', (ev) => {
+      if (ev.target.closest('.lineage-node-group')) { moved = false; return; }
+      svg.setPointerCapture(ev.pointerId);
       dragging = true;
       moved = false;
       startX = ev.clientX - cam.x;
       startY = ev.clientY - cam.y;
     });
-    window.addEventListener('mousemove', (ev) => {
+    svg.addEventListener('pointermove', (ev) => {
       if (!dragging) return;
       if (Math.abs(ev.clientX - startX - cam.x) > 4 || Math.abs(ev.clientY - startY - cam.y) > 4) {
         moved = true;
@@ -2488,7 +2412,7 @@
       cam.y = ev.clientY - startY;
       applyCam();
     });
-    window.addEventListener('mouseup', () => {
+    svg.addEventListener('lostpointercapture', () => {
       dragging = false;
     });
 
@@ -2521,7 +2445,7 @@
     const edgeWraps = camera.querySelectorAll('.lineage-edge-wrap');
     const inspector = document.getElementById('lineage-inspector');
     const defaultInspectorHtml =
-      '<span style="overflow:hidden;text-overflow:ellipsis;"><strong style="color:var(--gold-bright);">Lineage Inspector:</strong> Hover any figure or bond to reveal relationship labels • Click any node to open Dossier</span>';
+      '<span>Focus a figure or point to a bond to see its connections.</span>';
 
     function resetLineageHighlight() {
       edgeWraps.forEach((ew) => {
@@ -2586,7 +2510,11 @@
           inspector.innerHTML = `<span style="overflow:hidden;text-overflow:ellipsis;"><strong style="color:var(--gold-bright);">${esc(curNode.name)}</strong>${bondsText ? ' — ' + esc(bondsText) : ''}</span>`;
         }
       });
-
+      nel.addEventListener('focus', () => nel.dispatchEvent(new Event('mouseenter')));
+      nel.addEventListener('blur', resetLineageHighlight);
+      nel.addEventListener('keydown', ev => {
+        if (ev.key === 'Enter') { moved = false; nel.dispatchEvent(new MouseEvent('click')); }
+      });
       nel.addEventListener('mouseleave', resetLineageHighlight);
 
       nel.addEventListener('click', () => {
@@ -2618,8 +2546,8 @@
     const matrixRows = endings
       .map(
         (e) => `
-        <tr style="cursor:pointer;" data-scroll-target="end-${esc(e.id)}">
-          <td><strong style="color:var(--text-bright);font-family:var(--font-display);">${esc(e.name)}</strong></td>
+        <tr>
+          <td><a href="#endings/${esc(e.id)}">${esc(e.name)}</a></td>
           <td>${dlcBadge(e.dlc)}</td>
           <td>${esc(e.patron_or_architect || '—')}</td>
           <td><span style="color:var(--gold-bright);">${esc(e.mending_item || '—')}</span></td>
@@ -2654,6 +2582,7 @@
                   <div class="quote-placard">
                     <p class="quote-text">“${esc(t.line)}”</p>
                     <div class="quote-attr">— ${esc(t.speaker)}${t.context ? ` (${esc(t.context)})` : ''}</div>
+                    ${t.line_ids?.length ? `<a href="${linePath(t.speaker_id,t.line_ids[0])}">Open transcript</a>` : ''}
                   </div>
                 `
                 )
@@ -2673,7 +2602,8 @@
             : `<div class="prose-body">${renderParagraphs(e.translation_and_lore_analysis)}</div>`;
 
         return `
-          <article class="ending-card" id="end-${esc(e.id)}">
+          <article class="ending-card" id="end-${esc(e.id)}" data-archive-ending="${esc(e.id)}">
+            <div class="section-kicker">${e.kind === 'variant' ? 'Epilogue variant' : e.kind === 'expansion' ? 'Expansion finale' : 'Base game ending'}</div>
             <div class="card-badges" style="margin-bottom:8px;">
               ${dlcBadge(e.dlc)}
               <span class="badge badge-cat">${esc(e.type)}</span>
@@ -2728,18 +2658,19 @@
       });
       if (focusId) {
         const el = document.getElementById(`end-${focusId}`);
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (el) el.scrollIntoView({ behavior: 'instant', block: 'start' });
       }
     }, 20);
 
     return `
       <div class="section-head">
         <div class="section-kicker">FATES OF THE ELDEN RING &amp; GATE OF DIVINITY</div>
-        <h1 class="section-title">All Possible Endings &amp; Expansion Conclusions</h1>
-        <p class="section-desc">Complete comparison matrix, interactive unlock checklists, verbatim ending monologues, and Japanese-to-English localization analyses across every Base Game ending, Melina's Frenzied Flame variant, and Shadow of the Erdtree.</p>
+        <h1 class="section-title">Endings &amp; epilogues</h1>
+        <p class="section-desc">Compare six endings, one variation on the Frenzied Flame epilogue and the Shadow of the Erdtree finale. The expansion does not add a seventh ending to the base game.</p>
       </div>
 
-      <div class="matrix-table-wrap">
+      <p class="matrix-hint">Scroll the table sideways for patrons, catalysts and classifications.</p>
+      <div class="matrix-table-wrap" role="region" aria-label="Ending comparison" tabindex="0">
         <table class="codex-table">
           <thead>
             <tr>
@@ -2768,12 +2699,15 @@
       return `<div class="empty-panel"><h2>Dialogue Archive</h2><p>No dialogue lines compiled yet.</p></div>`;
     }
 
-    if (speakerIdParam && SPEAKER_BY_ID.has(speakerIdParam)) {
-      state.dialogueFilter.speakerId = speakerIdParam;
-    }
-
+    if (speakerIdParam && SPEAKER_BY_ID.has(speakerIdParam)) state.dialogueFilter.speakerId = speakerIdParam;
+    const cut = state.dialogueFilter.cut;
     const spSearchFold = fold(state.dialogueFilter.speakerSearch.trim());
-    const filteredSpeakers = allSpeakers
+    const visibleSpeakers = cut === 'all' ? allSpeakers : allSpeakers.map(sp => {
+      const sections = sp.sections.map(sec => ({...sec, lines:sec.lines.filter(ln => includeLine(ln,cut))}))
+        .filter(sec => sec.lines.length);
+      return {...sp, sections, line_count:sections.reduce((n,sec) => n + sec.lines.length, 0)};
+    }).filter(sp => sp.line_count);
+    const filteredSpeakers = visibleSpeakers
       .filter((sp) => {
         if (!matchesDlcFilter(sp.dlc, state.dialogueFilter.dlc)) return false;
         if (spSearchFold) {
@@ -2790,10 +2724,10 @@
 
     let activeSpeaker =
       filteredSpeakers.find((s) => s.speaker_id === state.dialogueFilter.speakerId) ||
-      SPEAKER_BY_ID.get(state.dialogueFilter.speakerId) ||
-      filteredSpeakers[0] ||
-      allSpeakers[0];
-    if (activeSpeaker) state.dialogueFilter.speakerId = activeSpeaker.speaker_id;
+      filteredSpeakers[0];
+    state.dialogueFilter.speakerId = activeSpeaker?.speaker_id;
+    if (speakerIdParam && speakerIdParam !== activeSpeaker?.speaker_id) state.params = [];
+    if (state.dialogueFilter.quoteSearch || cut !== 'all') state.params = state.params.slice(0,1);
 
     const speakerButtonsHtml = filteredSpeakers
       .map(
@@ -2820,7 +2754,7 @@
     if (quoteQ) {
       const qFold = fold(quoteQ);
       const lineHits = [];
-      for (const sp of allSpeakers) {
+      for (const sp of visibleSpeakers) {
         if (!matchesDlcFilter(sp.dlc, state.dialogueFilter.dlc)) continue;
         for (const sec of sp.sections || []) {
           for (const ln of sec.lines || []) {
@@ -2836,7 +2770,7 @@
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:18px;">
             <div>
               <div class="section-kicker">CROSS-SPEAKER QUOTE SEARCH</div>
-              <h2 class="chapter-title" style="margin:2px 0;">${fmtNum(lineHits.length)} Verbatim Lines Matching “${esc(quoteQ)}”</h2>
+              <h2 class="chapter-title" style="margin:2px 0;">${fmtNum(lineHits.length)} Text records Matching “${esc(quoteQ)}”</h2>
             </div>
             <button type="button" class="btn-outline" id="clear-quote-search-btn">Clear Quote Search</button>
           </div>
@@ -2847,15 +2781,15 @@
                     ({ sp, sec, ln }) => `
                     <div class="dialogue-section-box" style="margin-bottom:10px;">
                       <div class="dialogue-section-head">
-                        <span style="cursor:pointer;" data-select-speaker="${esc(sp.speaker_id)}">${esc(sp.name)} — <span style="color:var(--text-secondary);font-weight:400;">${esc(sec.context)}</span></span>
+                        <a href="${linePath(sp.speaker_id, ln.fmg_id)}">${esc(sp.name)} · ${esc(sec.context)}</a>
                         <div>
                           ${dlcBadge(sp.dlc)}
                           <span class="badge-fmg">#${esc(ln.fmg_id)}</span>
                         </div>
                       </div>
-                      <div class="dialogue-line-row">
-                        <div class="dialogue-line-text">${highlightText(ln.text, quoteQ)}</div>
-                        <button type="button" class="copy-mini-btn" data-copy-line="${esc(`${sp.name} [FMG #${ln.fmg_id}]: "${ln.text}"`)}">Copy</button>
+                      <div class="dialogue-line-row" data-archive-line="${ln.fmg_id}" data-archive-speaker="${esc(sp.speaker_id)}">
+                        <div class="dialogue-line-text">${cutBadge(ln)}${highlightText(ln.text, quoteQ)}</div>
+                        <button type="button" class="copy-mini-btn" data-copy-line="${copyLine(sp,sec,ln)}">Copy</button>
                       </div>
                     </div>
                   `
@@ -2893,7 +2827,7 @@
             <div>
               <div class="card-badges" style="margin-bottom:8px;">
                 ${dlcBadge(activeSpeaker.dlc)}
-                <span class="badge badge-cat">${fmtNum(activeSpeaker.line_count)} Verbatim Lines</span>
+                <span class="badge badge-cat">${fmtNum(activeSpeaker.line_count)} Text records</span>
                 <span class="badge badge-cat">${(activeSpeaker.sections || []).length} Sections</span>
               </div>
               <h2 class="dossier-name" style="margin:0;">${esc(activeSpeaker.name)}</h2>
@@ -2914,14 +2848,14 @@
                 ${sec.lines
                   .map(
                     (ln) => `
-                    <div class="dialogue-line-row" id="fmg-${esc(ln.fmg_id)}" ${
+                    <div class="dialogue-line-row" id="fmg-${esc(ln.fmg_id)}" data-archive-line="${ln.fmg_id}" data-archive-speaker="${esc(activeSpeaker.speaker_id)}" ${
                       String(ln.fmg_id) === String(fmgIdParam)
                         ? 'style="background:rgba(207,168,88,0.16);border-left:3px solid var(--gold-bright);"'
                         : ''
                     }>
-                      <span class="badge-fmg">#${esc(ln.fmg_id)}</span>
-                      <div class="dialogue-line-text">${esc(ln.text)}${ln.notes ? ` <span style="color:var(--text-muted);font-size:0.8rem;">[${esc(ln.notes)}]</span>` : ''}</div>
-                      <button type="button" class="copy-mini-btn" data-copy-line="${esc(`${activeSpeaker.name} [FMG #${ln.fmg_id}]: "${ln.text}"`)}">Copy</button>
+                      <a class="badge-fmg" href="${linePath(activeSpeaker.speaker_id, ln.fmg_id)}">#${ln.fmg_id}</a>
+                      <div class="dialogue-line-text">${cutBadge(ln)}${esc(ln.text)}${ln.notes && !ln.cut ? ` <span class="line-notes">[${esc(ln.notes)}]</span>` : ''}</div>
+                      <button type="button" class="copy-mini-btn" data-copy-line="${copyLine(activeSpeaker,sec,ln)}">Copy</button>
                     </div>
                   `
                   )
@@ -2932,21 +2866,23 @@
             .join('')}
         </div>
       `;
+    } else {
+      rightPaneHtml = '<div class="empty-panel">No matching speakers. Try another name or clear the filters.</div>';
     }
 
     setTimeout(() => {
       bindDialogueEvents();
       if (fmgIdParam) {
         const lineEl = document.getElementById(`fmg-${fmgIdParam}`);
-        if (lineEl) lineEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (lineEl) lineEl.scrollIntoView({ behavior: 'instant', block: 'center' });
       }
     }, 20);
 
     return `
       <div class="section-head">
-        <div class="section-kicker">100% VERBATIM TALKMSG &amp; SUBTITLE CORPUS</div>
-        <h1 class="section-title">Complete Dialogue Archive</h1>
-        <p class="section-desc">Browse all ${fmtNum(allSpeakers.length)} attributed speakers across Elden Ring and Shadow of the Erdtree, or search verbatim quotes and FMG IDs across every single line.</p>
+        <div class="section-kicker">ENGLISH GAME TEXT</div>
+        <h1 class="section-title">Dialogue archive</h1>
+        <p class="section-desc">${fmtNum(DIALOGUE_BUNDLE.meta.total_lines)} records across ${allSpeakers.length} speaker and text groups. Includes conversations, prompts, inscriptions and unused writing. Filters use the archive’s annotations.</p>
       </div>
 
       <div class="filter-bar">
@@ -2956,6 +2892,7 @@
           <button type="button" class="filter-pill sote-pill ${state.dialogueFilter.dlc === 'Shadow of the Erdtree' ? 'active' : ''}" data-dlg-dlc="Shadow of the Erdtree">Shadow of the Erdtree</button>
         </div>
 
+        ${cutPicker(cut)}
         <select class="filter-select" id="dlg-sort-select" aria-label="Sort speakers">
           <option value="lines" ${state.dialogueFilter.sort === 'lines' ? 'selected' : ''}>Sort Speakers: Most Lines</option>
           <option value="az" ${state.dialogueFilter.sort === 'az' ? 'selected' : ''}>Sort Speakers: A – Z</option>
@@ -3059,7 +2996,10 @@
         const sid = btn.getAttribute('data-select-speaker');
         state.dialogueFilter.speakerId = sid;
         state.dialogueFilter.quoteSearch = '';
-        window.location.hash = `#dialogue/${sid}`;
+        state.params = [sid];
+        rerenderMainOnly();
+        const target = document.querySelector('main .dialogue-transcript-panel');
+        if (target) { target.tabIndex = -1; target.focus({preventScroll:true}); target.scrollIntoView({block:'start'}); }
       });
     });
   }
@@ -3068,20 +3008,12 @@
   // VIEW 8: COMPLETE ITEM COMPENDIUM (#items)
   // ==========================================================================
 
-  function renderItemsView(catSlugParam) {
+  function renderItemsView() {
     const allItems = ITEMS_BUNDLE.items || [];
     const loadingScreens = ITEMS_BUNDLE.loading_screens || [];
     const catMap = ITEMS_BUNDLE.meta && ITEMS_BUNDLE.meta.categories ? ITEMS_BUNDLE.meta.categories : {};
     const categoryNames = Object.keys(catMap).sort();
 
-    if (catSlugParam) {
-      if (catSlugParam === 'loading_screens') {
-        state.itemFilter.category = 'Loading Screens';
-      } else {
-        const foundCat = categoryNames.find((c) => slugify(c) === catSlugParam);
-        if (foundCat) state.itemFilter.category = foundCat;
-      }
-    }
 
     const isLoadingView = state.itemFilter.category === 'Loading Screens';
     const qFold = fold(state.itemFilter.q.trim());
@@ -3174,9 +3106,9 @@
 
     return `
       <div class="section-head">
-        <div class="section-kicker">UNABRIDGED FMG ITEM &amp; SKILL ARCHIVE</div>
-        <h1 class="section-title">Complete Item Compendium</h1>
-        <p class="section-desc">Every weapon, armor piece, talisman, sorcery, incantation, spirit ash, ash of war, skill, remembrance, key item, consumable, material, and loading screen—verbatim across Base Game and Shadow of the Erdtree.</p>
+        <div class="section-kicker">ITEMS &amp; SKILLS</div>
+        <h1 class="section-title">Item compendium</h1>
+        <p class="section-desc">Browse ${fmtNum(allItems.length)} item records, including skills and gestures. Choose Loading Screens in the category menu for ${loadingScreens.length} additional texts.</p>
       </div>
 
       <div class="filter-bar">
@@ -3435,7 +3367,7 @@
       }
       if (focusId) {
         const el = document.getElementById(`world-${focusId}`);
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (el) el.scrollIntoView({ behavior: 'instant', block: 'start' });
       }
     }, 20);
 
@@ -3541,16 +3473,16 @@
         const titleHtml = q ? highlightText(doc.title, q) : esc(doc.title);
         const snippetHtml = extractSnippet(doc.rawBody, q, 260);
         return `
-          <article class="search-hit-card" data-search-hit-idx="${idx}">
+          <a class="search-hit-card" data-search-hit-idx="${idx}" href="${esc(doc.action.hash || (doc.action.kind === 'god' ? '#world/gods/' + doc.action.godId : itemLink(doc.action.itemId || doc.action.loadObj?.id)))}">
             <div class="search-hit-top">
-              <span class="badge badge-cat">${esc(doc.type)}</span>
+              ${cutBadge(doc)}<span class="badge badge-cat">${esc(doc.type)}</span>
               ${dlcBadge(doc.dlc)}
               ${doc.fmgStr ? `<span class="badge-fmg">FMG #${esc(doc.fmgStr)}</span>` : ''}
               <span style="color:var(--gold-primary);font-size:0.8rem;">${esc(doc.sub)}</span>
             </div>
             <div class="search-hit-title">${titleHtml}</div>
             <p class="search-hit-snippet">${snippetHtml}</p>
-          </article>
+          </a>
         `;
       })
       .join('');
@@ -3568,7 +3500,7 @@
     return `
       <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:18px;">
         <div class="section-head" style="margin-bottom:0;">
-          <div class="section-kicker">INSTANT ARCHIVE SEARCH ENGINE (${elapsedMs.toFixed(1)} MS ACROSS ${fmtNum(SEARCH_DOCS.length)} RECORDS)</div>
+          <div class="section-kicker">ELDEN RING · ${fmtNum(SEARCH_DOCS.length)} RECORDS</div>
           <h1 class="section-title">${q ? `Results for “${esc(q)}”` : 'Global Archive Search'}</h1>
         </div>
         ${
@@ -3578,8 +3510,8 @@
         }
       </div>
 
-      <div style="display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px;align-items:center;">
-        <span class="chips-label">Try Query:</span>
+      <div class="suggested-queries" ${q ? 'hidden' : ''}>
+        <span class="chips-label">Suggested searches</span>
         ${suggestedQueries
           .map(
             (sq) =>
@@ -3596,10 +3528,11 @@
             <button type="button" class="filter-pill ${state.searchFilter.dlc === 'Base Game' ? 'active' : ''}" data-search-dlc="Base Game">Base Game</button>
             <button type="button" class="filter-pill sote-pill ${state.searchFilter.dlc === 'Shadow of the Erdtree' ? 'active' : ''}" data-search-dlc="Shadow of the Erdtree">Shadow of the Erdtree</button>
           </div>
+          ${cutPicker(state.searchFilter.cut)}
           <select class="filter-select" id="search-subfilter-select" aria-label="Filter search by category or speaker">
             <option value="All" ${state.searchFilter.subfilter === 'All' ? 'selected' : ''}>All Categories &amp; Speakers (${sortedSubcats.length})</option>
             ${sortedSubcats
-              .slice(0, 120)
+
               .map(
                 ([sc, cnt]) =>
                   `<option value="${esc(sc)}" ${state.searchFilter.subfilter === sc ? 'selected' : ''}>${esc(sc)} (${fmtNum(cnt)})</option>`
@@ -3607,6 +3540,7 @@
               .join('')}
           </select>
           <span class="filter-count">Showing ${fmtNum(visible.length)} of ${fmtNum(typedMatches.length)} matches (${elapsedMs.toFixed(1)} ms)</span>
+          <button class="btn-outline" type="button" data-copy-link="#search" id="copy-search-link">Copy search link</button>
         </div>
       </div>
 
@@ -3662,17 +3596,19 @@
     });
 
     document.querySelectorAll('[data-search-hit-idx]').forEach((card) => {
-      card.addEventListener('click', () => {
+      card.addEventListener('click', (ev) => {
+        if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+        ev.preventDefault();
         const idx = Number(card.getAttribute('data-search-hit-idx'));
         const entry = visibleResults[idx];
         if (!entry) return;
         const act = entry.doc.action;
         if (act.kind === 'item') {
-          openItemDrawer(act.itemId, state.searchFilter.q);
+          showItem(act.itemId, state.searchFilter.q);
         } else if (act.kind === 'loading') {
-          openLoadingScreenDrawer(act.loadObj);
+          showItem(act.loadObj.id);
         } else if (act.kind === 'god') {
-          openGodDrawer(act.godId);
+          location.hash = '#world/gods/' + act.godId;
         } else if (act.kind === 'route') {
           window.location.hash = act.hash;
         }
@@ -3695,35 +3631,141 @@
   const ROUTE_LABELS = {
     overview: 'Overview Dashboard',
     story: 'The Complete Story',
-    mysteries: 'Central Mysteries Resolved',
+    mysteries: 'Central Mysteries',
     characters: 'Characters Encyclopedia',
     lineage: 'Royal & Cosmic Lineage Graph',
-    endings: 'All Possible Endings',
-    dialogue: 'Complete Dialogue Archive',
-    items: 'Complete Item Compendium',
+    endings: 'Endings and epilogues',
+    dialogue: 'Dialogue archive',
+    items: 'Item compendium',
     world: 'World, Outer Gods & Factions',
     search: 'Global Archive Search'
   };
 
+  const queryFields = {
+    search: ['searchFilter', {q:'', type:'All', dlc:'All', subfilter:'All', cut:'all', page:1}],
+    items: ['itemFilter', {q:'', dlc:'All', category:'All', subcategory:'All', page:1}],
+    characters: ['charFilter', {q:'', dlc:'All', category:'All', affiliation:'All', page:1}],
+    dialogue: ['dialogueFilter', {speakerSearch:'', quoteSearch:'', dlc:'All', sort:'lines', cut:'all', page:1}],
+    world: [null, {worldDlc:'All', worldQuery:''}],
+    lineage: [null, {lineageGroup:'All'}]
+  };
+  const aliases = {worldDlc:'dlc', worldQuery:'q', lineageGroup:'group', speakerSearch:'speaker', quoteSearch:'q'};
+  const baseTitle = 'Elden Ring · The Codex of the Erdtree';
   function parseHash() {
-    const raw = (window.location.hash || '#overview').replace(/^#/, '');
-    const [pathPart, queryPart] = raw.split('?');
-    const segments = pathPart.split('/').filter(Boolean).map((s) => decodeURIComponent(s));
-    const route = segments[0] && ROUTE_LABELS[segments[0]] ? segments[0] : 'overview';
+    const raw = (location.hash || '#overview').slice(1);
+    const path = raw.split('?')[0];
+    const segments = path.split('/').filter(Boolean).map(s => {
+      try { return decodeURIComponent(s); } catch { return s; }
+    });
+    const route = Object.hasOwn(ROUTE_LABELS, segments[0]) ? segments[0] : 'overview';
     const params = segments.slice(1);
+    const query = new URLSearchParams(raw.slice(path.length + 1));
+    if (route === 'items' && !params.length && query.has('id')) params.push(query.get('id'));
+    if (route === 'dialogue' && params[0] === 'radahn_consort' && ['21041000','21041100','21041200','21041300'].includes(params[1])) {
+      params[0] = 'miquella';
+      history.replaceState(history.state, '', linePath(...params));
+    }
+    return {route, params, query};
+  }
 
-    if (route === 'search' && queryPart) {
-      const sp = new URLSearchParams(queryPart);
-      if (sp.has('q')) {
-        state.searchFilter.q = sp.get('q');
-        const gInput = document.getElementById('global-search-input');
-        if (gInput && gInput.value !== state.searchFilter.q) {
-          gInput.value = state.searchFilter.q;
-        }
+  function restoreFilters(route, params, query) {
+    if (queryFields[route]) {
+      const [name, defaults] = queryFields[route];
+      const target = name ? state[name] : state;
+      for (const [key, fallback] of Object.entries(defaults)) {
+        const raw = query.get(aliases[key] || key);
+        target[key] = key === 'page' ? Math.min(500, Math.max(1, parseInt(raw, 10) || 1)) : (raw || fallback);
       }
     }
-    return { route, params };
+    if (route === 'story') state.storyEraId = params[0] || STORY.eras[0]?.id;
+    if (route === 'world') state.worldTab = params[0] || 'gods';
+    if (route === 'characters') state.charSubtab = params[1] || 'biography';
+    if (route === 'dialogue') {
+      state.dialogueFilter.speakerId = params[0] || 'melina';
+      if (params[1]) Object.assign(state.dialogueFilter, {speakerSearch:'', quoteSearch:'', dlc:'All', cut:'all'});
+    }
+    const q = route === 'search' ? state.searchFilter.q : '';
+    const input = document.getElementById('global-search-input');
+    if (input.value !== q) input.value = q;
+    document.getElementById('global-search-clear').classList.toggle('hidden', !q);
   }
+
+  function syncLocation() {
+    const {route,params} = state;
+    const query = new URLSearchParams();
+    if (queryFields[route]) {
+      const [name, defaults] = queryFields[route];
+      const filters = name ? state[name] : state;
+      for (const [key, fallback] of Object.entries(defaults)) {
+        if (filters[key] && filters[key] !== fallback) query.set(aliases[key] || key, filters[key]);
+      }
+      const path = [route,...params].map(encodeURIComponent).join('/');
+      const hash = '#' + path + (query.size ? '?' + query.toString() : '');
+      if (location.hash !== hash) history.replaceState(history.state, '', hash);
+    }
+    const [id, sub] = params;
+    const entry = {
+      characters: CHAR_BY_ID.get(id)?.name,
+      mysteries: MYSTERY_BY_ID.get(id)?.title,
+      endings: ENDING_BY_ID.get(id)?.name,
+      world: (GOD_BY_ID.get(sub) || FACTION_BY_ID.get(sub) || REGION_BY_ID.get(sub))?.name,
+      lineage: WORLD.lineage_graph.nodes.find(n => n.id === id)?.name,
+      story: STORY.eras.find(e => e.id === id)?.chapters.find(c => c.id === sub)?.title || STORY.eras.find(e => e.id === id)?.title,
+      dialogue: SPEAKER_BY_ID.get(id)?.name,
+      items: ITEM_BY_ID.get(id)?.name || loadingById.get(id)?.title
+    }[route];
+    const suffix = route === 'dialogue' && sub ? ' · FMG ' + sub : '';
+    const label = entry || ROUTE_LABELS[route];
+    document.title = [query.get('q'), label + suffix, baseTitle].filter(Boolean).join(' — ');
+  }
+
+  function includeLine(record, filter) {
+    if (filter === 'only') return !!record.cut;
+    if (filter === 'hide') return !record.cut;
+    return true;
+  }
+
+  function cutPicker(value) {
+    return `<select class="filter-select" id="cut-filter" aria-label="Unused and draft text">
+      ${[['all','Include unused text'],['hide','Hide unused text'],['only','Only unused text']].map(([key,label]) =>
+        `<option value="${key}" ${value === key ? 'selected' : ''}>${label}</option>`).join('')}
+    </select>`;
+  }
+
+  function prepareControls(main) {
+    for (const card of main.querySelectorAll('div[data-nav-hash],article[data-nav-hash],article[data-open-item],article[data-open-loading]')) {
+      const anchor = document.createElement('a');
+      for (const attr of card.attributes) anchor.setAttribute(attr.name, attr.value);
+      anchor.href = card.dataset.navHash || itemLink(card.dataset.openItem || card.dataset.openLoading);
+      anchor.append(...card.childNodes);
+      card.replaceWith(anchor);
+    }
+    for (const btn of main.querySelectorAll('.filter-pill, .subtab-btn')) {
+      btn.setAttribute('aria-pressed', String(btn.classList.contains('active')));
+    }
+    const cut = main.querySelector('#cut-filter');
+    cut?.addEventListener('change', () => {
+      const filter = state.route === 'search' ? state.searchFilter : state.dialogueFilter;
+      filter.cut = cut.value;
+      filter.page = 1;
+      rerenderMainOnly();
+    });
+    for (const el of main.querySelectorAll('.filter-count')) el.setAttribute('role','status');
+    for (const el of main.querySelectorAll('.reader-toc')) el.open = innerWidth > 1120;
+  }
+
+  function setMenu(open) {
+    const menu = document.getElementById('codex-sidebar');
+    const button = document.getElementById('mobile-menu-btn');
+    const small = matchMedia('(max-width:920px)').matches;
+    menu.classList.toggle('open', open && small);
+    menu.inert = small && !open;
+    document.getElementById('sidebar-backdrop').classList.toggle('open', open && small);
+    button.setAttribute('aria-expanded', String(small && open));
+    document.querySelector('.codex-workspace').inert = small && open;
+    if (open && small) menu.querySelector('a')?.focus();
+  }
+
 
   function triggerGlobalSearch(queryText) {
     const gInput = document.getElementById('global-search-input');
@@ -3735,7 +3777,7 @@
 
     if (state.route !== 'search') {
       state.previousNonSearchHash = window.location.hash || '#overview';
-      window.location.hash = '#search';
+      window.location.hash = '#search' + (queryText ? '?q=' + encodeURIComponent(queryText) : '');
     } else {
       rerenderMainOnly();
     }
@@ -3743,7 +3785,10 @@
 
   function updateShellChrome() {
     document.querySelectorAll('.nav-link[data-route]').forEach((a) => {
-      a.classList.toggle('active', a.getAttribute('data-route') === state.route);
+      const active = a.dataset.route === state.route;
+      a.classList.toggle('active', active);
+      if (active) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
     });
     const crumbEl = document.getElementById('crumb-current');
     if (crumbEl) {
@@ -3756,18 +3801,26 @@
       }
       crumbEl.textContent = label;
     }
-    // Close mobile sidebar on route change
-    const sb = document.getElementById('codex-sidebar');
-    const bd = document.getElementById('sidebar-backdrop');
-    if (sb) sb.classList.remove('open');
-    if (bd) bd.classList.remove('open');
+    setMenu(false);
   }
 
   function rerenderMainOnly() {
     disconnectObserver();
     const main = document.getElementById('codex-main');
     if (!main) return;
+    const focus = document.activeElement;
+    const focusId = main.contains(focus) ? focus.id : '';
+    const focusPill = main.contains(focus) && focus.classList.contains('filter-pill') ?
+      [...focus.attributes].find(a => a.name.startsWith('data-')) : null;
     const p = state.params;
+    if (state.route === 'items' && p[0] && !ITEM_BY_ID.has(p[0]) && !loadingById.has(p[0])) {
+      if (p[0] === 'loading_screens') state.itemFilter.category = 'Loading Screens';
+      else {
+        const category = Object.keys(ITEMS_BUNDLE.meta.categories).find(cat => slugify(cat) === p[0]);
+        if (category) state.itemFilter.category = category;
+      }
+      p.length = 0;
+    }
 
     switch (state.route) {
       case 'story':
@@ -3789,7 +3842,7 @@
         main.innerHTML = renderDialogueView(p[0], p[1]);
         break;
       case 'items':
-        main.innerHTML = renderItemsView(p[0]);
+        main.innerHTML = renderItemsView();
         break;
       case 'world':
         main.innerHTML = renderWorldView(p[0], p[1]);
@@ -3802,33 +3855,64 @@
         main.innerHTML = renderOverview();
         break;
     }
+    prepareControls(main);
+    syncLocation();
+    if (focusId) document.getElementById(focusId)?.focus({preventScroll:true});
+    if (focusPill) [...main.querySelectorAll('.filter-pill')].find(el => el.getAttribute(focusPill.name) === focusPill.value)?.focus({preventScroll:true});
   }
 
   function handleRouteChange() {
-    const prevRoute = state.route;
-    const prevParam0 = state.params[0];
-    const parsed = parseHash();
-    if (parsed.route !== 'search') {
-      state.previousNonSearchHash = window.location.hash || '#overview';
+    const {route, params, query} = parseHash();
+    const previous = underlay;
+    const current = pendingItem;
+    const id = params[0];
+    pendingItem = underlay = null;
+    closeDrawer();
+    if (previous && previous.from === (location.hash || '#overview')) {
+      document.title = previous.title;
+      window.scrollTo({top:previous.y, behavior:'instant'});
+      return;
     }
-    if (parsed.route === 'characters' && parsed.params[0] !== prevParam0 && !parsed.params[1]) {
-      state.charSubtab = 'biography';
-    }
-    state.route = parsed.route;
-    state.params = parsed.params;
-    updateShellChrome();
-    rerenderMainOnly();
-    if (parsed.route !== prevRoute || parsed.params[0] !== prevParam0) {
-      try {
-        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-      } catch (_e) {
-        window.scrollTo(0, 0);
+    const item = route === 'items' && (ITEM_BY_ID.get(id) || loadingById.get(id));
+    if (item && current?.dest === location.hash) {
+      underlay = current;
+      disconnectObserver();
+      document.title = (item.name || item.title) + ' — ' + baseTitle;
+    } else {
+      if (route !== 'search') state.previousNonSearchHash = location.hash || '#overview';
+      state.route = route;
+      state.params = params;
+      restoreFilters(route, params, query);
+      updateShellChrome();
+      rerenderMainOnly();
+      if (document.activeElement?.id !== 'global-search-input' && !item) {
+        document.getElementById('codex-main').focus({preventScroll:true});
       }
+      window.scrollTo({top:0, behavior:'instant'});
+    }
+    if (item) {
+      if (ITEM_BY_ID.has(id)) openItemDrawer(id, current?.quote || '');
+      else openLoadingScreenDrawer(item);
+    }
+    const saved = history.state?.erReturn;
+    if (saved && saved.hash === location.hash) {
+      setTimeout(() => {
+        if (saved.hash !== location.hash) return;
+        window.scrollTo({top:saved.y, behavior:'instant'});
+        document.querySelectorAll('main a,main button')[saved.index]?.focus({preventScroll:true});
+      }, 70);
     }
   }
 
   function bindGlobalEvents() {
     window.addEventListener('hashchange', handleRouteChange);
+    document.addEventListener('click', ev => {
+      if (underlay || ev.defaultPrevented) return;
+      const control = ev.target.closest('main a, main button');
+      if (!control) return;
+      const index = [...document.querySelectorAll('main a, main button')].indexOf(control);
+      history.replaceState({...history.state, erReturn:{hash:location.hash, y:scrollY, index}}, '');
+    }, true);
 
     // Topbar instant global search input
     const gInput = document.getElementById('global-search-input');
@@ -3858,24 +3942,38 @@
     const sb = document.getElementById('codex-sidebar');
     const bd = document.getElementById('sidebar-backdrop');
     if (menuBtn && sb && bd) {
-      menuBtn.addEventListener('click', () => {
-        sb.classList.toggle('open');
-        bd.classList.toggle('open');
+      menuBtn.addEventListener('click', () => setMenu(!sb.classList.contains('open')));
+      bd.addEventListener('click', () => { setMenu(false); menuBtn.focus(); });
+      sb.addEventListener('click', ev => {
+        if (ev.target.closest('a[href]')) setMenu(false);
       });
-      bd.addEventListener('click', () => {
-        sb.classList.remove('open');
-        bd.classList.remove('open');
-      });
+      document.getElementById('close-sidebar').addEventListener('click', () => { setMenu(false); menuBtn.focus(); });
+      matchMedia('(max-width:920px)').addEventListener('change', () => setMenu(false));
     }
 
     // Drawer close
     const closeBtn = document.getElementById('drawer-close-btn');
+    // Spoiler controls can temporarily hide an open source. Keep the reveal controls reachable.
+    new MutationObserver(updateDrawerFocus).observe(document.getElementById('detail-drawer'),
+      {attributes:true, attributeFilter:['class']});
     const drawerBd = document.getElementById('drawer-backdrop');
-    if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
-    if (drawerBd) drawerBd.addEventListener('click', closeDrawer);
+    if (closeBtn) closeBtn.addEventListener('click', dismissDrawer);
+    if (drawerBd) drawerBd.addEventListener('click', dismissDrawer);
 
     // Keyboard shortcuts: Ctrl+K, /, Esc
     window.addEventListener('keydown', (ev) => {
+      if (ev.defaultPrevented) return;
+      const drawer = document.getElementById('detail-drawer');
+      if (!drawer.matches('.hidden,.ar-hidden')) {
+        if (ev.key === 'Escape') { ev.preventDefault(); dismissDrawer(); }
+        else trapFocus(ev, drawer);
+        return;
+      }
+      if (sb.classList.contains('open')) {
+        if (ev.key === 'Escape') { setMenu(false); menuBtn.focus(); }
+        else trapFocus(ev, sb);
+        return;
+      }
       const tag = (ev.target && ev.target.tagName) || '';
       const isInput = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
 
@@ -3903,11 +4001,7 @@
       }
 
       if (ev.key === 'Escape') {
-        const drawer = document.getElementById('detail-drawer');
-        if (drawer && !drawer.classList.contains('hidden')) {
-          closeDrawer();
-          return;
-        }
+
         if (state.route === 'search' && state.previousNonSearchHash && state.previousNonSearchHash !== '#search') {
           window.location.hash = state.previousNonSearchHash;
         }
@@ -3916,14 +4010,16 @@
 
     // Delegated click handler for cards, citations, entity pills, items, copy buttons, and TOC targets
     document.addEventListener('click', (ev) => {
+      const linkCopy = ev.target.closest('[data-copy-link]');
+      if (linkCopy) {
+        copyText(copyLink(linkCopy.id === 'copy-search-link' ? location.hash : linkCopy.dataset.copyLink), 'Link copied');
+        return;
+      }
+      if (ev.target.closest('a[href]') && (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey)) return;
       const citeBtn = ev.target.closest('[data-cite-source]');
       if (citeBtn) {
         ev.preventDefault();
-        openCitationDrawer(
-          citeBtn.getAttribute('data-cite-type') || 'item',
-          citeBtn.getAttribute('data-cite-source'),
-          citeBtn.getAttribute('data-cite-quote') || ''
-        );
+        openCitationDrawer(citeBtn);
         return;
       }
 
@@ -3937,7 +4033,7 @@
       const itemCard = ev.target.closest('[data-open-item]');
       if (itemCard) {
         ev.preventDefault();
-        openItemDrawer(itemCard.getAttribute('data-open-item'));
+        showItem(itemCard.getAttribute('data-open-item'));
         return;
       }
 
@@ -3946,7 +4042,7 @@
         ev.preventDefault();
         const lid = loadCard.getAttribute('data-open-loading');
         const ls = (ITEMS_BUNDLE.loading_screens || []).find((x) => x.id === lid);
-        if (ls) openLoadingScreenDrawer(ls);
+        if (ls) showItem(ls.id);
         return;
       }
 
@@ -3971,7 +4067,7 @@
         ev.preventDefault();
         const tid = scrollBtn.getAttribute('data-scroll-target');
         const target = document.getElementById(tid);
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (target) target.scrollIntoView({ behavior: 'instant', block: 'start' });
         return;
       }
 

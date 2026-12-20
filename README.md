@@ -1,60 +1,38 @@
-# The Codex of the Erdtree & Land of Shadow
-### *Complete Offline Historical Chronicle, Character Encyclopedia, Verbatim Dialogue Archive & Item Compendium for Elden Ring & Shadow of the Erdtree*
+# The Codex of the Erdtree & Shadow
 
----
+This archive covers Elden Ring and Shadow of the Erdtree. Read the chronicle or compare the English text records with the interpretations in the mysteries. A citation identifies the item or speaker and, for dialogue, its game text IDs (FMG). Some dialogue groups also contain choices, inscriptions, draft material and event prompts. The unused text filter follows the supplied annotations. Untagged lines may still need verification.
 
-## Quick Start (100% Offline — Dual Launch Modes)
+## Open the archive
 
-This encyclopedia is engineered with **zero external CDN requests** and **zero `fetch()` CORS restrictions**, so it works identically directly from disk or over a local HTTP server:
+Open **index.html** directly, or run **start-server.bat** from this folder. The text, search index, lineage chart and bundled images work offline. External trailers need a connection.
 
-### Option A — Direct Offline File Open (`file:///`)
-Double-click **`R:\EldenRing\index.html`** in Explorer or open:
-```text
-file:///R:/EldenRing/index.html
-```
-in any modern browser (Edge, Chrome, Firefox, Brave). All datasets load synchronously via pre-compiled `<script src="assets/data/*.js">` shards.
+Use **Tools** to switch archives, manage spoilers or enter reading mode. Notes, reading history, bookmarks and comparisons stay in this browser. Export your library before clearing site data. Browsers may isolate storage between separate local files or between disk and HTTP.
 
-### Option B — Local Archive HTTP Server (`http://localhost:8080`)
-Run either launcher in `R:\EldenRing\`:
-```powershell
-.\start-server.ps1
-# Optional flags:
-#   .\start-server.ps1 -Port 8090 -NoBrowser -Rebuild
-```
-or double-click **`start-server.bat`**.
+## Direct links
 
----
+Append a route to the URL of this codex.
 
-## Recompiling Static Bundles (`scripts/build_site.py`)
+| Route | Destination |
+| --- | --- |
+| #story/era_3_age_of_plenty_conquests/era3_ch2_war_against_the_giants | Chapter III.2 |
+| #mysteries/mystery_messmer_melina_sibling_fire | The unnamed sister |
+| #dialogue/marika/100102010 | Marika’s echo via Melina |
+| #dialogue?cut=only | Unused and draft text |
+| #items/weapon_3090000 | Dark Moon Greatsword |
+| #items/arts_100 | Lion’s Claw weapon skill |
+| #search?q=Ranni&type=Characters | A filtered search |
 
-Whenever any canonical JSON dataset inside `R:\EldenRing\data\` is updated, recompile the offline JavaScript bundles and cross-reference index (`ER_XREF`) with:
+Press Ctrl+K or / to search. Escape closes an open panel. Browser Back restores the reading position when returning from an item opened in an essay.
 
-```powershell
-python R:\EldenRing\scripts\build_site.py --strict
-```
+## Rebuild and check
 
-### Compiler Pipeline (`data/` → `assets/data/`)
-| Canonical Source JSON (`R:\EldenRing\data\`) | Generated JS Bundle (`assets\data\`) | Global Object |
-| :--- | :--- | :--- |
-| `lore\story_chronicle.json` | `er_story.js` | `window.ER_STORY` |
-| `lore\characters_royals_dlc.json` + `lore\characters_tarnished_world.json` | `er_characters.js` | `window.ER_CHARACTERS` |
-| `lore\endings.json` | `er_endings.js` | `window.ER_ENDINGS` |
-| `lore\cosmology_factions.json` + `dialogue\npcs_places.json` | `er_world.js` | `window.ER_WORLD` |
-| `items\items_master.json` | `er_items.js` | `window.ER_ITEMS` |
-| `dialogue\dialogue_master.json` | `er_dialogue.js` | `window.ER_DIALOGUE` |
-| *Automated Cross-Reference Graph* | `er_xref.js` | `window.ER_XREF` |
+Use Python 3.10 or newer. From the codex folder run
 
----
+~~~powershell
+python scripts/build_site.py --strict
+python scripts/check_site.py
+~~~
 
-## Interactive Sections & Hash Deep Links
+Edit the JSON under **data/**. The compiler writes JavaScript bundles and a cross-reference index under **assets/data/**. Each primary item citation must carry an item_id. Each dialogue citation must carry a speaker_id and a consecutive line_ids array from one scene. The build checks the quoted words against that source before writing bundles. Whitespace and punctuation differences are allowed. Changes to release classifications, dialogue assignments or plot interpretations still require editorial review.
 
-- **`#overview`** — Live archive metrics, continuity notes, and visual portals across all nine archives.
-- **`#story`** — Book-reader Master Chronicle across all **7 Historical Eras**, milestone timelines, sticky chapter table of contents, and clickable primary-source citation chips.
-- **`#mysteries`** — Scholarly evidentiary resolutions to Elden Ring's central mysteries (*Radagon is Marika*, *Metyr & the Silent Greater Will*, *Shaman Village*, *Miquella's Vow*, *Messmer & Melina*, *Gloam-Eyed Queen*, and more).
-- **`#characters`** — Filterable encyclopedia of every deity, demigod, sovereign beast, Tarnished, quest NPC, spirit hero, and *Shadow of the Erdtree* figure—complete with linked **Verbatim Dialogue** and **Linked Items** tabs.
-- **`#lineage`** — Interactive pan-and-zoom SVG genealogy visualizer mapping royal bloodlines, consorts, shared vessels, divested selves, and Outer Gods.
-- **`#endings`** — Comparison matrix, interactive unlock checklists, verbatim transcripts, and Japanese-vs-English localization analysis for all Base Game endings, Surviving-Melina Frenzied Flame variant, and *Shadow of the Erdtree* finale.
-- **`#dialogue`** — Complete verbatim `TalkMsg` & cutscene subtitle explorer organized by speaker and encounter section, with cross-speaker quote search, FMG IDs, and one-click formatted citations.
-- **`#items`** — Complete verbatim compendium of weapons, armor, talismans, sorceries, incantations, spirit ashes, ashes of war, skills, remembrances, key items, consumables, materials, and loading screens.
-- **`#world`** — Tabbed atlas of Outer Gods & Divine Forces, Factions & Orders, and Geographic Regions & Subregions.
-- **`#search`** (`Ctrl+K` or `/`) — Sub-50ms global faceted search across all archives with Base Game vs. *Shadow of the Erdtree* filters and highlighted `<mark>` excerpts.
+The read-only check also covers the thirteen previously misdirected or truncated citations, selected direct item IDs, the distinction between the two final battle phases and the source labels used by spoiler controls.

@@ -48879,7 +48879,7 @@
       "title": "Empyrean Ascendant at the Gate of Divinity",
       "dlc": "Shadow of the Erdtree",
       "region": "Enir-Ilim / Gate of Divinity (Land of Shadow)",
-      "line_count": 28,
+      "line_count": 32,
       "sections": [
         {
           "section_id": "miquella_cutscene_2102",
@@ -48913,22 +48913,38 @@
           ]
         },
         {
-          "section_id": "miquella_cutscene_2105",
-          "context": "Gate of Divinity Phase 2 Cutscene — 'A Thousand Year Voyage Guided by Compassion'",
+          "section_id": "miquella_opening_2104",
+          "context": "Enir-Ilim • Before the duel with Promised Consort Radahn",
           "lines": [
             {
-              "fmg_id": 21050000,
-              "text": "I hereby swear.",
-              "notes": "Cutscene Subtitle"
+              "fmg_id": 21041000,
+              "text": "My loyal blade. And champion of the festival.",
+              "notes": "Opening cutscene subtitle"
             },
+            {
+              "fmg_id": 21041100,
+              "text": "Both your deeds will ever be praised in song.",
+              "notes": "Opening cutscene subtitle"
+            },
+            {
+              "fmg_id": 21041200,
+              "text": "Now, the vow will be honoured, and my Lord brother's soul will return.",
+              "notes": "Opening cutscene subtitle"
+            },
+            {
+              "fmg_id": 21041300,
+              "text": "So that he may be my consort.",
+              "notes": "Opening cutscene subtitle"
+            }
+          ]
+        },
+        {
+          "section_id": "miquella_cutscene_2105",
+          "context": "Gate of Divinity • Miquella joins Radahn in phase two",
+          "lines": [
             {
               "fmg_id": 21050050,
               "text": "Lord brother.",
-              "notes": "Cutscene Subtitle"
-            },
-            {
-              "fmg_id": 21050100,
-              "text": "To every living being, and every living soul.",
               "notes": "Cutscene Subtitle"
             },
             {
@@ -48937,23 +48953,8 @@
               "notes": "Cutscene Subtitle"
             },
             {
-              "fmg_id": 21050200,
-              "text": "Now comes the age of our eden.",
-              "notes": "Cutscene Subtitle"
-            },
-            {
-              "fmg_id": 21050300,
-              "text": "A thousand year voyage guided by compassion.",
-              "notes": "Cutscene Subtitle"
-            },
-            {
               "fmg_id": 21050350,
               "text": "Tarnished one.",
-              "notes": "Cutscene Subtitle"
-            },
-            {
-              "fmg_id": 21050400,
-              "text": "Beginning here, love encompasses all.",
               "notes": "Cutscene Subtitle"
             },
             {
@@ -48962,18 +48963,8 @@
               "notes": "Cutscene Subtitle"
             },
             {
-              "fmg_id": 21050500,
-              "text": "No living thing will be denied, no deed censured.",
-              "notes": "Cutscene Subtitle"
-            },
-            {
               "fmg_id": 21050550,
               "text": "If you have known sin, if you grieve for this world,",
-              "notes": "Cutscene Subtitle"
-            },
-            {
-              "fmg_id": 21050600,
-              "text": "I am ready. To embrace the whole of it.",
               "notes": "Cutscene Subtitle"
             },
             {
@@ -48982,24 +48973,65 @@
               "notes": "Cutscene Subtitle"
             },
             {
-              "fmg_id": 21050700,
-              "text": "Let us go together.",
-              "notes": "Cutscene Subtitle"
-            },
-            {
               "fmg_id": 21050750,
               "text": "To I, Miquella,",
-              "notes": "Cutscene Subtitle"
-            },
-            {
-              "fmg_id": 21050800,
-              "text": "Radahn, my promised consort.",
               "notes": "Cutscene Subtitle"
             },
             {
               "fmg_id": 21050850,
               "text": "and my promised consort, Radahn.",
               "notes": "Cutscene Subtitle"
+            }
+          ]
+        },
+        {
+          "section_id": "miquella_early_2105",
+          "context": "Unused version of the oath • Alternate script",
+          "lines": [
+            {
+              "fmg_id": 21050000,
+              "text": "I hereby swear.",
+              "notes": "Unused version of the oath"
+            },
+            {
+              "fmg_id": 21050100,
+              "text": "To every living being, and every living soul.",
+              "notes": "Unused version of the oath"
+            },
+            {
+              "fmg_id": 21050200,
+              "text": "Now comes the age of our eden.",
+              "notes": "Unused version of the oath"
+            },
+            {
+              "fmg_id": 21050300,
+              "text": "A thousand year voyage guided by compassion.",
+              "notes": "Unused version of the oath"
+            },
+            {
+              "fmg_id": 21050400,
+              "text": "Beginning here, love encompasses all.",
+              "notes": "Unused version of the oath"
+            },
+            {
+              "fmg_id": 21050500,
+              "text": "No living thing will be denied, no deed censured.",
+              "notes": "Unused version of the oath"
+            },
+            {
+              "fmg_id": 21050600,
+              "text": "I am ready. To embrace the whole of it.",
+              "notes": "Unused version of the oath"
+            },
+            {
+              "fmg_id": 21050700,
+              "text": "Let us go together.",
+              "notes": "Unused version of the oath"
+            },
+            {
+              "fmg_id": 21050800,
+              "text": "Radahn, my promised consort.",
+              "notes": "Unused version of the oath"
             }
           ]
         },
@@ -49313,7 +49345,7 @@
       "title": "Resurrected Lion & King Consort of Miquella (Cut Voiced Intro)",
       "dlc": "Shadow of the Erdtree",
       "region": "Gate of Divinity / Enir-Ilim",
-      "line_count": 7,
+      "line_count": 3,
       "sections": [
         {
           "section_id": "radahn_cutscene_2104",
@@ -49332,26 +49364,6 @@
             {
               "fmg_id": 21040200,
               "text": "A lion bred for battle.",
-              "notes": "Cut / Unused Cutscene Subtitle"
-            },
-            {
-              "fmg_id": 21041000,
-              "text": "My loyal blade. And champion of the festival.",
-              "notes": "Cut / Unused Cutscene Subtitle"
-            },
-            {
-              "fmg_id": 21041100,
-              "text": "Both your deeds will ever be praised in song.",
-              "notes": "Cut / Unused Cutscene Subtitle"
-            },
-            {
-              "fmg_id": 21041200,
-              "text": "Now, the vow will be honoured, and my Lord brother's soul will return.",
-              "notes": "Cut / Unused Cutscene Subtitle"
-            },
-            {
-              "fmg_id": 21041300,
-              "text": "So that he may be my consort.",
               "notes": "Cut / Unused Cutscene Subtitle"
             }
           ]

@@ -17,12 +17,22 @@
         {
           "type": "dialogue",
           "source": "Hyetta",
-          "quote": "All that there is came from the One Great. Then came fractures, and births, and souls."
+          "quote": "All that there is came from the One Great. Then came fractures, and births, and souls.",
+          "speaker_id": "hyetta",
+          "line_ids": [
+            310053040,
+            310053050
+          ]
         },
         {
           "type": "dialogue",
           "source": "Count Ymir",
-          "quote": "Long ago, we began as stardust, born of a great rupture far across the skies. We, too, are children of the Greater Will."
+          "quote": "Long ago, we began as stardust, born of a great rupture far across the skies. We, too, are children of the Greater Will.",
+          "speaker_id": "ymir",
+          "line_ids": [
+            1200500030,
+            1200500040
+          ]
         }
       ]
     },
@@ -51,17 +61,20 @@
         {
           "type": "item",
           "source": "Elden Stars",
-          "quote": "It is said that long ago, the Greater Will sent a golden star bearing a beast into the Lands Between, which would later become the Elden Ring."
+          "quote": "It is said that long ago, the Greater Will sent a golden star bearing a beast into the Lands Between, which would later become the Elden Ring.",
+          "item_id": "goods_6720"
         },
         {
           "type": "item",
           "source": "Remembrance of the Mother of Fingers",
-          "quote": "The mother of all Two Fingers and Fingercreepers was in turn a magnificently gleaming daughter of the Greater Will, and the first shooting star to fall upon the Lands Between."
+          "quote": "The mother of all Two Fingers and Fingercreepers was in turn a magnificently gleaming daughter of the Greater Will, and the first shooting star to fall upon the Lands Between.",
+          "item_id": "goods_2002909"
         },
         {
           "type": "item",
           "source": "Staff of the Great Beyond",
-          "quote": "The Mother received signs from the Greater Will from the beyond of the microcosm. Despite being broken and abandoned, she kept waiting for another message to come."
+          "quote": "The Mother received signs from the Greater Will from the beyond of the microcosm. Despite being broken and abandoned, she kept waiting for another message to come.",
+          "item_id": "weapon_33510000"
         }
       ]
     },
@@ -89,12 +102,14 @@
         {
           "type": "item",
           "source": "Aspects of the Crucible: Horns",
-          "quote": "This is a manifestation of the Erdtree's primal vital energies—an aspect of the primordial crucible, where all life was once blended together."
+          "quote": "This is a manifestation of the Erdtree's primal vital energies—an aspect of the primordial crucible, where all life was once blended together.",
+          "item_id": "goods_7510"
         },
         {
           "type": "item",
           "source": "Spira",
-          "quote": "The spiral is a normalized Crucible current that, one day, will form a column that stretches to the gods."
+          "quote": "The spiral is a normalized Crucible current that, one day, will form a column that stretches to the gods.",
+          "item_id": "goods_2007720"
         }
       ]
     },
@@ -122,17 +137,20 @@
         {
           "type": "item",
           "source": "Mohgwyn's Sacred Spear",
-          "quote": "As well as serving as a weapon, it is an instrument of communion with an outer god who bestows power upon accursed blood. The mother of truth desires a wound."
+          "quote": "As well as serving as a weapon, it is an instrument of communion with an outer god who bestows power upon accursed blood. The mother of truth desires a wound.",
+          "item_id": "weapon_17010000"
         },
         {
           "type": "item",
           "source": "Bloodboon",
-          "quote": "The mother of truth craves wounds. When Mohg stood before her, deep underground, his accursed blood erupted with fire, and he was besotted with the defilement that he was born into."
+          "quote": "The mother of truth craves wounds. When Mohg stood before her, deep underground, his accursed blood erupted with fire, and he was besotted with the defilement that he was born into.",
+          "item_id": "goods_6310"
         },
         {
           "type": "item",
           "source": "Outer God Heirloom",
-          "quote": "The clan, who lost everything in the great fires, peered upon the corpse of their ancestor, normally an act of sanctity, and saw in its shadow a twisted deity."
+          "quote": "The clan, who lost everything in the great fires, peered upon the corpse of their ancestor, normally an act of sanctity, and saw in its shadow a twisted deity.",
+          "item_id": "accessory_8020"
         }
       ]
     },
@@ -161,17 +179,20 @@
         {
           "type": "item",
           "source": "Blue Dancer Charm",
-          "quote": "The dancer in blue represents a fairy, who in legend bestowed a flowing sword upon a blind swordsman. Blade in hand, the swordsman sealed away an ancient god—a god that was Rot itself."
+          "quote": "The dancer in blue represents a fairy, who in legend bestowed a flowing sword upon a blind swordsman. Blade in hand, the swordsman sealed away an ancient god—a god that was Rot itself.",
+          "item_id": "accessory_2110"
         },
         {
           "type": "item",
           "source": "Scorpion's Stinger",
-          "quote": "Dagger fashioned from a great scorpion's tail, glistening with scarlet rot. A ceremonial tool used by heretics, crafted from the relic of a sealed outer god."
+          "quote": "Dagger fashioned from a great scorpion's tail, glistening with scarlet rot. A ceremonial tool used by heretics, crafted from the relic of a sealed outer god.",
+          "item_id": "weapon_1080000"
         },
         {
           "type": "item",
           "source": "Remembrance of the Saint of the Bud",
-          "quote": "After the church was burned to the ground, Romina discovered a twisted divine element, which she weaved into the baleful scarlet rot."
+          "quote": "After the church was burned to the ground, Romina discovered a twisted divine element, which she weaved into the baleful scarlet rot.",
+          "item_id": "goods_2002904"
         }
       ]
     },
@@ -201,17 +222,20 @@
         {
           "type": "item",
           "source": "Fingerprint Stone Shield",
-          "quote": "Part of the tomb of an ancient god, the Readerless Fingers relayed their message through these imprints, said to be the very seeds from which frenzy first sprouted."
+          "quote": "Part of the tomb of an ancient god, the Readerless Fingers relayed their message through these imprints, said to be the very seeds from which frenzy first sprouted.",
+          "item_id": "weapon_32130000"
         },
         {
           "type": "item",
           "source": "Nanaya's Torch",
-          "quote": "A torch made by attaching a dying flame of frenzy to a small spinal column. In a distant land, in an age long past, was born a man who failed to become the Lord of Frenzied Flame. All that remains of him is cradled gently by Nanaya."
+          "quote": "A torch made by attaching a dying flame of frenzy to a small spinal column. In a distant land, in an age long past, was born a man who failed to become the Lord of Frenzied Flame. All that remains of him is cradled gently by Nanaya.",
+          "item_id": "weapon_24500000"
         },
         {
           "type": "item",
           "source": "Miquella's Needle",
-          "quote": "One of the unalloyed gold needles that Miquella crafted to ward away the meddling of outer gods. Capable of subduing the flame of frenzy if inherited, allowing one to cheat fate and avoid becoming Lord of Frenzied Flame."
+          "quote": "One of the unalloyed gold needles that Miquella crafted to ward away the meddling of outer gods. Capable of subduing the flame of frenzy if inherited, allowing one to cheat fate and avoid becoming Lord of Frenzied Flame.",
+          "item_id": "goods_2190"
         }
       ]
     },
@@ -240,17 +264,20 @@
         {
           "type": "item",
           "source": "Twinbird Kite Shield",
-          "quote": "Shield featuring a vividly painted twinbird. The twinbird is said to be the envoy of an outer god, and mother of the Deathbirds."
+          "quote": "Shield featuring a vividly painted twinbird. The twinbird is said to be the envoy of an outer god, and mother of the Deathbirds.",
+          "item_id": "weapon_31090000"
         },
         {
           "type": "item",
           "source": "Explosive Ghostflame",
-          "quote": "In the time when there was no Erdtree, death was burned in ghostflame. Deathbirds were the keepers of that fire."
+          "quote": "In the time when there was no Erdtree, death was burned in ghostflame. Deathbirds were the keepers of that fire.",
+          "item_id": "goods_5010"
         },
         {
           "type": "item",
           "source": "Death's Poker",
-          "quote": "The birds are graveyard fire keepers; it is said they rake out the ashen remains of the dead from their kilns."
+          "quote": "The birds are graveyard fire keepers; it is said they rake out the ashen remains of the dead from their kilns.",
+          "item_id": "weapon_3200000"
         }
       ]
     },
@@ -278,12 +305,14 @@
         {
           "type": "item",
           "source": "Ranni's Dark Moon",
-          "quote": "This moon was encountered by a young Ranni, led by the hand of her mother, Rennala. What she beheld was cold, dark, and veiled in occult mystery."
+          "quote": "This moon was encountered by a young Ranni, led by the hand of her mother, Rennala. What she beheld was cold, dark, and veiled in occult mystery.",
+          "item_id": "goods_4361"
         },
         {
           "type": "item",
           "source": "Moon of Nokstella",
-          "quote": "This talisman represents the lost black moon. The moon of Nokstella was the guide of countless stars."
+          "quote": "This talisman represents the lost black moon. The moon of Nokstella was the guide of countless stars.",
+          "item_id": "accessory_1140"
         }
       ]
     },
@@ -311,12 +340,14 @@
         {
           "type": "item",
           "source": "Flame of the Fell God",
-          "quote": "This legendary incantation is one of several that draws directly from the power of the Fire Giants. Releases a ball of raging fire said to be inhabited by a fell god. The fireball floats toward enemies and explodes, setting the area ablaze. Arghanthy, the chief guardian of the Flame, had kept this incantation a well-kept secret until it was stolen by Adan. The fell god still lurks within the Fire Giants."
+          "quote": "This legendary incantation is one of several that draws directly from the power of the Fire Giants. Releases a ball of raging fire said to be inhabited by a fell god. The fireball floats toward enemies and explodes, setting the area ablaze. Arghanthy, the chief guardian of the Flame, had kept this incantation a well-kept secret until it was stolen by Adan. The fell god still lurks within the Fire Giants.",
+          "item_id": "goods_6110"
         },
         {
           "type": "item",
           "source": "One-Eyed Shield",
-          "quote": "Tricksome shield made from white stone depicting a malformed one-eyed god. The barrel of a firearm pokes through the open mouth. Once worshipped by the giants, this evil deity is believed to have been slain by Queen Marika."
+          "quote": "Tricksome shield made from white stone depicting a malformed one-eyed god. The barrel of a firearm pokes through the open mouth. Once worshipped by the giants, this evil deity is believed to have been slain by Queen Marika.",
+          "item_id": "weapon_32150000"
         }
       ]
     },
@@ -346,12 +377,14 @@
         {
           "type": "item",
           "source": "Comet Azur",
-          "quote": "Legendary sorcery devised by Azur, primeval sorcerer. Fires a tremendous comet in a torrent akin to the distant starry expanse, the place said to be the origin of glintstone. Hold to continue releasing the sorcery's power. When Azur glimpsed into the primeval current, he saw darkness. He was left both bewitched and fearful of the abyss."
+          "quote": "Legendary sorcery devised by Azur, primeval sorcerer. Fires a tremendous comet in a torrent akin to the distant starry expanse, the place said to be the origin of glintstone. Hold to continue releasing the sorcery's power. When Azur glimpsed into the primeval current, he saw darkness. He was left both bewitched and fearful of the abyss.",
+          "item_id": "goods_4200"
         },
         {
           "type": "item",
           "source": "Stars of Ruin",
-          "quote": "When Lusat glimpsed into the primeval current, he beheld the final moments of a great star cluster, and upon seeing it, he too was broken."
+          "quote": "When Lusat glimpsed into the primeval current, he beheld the final moments of a great star cluster, and upon seeing it, he too was broken.",
+          "item_id": "goods_4220"
         }
       ]
     },
@@ -379,17 +412,25 @@
         {
           "type": "item",
           "source": "Remembrance of the Impaler",
-          "quote": "A malevolent snake writhed within Messmer, and so his very mother plucked out his eye and put in its place a seal of grace. Yet, having done so, her fear compelled her to secret away her child within the realm of shadow."
+          "quote": "A malevolent snake writhed within Messmer, and so his very mother plucked out his eye and put in its place a seal of grace. Yet, having done so, her fear compelled her to secret away her child within the realm of shadow.",
+          "item_id": "goods_2002901"
         },
         {
           "type": "dialogue",
           "source": "Messmer the Impaler",
-          "quote": "Soon, Tarnished. Wilt thou be taken in the jaws... Of the abyssal serpent, shorn of light."
+          "quote": "Soon, Tarnished. Wilt thou be taken in the jaws... Of the abyssal serpent, shorn of light.",
+          "speaker_id": "messmer",
+          "line_ids": [
+            21101800,
+            21101900,
+            21102000
+          ]
         },
         {
           "type": "item",
           "source": "Remembrance of the Blasphemous",
-          "quote": "Rykard took the form of a giant serpent that he might devour, grow, and live eternally."
+          "quote": "Rykard took the form of a giant serpent that he might devour, grow, and live eternally.",
+          "item_id": "goods_2953"
         }
       ]
     },
@@ -415,7 +456,8 @@
         {
           "type": "item",
           "source": "Staff of the Guilty",
-          "quote": "A heretical staff fashioned from a smoldering, withered sapling that turns the blood of sacrifices pierced by it into glintstone. Similar to hex magic."
+          "quote": "A heretical staff fashioned from a smoldering, withered sapling that turns the blood of sacrifices pierced by it into glintstone. Similar to hex magic.",
+          "item_id": "weapon_33260000"
         }
       ]
     }
@@ -438,8 +480,14 @@
       "citations": [
         {
           "type": "dialogue",
-          "source": "Melina",
-          "quote": "The Erdtree governs all. The choice is thine. Become one with the Order. Or divest thyself of it. To wallow at the fringes; a powerless upstart."
+          "source": "Queen Marika via Melina",
+          "quote": "The Erdtree governs all. The choice is thine. Become one with the Order. Or divest thyself of it. To wallow at the fringes; a powerless upstart.",
+          "speaker_id": "marika",
+          "line_ids": [
+            100045010,
+            100045020,
+            100045030
+          ]
         }
       ]
     },
@@ -461,12 +509,14 @@
         {
           "type": "item",
           "source": "Golden Order Seal",
-          "quote": "Fundamentalism is scholarship in all but name. Scales incantations using both intelligence and faith."
+          "quote": "Fundamentalism is scholarship in all but name. Scales incantations using both intelligence and faith.",
+          "item_id": "weapon_34060000"
         },
         {
           "type": "item",
           "source": "Law of Regression",
-          "quote": "The fundamentalists describe the Golden Order through the powers of regression and causality. Regression is the pull of meaning; that all things yearn eternally to converge."
+          "quote": "The fundamentalists describe the Golden Order through the powers of regression and causality. Regression is the pull of meaning; that all things yearn eternally to converge.",
+          "item_id": "goods_6730"
         }
       ]
     },
@@ -486,8 +536,13 @@
       "citations": [
         {
           "type": "dialogue",
-          "source": "Melina",
-          "quote": "Then, after thy death, I will give back what I once claimed. Return to the Lands Between, wage war, and brandish the Elden Ring."
+          "source": "Queen Marika via Melina",
+          "quote": "Then, after thy death, I will give back what I once claimed. Return to the Lands Between, wage war, and brandish the Elden Ring.",
+          "speaker_id": "marika",
+          "line_ids": [
+            100044010,
+            100044020
+          ]
         }
       ]
     },
@@ -509,7 +564,8 @@
         {
           "type": "item",
           "source": "Siluria's Tree",
-          "quote": "The primordial form of the Erdtree is close in nature to life itself, and this spear, modeled on its crucible, is imbued with ancient holy essence."
+          "quote": "The primordial form of the Erdtree is close in nature to life itself, and this spear, modeled on its crucible, is imbued with ancient holy essence.",
+          "item_id": "weapon_17020000"
         }
       ]
     },
@@ -532,7 +588,8 @@
         {
           "type": "item",
           "source": "Lightning Spear",
-          "quote": "Long ago, Godwyn the Golden defeated the ancient dragon Fortissax, and befriended his fallen foe—an event that gave rise to the ancient dragon cult in the capital."
+          "quote": "Long ago, Godwyn the Golden defeated the ancient dragon Fortissax, and befriended his fallen foe—an event that gave rise to the ancient dragon cult in the capital.",
+          "item_id": "goods_6900"
         }
       ]
     },
@@ -553,7 +610,8 @@
         {
           "type": "item",
           "source": "Remembrance of the Dragonlord",
-          "quote": "The Dragonlord whose seat lies at the heart of the storm beyond time is said to have been Elden Lord in the age before the Erdtree."
+          "quote": "The Dragonlord whose seat lies at the heart of the storm beyond time is said to have been Elden Lord in the age before the Erdtree.",
+          "item_id": "goods_2958"
         }
       ]
     },
@@ -576,7 +634,12 @@
         {
           "type": "dialogue",
           "source": "Dragon Communion Priestess Florissax",
-          "quote": "Since that day, Bayle and his bloodline—the drakes— have served as sacrifices for Dragon Communion. Landbound warrior. My lord, Placidusax, has shown your kind what must be done."
+          "quote": "Since that day, Bayle and his bloodline—the drakes— have served as sacrifices for Dragon Communion. Landbound warrior. My lord, Placidusax, has shown your kind what must be done.",
+          "speaker_id": "florissax",
+          "line_ids": [
+            1060300030,
+            1060300040
+          ]
         }
       ]
     },
@@ -599,7 +662,8 @@
         {
           "type": "item",
           "source": "Remembrance of the Full Moon Queen",
-          "quote": "In her youth, Rennala was a prominent champion who charmed the academy with her lunar magic, becoming its master. She also led the Glintstone Knights and established the house of Caria as royalty."
+          "quote": "In her youth, Rennala was a prominent champion who charmed the academy with her lunar magic, becoming its master. She also led the Glintstone Knights and established the house of Caria as royalty.",
+          "item_id": "goods_2959"
         }
       ]
     },
@@ -620,7 +684,8 @@
         {
           "type": "item",
           "source": "Shard Spiral",
-          "quote": "A sorcery of the Karolos Conspectus, the most venerable of the academy. This was the product of a failed attempt to create a new comet."
+          "quote": "A sorcery of the Karolos Conspectus, the most venerable of the academy. This was the product of a failed attempt to create a new comet.",
+          "item_id": "goods_4030"
         }
       ]
     },
@@ -642,7 +707,8 @@
         {
           "type": "item",
           "source": "Starscourge Greatsword",
-          "quote": "Radahn earned considerable renown as the Starscourge in his youth, and it is said that it was during this time he engraved the gravity crest upon these blades."
+          "quote": "Radahn earned considerable renown as the Starscourge in his youth, and it is said that it was during this time he engraved the gravity crest upon these blades.",
+          "item_id": "weapon_4050000"
         }
       ]
     },
@@ -665,7 +731,8 @@
         {
           "type": "item",
           "source": "Haligtree Crest Surcoat",
-          "quote": "Though watered with Miquella's own blood since it was a sapling, the Haligtree ultimately failed to grow into an Erdtree."
+          "quote": "Though watered with Miquella's own blood since it was a sapling, the Haligtree ultimately failed to grow into an Erdtree.",
+          "item_id": "protector_1750100"
         }
       ]
     },
@@ -687,7 +754,8 @@
         {
           "type": "item",
           "source": "Remembrance of the Blasphemous",
-          "quote": "\"I understand. The road of blasphemy is long and perilous. One cannot walk it unprepared to sin.\""
+          "quote": "\"I understand. The road of blasphemy is long and perilous. One cannot walk it unprepared to sin.\"",
+          "item_id": "goods_2953"
         }
       ]
     },
@@ -709,12 +777,14 @@
         {
           "type": "item",
           "source": "Lord of Blood's Exultation",
-          "quote": "\"Render up your offerings of blood to your Lord. Drench my consort's chamber. Slake his cocoon's thirst. His awakening shall herald the dawn of our dynasty.\""
+          "quote": "\"Render up your offerings of blood to your Lord. Drench my consort's chamber. Slake his cocoon's thirst. His awakening shall herald the dawn of our dynasty.\"",
+          "item_id": "accessory_2160"
         },
         {
           "type": "item",
           "source": "Ansbach's Attire",
-          "quote": "Ansbach understood that keeping his oath to his old master was not an act of logic, nor would it bear any justice, but it was for these very reasons he was unable to let go."
+          "quote": "Ansbach understood that keeping his oath to his old master was not an act of logic, nor would it bear any justice, but it was for these very reasons he was unable to let go.",
+          "item_id": "protector_5110100"
         }
       ]
     },
@@ -735,7 +805,8 @@
         {
           "type": "item",
           "source": "Black Knife Armor",
-          "quote": "The assassins that carried out the deeds of the Night of the Black Knives were all women, and rumored to be Numen who had close ties with Marika herself."
+          "quote": "The assassins that carried out the deeds of the Night of the Black Knives were all women, and rumored to be Numen who had close ties with Marika herself.",
+          "item_id": "protector_180100"
         }
       ]
     },
@@ -756,7 +827,8 @@
         {
           "type": "item",
           "source": "Fingerslayer Blade",
-          "quote": "This blood-drenched fetish is proof of the high treason committed by the Eternal City and symbolizes its downfall."
+          "quote": "This blood-drenched fetish is proof of the high treason committed by the Eternal City and symbolizes its downfall.",
+          "item_id": "goods_8159"
         }
       ]
     },
@@ -777,7 +849,8 @@
         {
           "type": "item",
           "source": "Godskin Apostle Robe",
-          "quote": "The apostles, once said to serve Destined Death, are wielders of the god-slaying black flame. But after their defeat by Maliketh, the Black Blade, the source of their power was sealed away."
+          "quote": "The apostles, once said to serve Destined Death, are wielders of the god-slaying black flame. But after their defeat by Maliketh, the Black Blade, the source of their power was sealed away.",
+          "item_id": "protector_520100"
         }
       ]
     },
@@ -798,7 +871,8 @@
         {
           "type": "item",
           "source": "Burn, O Flame!",
-          "quote": "The Fire Giants borrowed from the power of a fell god, and still they were defeated. Yet their failure released them from their solitary curse: to serve as keepers of the Flame for eternity."
+          "quote": "The Fire Giants borrowed from the power of a fell god, and still they were defeated. Yet their failure released them from their solitary curse: to serve as keepers of the Flame for eternity.",
+          "item_id": "goods_6120"
         }
       ]
     },
@@ -820,7 +894,8 @@
         {
           "type": "item",
           "source": "Mending Rune of the Death-Prince",
-          "quote": "Formed of the two hallowbrand half-wheels combined, it will embed the principle of life within Death into Order."
+          "quote": "Formed of the two hallowbrand half-wheels combined, it will embed the principle of life within Death into Order.",
+          "item_id": "goods_8183"
         }
       ]
     },
@@ -842,7 +917,8 @@
         {
           "type": "item",
           "source": "Unalloyed Gold Needle",
-          "quote": "An intricately crafted needle of unalloyed gold. Removed by Millicent from her flesh. Bears no trace of befouled blood, but is faintly moist with dew. \"There is something I must return to Malenia. The dignity, the sense of self, that allowed her to resist the call of the scarlet rot.\""
+          "quote": "An intricately crafted needle of unalloyed gold. Removed by Millicent from her flesh. Bears no trace of befouled blood, but is faintly moist with dew. \"There is something I must return to Malenia. The dignity, the sense of self, that allowed her to resist the call of the scarlet rot.\"",
+          "item_id": "goods_8196"
         }
       ]
     },
@@ -864,7 +940,13 @@
         {
           "type": "dialogue",
           "source": "Hyetta",
-          "quote": "Those who gave me grapes howled without words. Saying they wished they were never born. Become their lord."
+          "quote": "Those who gave me grapes howled without words. Saying they wished they were never born. Become their lord.",
+          "speaker_id": "hyetta",
+          "line_ids": [
+            310054000,
+            310054010,
+            310054020
+          ]
         }
       ]
     },
@@ -884,7 +966,8 @@
         {
           "type": "item",
           "source": "Ancestral Infant's Head",
-          "quote": "Skull of a very young ancestral spirit. Just think how many sproutings It might bear."
+          "quote": "Skull of a very young ancestral spirit. Just think how many sproutings It might bear.",
+          "item_id": "goods_3000"
         }
       ]
     },
@@ -907,7 +990,8 @@
         {
           "type": "item",
           "source": "Remembrance of the Dancing Lion",
-          "quote": "When the Impaler's army assailed the tower, the ritual of the lion dance was turned toward martial ends—its divinity, its fury, its light-footed beauty."
+          "quote": "When the Impaler's army assailed the tower, the ritual of the lion dance was turned toward martial ends—its divinity, its fury, its light-footed beauty.",
+          "item_id": "goods_2002905"
         }
       ]
     },
@@ -930,7 +1014,8 @@
         {
           "type": "item",
           "source": "Winged Serpent Helm",
-          "quote": "The winged serpent is the token creature of Messmer's military forces. It is a wise friend which keeps the base serpent at bay and holds its power in check."
+          "quote": "The winged serpent is the token creature of Messmer's military forces. It is a wise friend which keeps the base serpent at bay and holds its power in check.",
+          "item_id": "protector_5183000"
         }
       ]
     },
@@ -952,12 +1037,14 @@
         {
           "type": "item",
           "source": "Leda's Armor",
-          "quote": "\"Kindly Miquella fashioned us as his needles to quell all, to ward away all.\""
+          "quote": "\"Kindly Miquella fashioned us as his needles to quell all, to ward away all.\"",
+          "item_id": "protector_5000100"
         },
         {
           "type": "item",
           "source": "Leda's Sword",
-          "quote": "Though polished to a mirror sheen, this blade still reeks with the stench of crusted blood that lingers from the cull of her knightly comrades."
+          "quote": "Though polished to a mirror sheen, this blade still reeks with the stench of crusted blood that lingers from the cull of her knightly comrades.",
+          "item_id": "weapon_67510000"
         }
       ]
     },
@@ -978,7 +1065,8 @@
         {
           "type": "item",
           "source": "Maternal Staff",
-          "quote": "Staff of Count Ymir, who made himself a Mother of Fingers. Carried for want of tail-fingers of his own. Enhances finger sorceries. The crystal ball, though representative of a microcosm, would not receive any sign."
+          "quote": "Staff of Count Ymir, who made himself a Mother of Fingers. Carried for want of tail-fingers of his own. Enhances finger sorceries. The crystal ball, though representative of a microcosm, would not receive any sign.",
+          "item_id": "weapon_33520000"
         }
       ]
     },
@@ -999,7 +1087,8 @@
         {
           "type": "item",
           "source": "Greatjar",
-          "quote": "They offer their prayers to the innards of the greatjars, such that they might be reborn one day into sainthood. This is the cycle of death and rebirth, taken into the hands of mortal men."
+          "quote": "They offer their prayers to the innards of the greatjars, such that they might be reborn one day into sainthood. This is the cycle of death and rebirth, taken into the hands of mortal men.",
+          "item_id": "protector_5320000"
         }
       ]
     }
@@ -1045,7 +1134,8 @@
         {
           "type": "item",
           "source": "The Stormhawk King",
-          "quote": "Ashes of a hawk revered by all others as sovereign back in the days when Stormveil's winds still raged like no other."
+          "quote": "Ashes of a hawk revered by all others as sovereign back in the days when Stormveil's winds still raged like no other.",
+          "item_id": "goods_8194"
         }
       ]
     },
@@ -1078,7 +1168,8 @@
         {
           "type": "item",
           "source": "Grafted Blade Greatsword",
-          "quote": "The storied sword of Castle Morne. A revenger's weapon, it is burdened with oceans of anger and regret."
+          "quote": "The storied sword of Castle Morne. A revenger's weapon, it is burdened with oceans of anger and regret.",
+          "item_id": "weapon_4100000"
         }
       ]
     },
@@ -1123,7 +1214,8 @@
         {
           "type": "item",
           "source": "Celestial Dew",
-          "quote": "Allows one to carry out an Absolution at the Church of Vows, reversing all antagonizations. Once upon a time, the stars of the night sky guided fate, and this is a recollection of those times."
+          "quote": "Allows one to carry out an Absolution at the Church of Vows, reversing all antagonizations. Once upon a time, the stars of the night sky guided fate, and this is a recollection of those times.",
+          "item_id": "goods_2130"
         }
       ]
     },
@@ -1164,7 +1256,8 @@
         {
           "type": "item",
           "source": "Remembrance of the Starscourge",
-          "quote": "The Red Lion General wielded gravitational powers which he learned in Sellia during his younger days."
+          "quote": "The Red Lion General wielded gravitational powers which he learned in Sellia during his younger days.",
+          "item_id": "goods_2951"
         }
       ]
     },
@@ -1203,8 +1296,13 @@
       "citations": [
         {
           "type": "dialogue",
-          "source": "Melina",
-          "quote": "I declare mine intent, to search the depths of the Golden Order. Through understanding of the proper way, our faith, our grace, is increased."
+          "source": "Queen Marika via Melina",
+          "quote": "I declare mine intent, to search the depths of the Golden Order. Through understanding of the proper way, our faith, our grace, is increased.",
+          "speaker_id": "marika",
+          "line_ids": [
+            100103010,
+            100103020
+          ]
         }
       ]
     },
@@ -1241,7 +1339,8 @@
         {
           "type": "item",
           "source": "Blasphemous Blade",
-          "quote": "Sacred sword of Rykard, Lord of Blasphemy. Remains of the countless heroes he has devoured writhe upon the surface of this blade."
+          "quote": "Sacred sword of Rykard, Lord of Blasphemy. Remains of the countless heroes he has devoured writhe upon the surface of this blade.",
+          "item_id": "weapon_3140000"
         }
       ]
     },
@@ -1282,7 +1381,8 @@
         {
           "type": "item",
           "source": "Remembrance of the Omen King",
-          "quote": "Though born one of the graceless Omen, Morgott took it upon himself to become the Erdtree's protector."
+          "quote": "Though born one of the graceless Omen, Morgott took it upon himself to become the Erdtree's protector.",
+          "item_id": "goods_2952"
         }
       ]
     },
@@ -1322,7 +1422,8 @@
         {
           "type": "item",
           "source": "Remembrance of the Fire Giant",
-          "quote": "Upon realizing the flames of their forge would never die, Queen Marika marked him with a curse. \"O trifling giant, mayest thou tend thy flame for eternity.\""
+          "quote": "Upon realizing the flames of their forge would never die, Queen Marika marked him with a curse. \"O trifling giant, mayest thou tend thy flame for eternity.\"",
+          "item_id": "goods_2961"
         }
       ]
     },
@@ -1354,7 +1455,8 @@
         {
           "type": "item",
           "source": "Scarlet Aeonia",
-          "quote": "Each time the scarlet flower blooms, Malenia's rot advances. It has bloomed twice already. With the third bloom, she will become a true goddess."
+          "quote": "Each time the scarlet flower blooms, Malenia's rot advances. It has bloomed twice already. With the third bloom, she will become a true goddess.",
+          "item_id": "goods_7240"
         }
       ]
     },
@@ -1388,7 +1490,8 @@
         {
           "type": "item",
           "source": "Placidusax's Ruin",
-          "quote": "These are the dying wails of the Dragonlord who once dwelled eternally beyond time."
+          "quote": "These are the dying wails of the Dragonlord who once dwelled eternally beyond time.",
+          "item_id": "goods_7050"
         }
       ]
     },
@@ -1423,7 +1526,8 @@
         {
           "type": "item",
           "source": "Remembrance of the Blood Lord",
-          "quote": "Wishing to raise Miquella to full godhood, Mohg wished to become his consort, taking the role of monarch."
+          "quote": "Wishing to raise Miquella to full godhood, Mohg wished to become his consort, taking the role of monarch.",
+          "item_id": "goods_2955"
         }
       ]
     },
@@ -1456,7 +1560,8 @@
         {
           "type": "item",
           "source": "Moon of Nokstella",
-          "quote": "This talisman represents the lost black moon. The moon of Nokstella was the guide of countless stars."
+          "quote": "This talisman represents the lost black moon. The moon of Nokstella was the guide of countless stars.",
+          "item_id": "accessory_1140"
         }
       ]
     },
@@ -1485,7 +1590,8 @@
         {
           "type": "item",
           "source": "Remembrance of the Lichdragon",
-          "quote": "After Godwyn the Golden became the Prince of Death, the ancient dragon fought long and hard against the Death within its companion."
+          "quote": "After Godwyn the Golden became the Prince of Death, the ancient dragon fought long and hard against the Death within its companion.",
+          "item_id": "goods_2960"
         }
       ]
     },
@@ -1524,7 +1630,8 @@
         {
           "type": "item",
           "source": "Divine Beast Head",
-          "quote": "Ritual headwear in the form of a divine beast's head, used to perform the lion dance. Worn by the very finest of the sculpted keepers."
+          "quote": "Ritual headwear in the form of a divine beast's head, used to perform the lion dance. Worn by the very finest of the sculpted keepers.",
+          "item_id": "protector_5290000"
         }
       ]
     },
@@ -1560,7 +1667,8 @@
         {
           "type": "item",
           "source": "Velvet Sword of St. Trina",
-          "quote": "When St. Trina was abandoned, the faint, light-purple mists coalesced into an intoxicating deep-purple cloud."
+          "quote": "When St. Trina was abandoned, the faint, light-purple mists coalesced into an intoxicating deep-purple cloud.",
+          "item_id": "weapon_2510000"
         }
       ]
     },
@@ -1590,7 +1698,12 @@
         {
           "type": "dialogue",
           "source": "Dragon Communion Priestess Florissax",
-          "quote": "Now, seek the jagged peak. There you will find Bayle, the oldest, and vilest, of all dragons."
+          "quote": "Now, seek the jagged peak. There you will find Bayle, the oldest, and vilest, of all dragons.",
+          "speaker_id": "florissax",
+          "line_ids": [
+            1060200010,
+            1060200020
+          ]
         }
       ]
     },
@@ -1633,7 +1746,8 @@
         {
           "type": "item",
           "source": "Minor Erdtree",
-          "quote": "Marika bathed the village of her home in gold, knowing full well that there was no one to heal."
+          "quote": "Marika bathed the village of her home in gold, knowing full well that there was no one to heal.",
+          "item_id": "goods_2006670"
         }
       ]
     },
@@ -1662,7 +1776,8 @@
         {
           "type": "item",
           "source": "Remembrance of the Lord of Frenzied Flame",
-          "quote": "As the golden barbs inflicted eternal agony upon him, Midra held fast to Nanaya's entreaty: \"Endure.\" The word was a curse."
+          "quote": "As the golden barbs inflicted eternal agony upon him, Midra held fast to Nanaya's entreaty: \"Endure.\" The word was a curse.",
+          "item_id": "goods_2002908"
         }
       ]
     },
@@ -1694,7 +1809,8 @@
         {
           "type": "item",
           "source": "Messmer's Kindling",
-          "quote": "Burns the sealing tree said to be found at the old Rauh ruins."
+          "quote": "Burns the sealing tree said to be found at the old Rauh ruins.",
+          "item_id": "goods_2008021"
         }
       ]
     },
@@ -1728,7 +1844,8 @@
         {
           "type": "item",
           "source": "Secret Rite Scroll",
-          "quote": "Few can decipher the scroll, which describes the secret rite of the divine gateway said to be found at the tower enshrouded by shadow. \"A lord will usher in a god's return, and the lord's soul will require a vessel.\""
+          "quote": "Few can decipher the scroll, which describes the secret rite of the divine gateway said to be found at the tower enshrouded by shadow. \"A lord will usher in a god's return, and the lord's soul will require a vessel.\"",
+          "item_id": "goods_2008014"
         }
       ]
     }
@@ -2041,7 +2158,8 @@
       {
         "from": "radagon",
         "to": "messmer",
-        "relation": "Implicit Red-Haired Single-God Parentage"
+        "relation": "Proposed parentage, based on parallels (inferred)",
+        "evidence": "Interpretation"
       },
       {
         "from": "serpent_divinities",
@@ -2051,12 +2169,14 @@
       {
         "from": "marika",
         "to": "melina",
-        "relation": "Mother ('Inside the Erdtree')"
+        "relation": "Possible mother, inferred from Melina’s account (inferred)",
+        "evidence": "Strongly supported"
       },
       {
         "from": "messmer",
         "to": "melina",
-        "relation": "Elder Brother & Younger Sister Sharing Vision of Fire"
+        "relation": "Possible siblings, linked by a vision of fire (inferred)",
+        "evidence": "Strongly supported"
       },
       {
         "from": "marika",
@@ -2111,17 +2231,20 @@
       {
         "from": "godwyn",
         "to": "godefroy",
-        "relation": "Distant Golden Lineage Descent"
+        "relation": "Possible line of descent (inferred)",
+        "evidence": "Interpretation"
       },
       {
         "from": "godefroy",
         "to": "godrick",
-        "relation": "Distant Golden Lineage Kin"
+        "relation": "Possible relatives in the Golden Lineage (inferred)",
+        "evidence": "Interpretation"
       },
       {
         "from": "godfrey",
         "to": "nepheli_loux",
-        "relation": "Hoarah Loux Badlands Kinship"
+        "relation": "Possible kinship through the Loux name (inferred)",
+        "evidence": "Interpretation"
       },
       {
         "from": "rennala",
@@ -2246,7 +2369,8 @@
       {
         "from": "malenia",
         "to": "millicent",
-        "relation": "Progenitor & Scarlet-Bloom Offshoot Daughter"
+        "relation": "Shared blood, exact kinship unknown (inferred)",
+        "evidence": "Interpretation"
       },
       {
         "from": "malenia",

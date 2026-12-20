@@ -1,27 +1,19 @@
 {
   "overview": {
-    "title": "The Codex of Gold and Shadow: A Complete Chronological History of the Lands Between and the Realm of Shadow",
+    "title": "The Codex of the Erdtree & Shadow",
     "epigraph": "\"The fallen leaves tell a story. Of how a Tarnished became Elden Lord. In our home, across the fog, the Lands Between.\"",
-    "introduction": "The mythos of Elden Ring—conceived in its foundational worldbuilding by George R. R. Martin and realized, fractured, and transfigured by Hidetaka Miyazaki and FromSoftware—is neither a loose anthology of dark-fantasy vignettes nor an inscrutable riddle without architecture. When its dispersed witnesses are assembled in chronological order—from cosmic incantations and archaic smithing stones to Spoken Echoes lingering in deserted churches, buried architectural strata, and the sealed confessions of the Realm of Shadow—there emerges a single, unbroken tragedy spanning geological epochs, imperial conquests, theological schisms, and intimate familial betrayals.\n\nAt the center of this history stands a recurring metaphysical predicament: how mortal and divine beings cope with the terror of individuation, mortality, and suffering in a cosmos whose supreme creator has fallen silent. Before the Erdtree gilded the sky, the Lands Between knew older dispensations—the titanic stonesmiths and sprite-binders of Rauh, the timeless storm-throne of Dragonlord Placidusax, the subterranean dynasties of Uhl and Uld, the star-reading astrologers of the mountaintops beside the Fire Giants, the ghostflame funerary rites of the Twinbird's Deathbirds, and the wild evolutionary vortex of the Primordial Crucible. Out of that horned Crucible world rose the tower-theocracy of Belurat and Enir-Ilim, whose ascetic Hornsent scholars sought to engineer divinity by butchering the harmonious-fleshed Shamans of the Hinterland and stuffing them into subterranean greatjars.\n\nFrom one survivor of that atrocity—Marika of the Shaman Village—sprang the entire Golden Age and every catastrophe that followed. Guided not by an omniscient deity, as her subjects believed, but by Metyr, a broken and abandoned daughter of the Greater Will improvising cosmic authority across millennia of silence, Marika enacted an obscure 'seduction and betrayal' at Enir-Ilim's corpse-built Gate of Divinity. Ascending as vessel of the Elden Ring, she severed the Realm of Shadow behind a vast veil, plucked Destined Death from the metaphysical grammar of reality to establish the Golden Order, waged wars of extermination and assimilation through her first Elden Lord Godfrey and her red-haired other self Radagon, and left her own cursed firstborn Messmer to prosecute an endless, unacknowledged crusade in the dark. Yet an Order built upon repressed death, veiled genocide, and a silent heaven could not endure. The Night of the Black Knives ruptured Marika's Golden Lineage, driving the Eternal Queen to shatter the Elden Ring itself—and ultimately compelling Miquella the Kind, thousands of years later, to retrace his mother's footsteps toward the very same blood-soaked Gate of Divinity in the tragic belief that stripping away his own flesh, doubt, and love could birth a gentler world.\n\nMethodologically, every chapter and essay in this chronicle adheres to a strict historiographical discipline. Proven textual and environmental facts—established verbatim by item descriptions, incantation formulas, remembrance epitaphs, monument inscriptions, and spoken dialogue—are explicitly distinguished from scholarly synthesis, where corroborating archaeological and philological clues bridge intentional gaps in FromSoftware's record.",
-    "dlc_scope_note": "CANONICAL SCOPE (BASE GAME + SHADOW OF THE ERDTREE): This chronicle integrates the entirety of Elden Ring (2022) and its monumental canonical expansion, Elden Ring: Shadow of the Erdtree (2024, Patch 1.12+), into a single unified timeline. Rather than an isolated side-story, Shadow of the Erdtree uncovers the excised origin point of Queen Marika's godhood (Shaman Village, Bonny Village, and Enir-Ilim), the true cosmic hierarchy of the Fingers beneath Manus Metyr, the prehistoric schism of the dragons atop Jagged Peak, the hidden firstborn demigod Messmer the Impaler and his younger sister's parallel vision of fire, and the ultimate culmination of Miquella's plan involving General Radahn and Lord Mohg.\n\nPATCH & TEXTUAL REVISION NOTES: Across Elden Ring's live patch history, several canonical additions and textual clarifications entered the official record. Patch 1.02 standardized release-day item descriptions over unshipped 1.00 draft strings (which are never treated as canon here). Patch 1.03 restored the complete Limgrave succession arc (Nepheli Loux as Lady of Stormveil alongside Kenneth Haight and Gatekeeper Gostoc), the Jarburg chronicle of Diallos Hoslow and Jar-Bairn, and Patches' late-game appearance at the Shaded Castle. Patch 1.07–1.08 opened the royal colosseums of Limgrave, Caelid, and Leyndell, illuminating ritual combat under Godfrey and its decline under Radagon. Patch 1.12+ introduced Shadow of the Erdtree alongside minor localization refinements (such as clarifying equipment and remembrance phrasing).\n\nSTANDALONE SPIN-OFF DIVERGENCE (ELDEN RING NIGHTREIGN): The cooperative survival spin-off Elden Ring Nightreign operates in an explicitly separate, parallel continuity branching off from the Shattering era under its own directorial premise (the encroachment of the Nightlord across shifting Limveld permutations and crossover echoes). Nightreign's parallel timeline events do not alter, supersede, or belong to the canonical history of the Lands Between and the Land of Shadow documented in this Master Chronicle."
+    "introduction": "Follow seven eras of the Lands Between, or begin with a question and weigh the words of an item or a witness.",
+    "dlc_scope_note": "Covers Elden Ring and Shadow of the Erdtree. Dialogue includes prompts, inscriptions and unused lines from the English text archives. Reported events, editorial readings and open questions are distinguished in the mysteries."
   },
   "mysteries_resolved": [
     {
       "id": "mystery_radagon_is_marika",
-      "title": "\"Radagon is Marika\": The Alchemical Rebis and Fractured Godhead",
+      "title": "What does the Leyndell statue reveal?",
       "subtitle": "How One Vessel Housed Two Contending Wills of Gold",
       "dlc": "Both",
-      "question": "How can Radagon of the Golden Order and Queen Marika the Eternal be the exact same physical and divine entity while simultaneously possessing separate histories, marriages, personalities, and opposing wills regarding the shattering of the Elden Ring?",
-      "summary": "Confirmed incontrovertibly by the Law of Regression statue puzzle in Leyndell and corroborated by St. Trina's parallel existence as Miquella's divested half in Shadow of the Erdtree, Radagon and Marika share a single divine body as a fractured dual persona—an alchemical Rebis in which Radagon embodies dogmatic loyalty to the Golden Order while Marika embodies sovereign rebellion against it.",
-      "proven_facts": [
-        "Casting Law of Regression before the Leyndell sculptor's statue of Radagon transforms it physically into Queen Marika and reveals the hidden message: 'Radagon is Marika.'",
-        "Miriel, Pastor of Vows states that a Leyndell sculptor glimpsed a skeleton in Radagon's closet and raises the riddle of why a mere champion was chosen as Elden Lord over Marika's peers.",
-        "Spoken Echoes in Queen's Bedchamber record Marika addressing Radagon directly: 'O Radagon, leal hound of the Golden Order. Thou'rt yet to become me. Thou'rt yet to become a god. Let us be shattered, both. Mine other self.'",
-        "Marika's Hammer states verbatim that Marika used the Numen stone hammer to shatter the Elden Ring while Radagon used the very same hammer to attempt to repair it.",
-        "Remembrance of the Rot Goddess confirms Miquella and Malenia are 'the children of a single god', born Empyreans yet afflicted from birth because of their single-deity parentage.",
-        "In the final confrontation inside the Erdtree, the crucified, cracked stone form of blonde Marika falls from the rune-arc and transforms mid-stride into red-haired Radagon before our eyes."
-      ],
-      "content": "No revelation in the Lands Between shook Golden Order theology more violently than the four words uncovered beneath a sculptor's illusion in Leyndell: 'Radagon is Marika.' To the common citizenry, the Glintstone Knights of Liurnia, and even the demigod children of Rennala, Radagon first entered historical record as a tall, red-haired champion who led the golden host during the First and Second Liurnian Wars, repented through Celestial Dew at the Church of Vows, wed Queen Rennala of the Full Moon, sired Ranni, Radahn, and Rykard, and then abruptly abandoned Caria when Godfrey was banished in order to become Queen Marika's second King Consort. Even Miriel, Pastor of Vows, confesses bewilderment at how 'a mere champion' was elevated to Elden Lord—before noting that a royal sculptor summoned to Leyndell glimpsed a 'skeleton in his closet' so dangerous that the truth was hidden inside an enchanted statue requiring the Golden Order Fundamentalist incantation Law of Regression ('that all things yearn eternally to converge') to unmask.\n\nEstablished textual fact confirms both their metaphysical identity and their psychological divergence. In the Spoken Echoes preserved within the Queen's Bedchamber, Marika taunts Radagon just prior to the Shattering: 'O Radagon, leal hound of the Golden Order. Thou'rt yet to become me. Thou'rt yet to become a god. Let us be shattered, both. Mine other self.' That single passage proves three crucial truths simultaneously. First, Radagon is explicitly Marika's 'other self'—not an external usurper unrelated to her essence. Second, there existed a time or degree of separation in which Radagon was 'yet to become' fully fused with Marika's godhead, explaining how Radagon could campaign and reside in Liurnia with Rennala while Marika ruled from Leyndell. Third, their minds stood in fierce opposition: Marika had lost faith in the Golden Order and resolved to shatter the Elden Ring, whereas Radagon—the Order's 'leal hound'—desperately tried to mend it with the very same Numen stone hammer (Marika's Hammer).\n\nShadow of the Erdtree provides the missing physiological and metaphysical mechanism for how an Empyrean or God in Elden Ring can possess an autonomous 'other self' of the opposite sex and temperament. Along Miquella's pilgrimage across the Realm of Shadow, we witness Miquella literally carve away aspects of his own body and soul at Miquella's Crosses—culminating at the Stone Coffin Fissure, where he casts off his love in the form of St. Trina, a distinct female persona with her own voice, bodily form, sleep-mist domain, and explicit opposition to Miquella's pursuit of godhood ('Make Miquella stop... Godhood would be Miquella's prison'). If Miquella could house and divest St. Trina—an independent consciousness capable of speaking against him while still linked so intimately to his life that his death causes her immediate withering—then Marika's Shaman flesh, famed in the Tooth Whip description for its ability 'to meld harmoniously with others', possessed the exact same capacity for fission and fusion.\n\nWhere proven fact transitions into scholarly synthesis is the exact moment of Radagon's origin. Two primary syntheses align with the text without contradiction. Under the Fission Hypothesis, Marika divested her unwavering devotion to Order (alongside the cursed crimson hue associated in the Giant's Red Braid with the Fire Giants, which Radagon despised) as an independent champion—much as Miquella divested St. Trina—later recalling and re-fusing with him ('Thou'rt yet to become me') to sire pure-blooded Empyrean heirs free of external lineage. Under the Shamanic Convergence Hypothesis, Radagon began as a distinct red-haired aspect or vessel merged through Shamanic flesh-melding and the Law of Regression into Marika's godhead. In either reading, the outcome corresponds precisely to the Western alchemical Rebis (the two-headed male-female divine hermaphrodite forged of Gold and Red): a single vessel split down the soul, whose self-inflicted war shattered the world.",
+      "question": "What does the Leyndell statue reveal?",
+      "summary": "Radagon and Marika share an identity. The revelation tells us less about how or when they became one.",
+      "content": "No revelation in the Lands Between shook Golden Order theology more violently than the four words uncovered beneath a sculptor's illusion in Leyndell: 'Radagon is Marika.' To the common citizenry, the Glintstone Knights of Liurnia, and even the demigod children of Rennala, Radagon first entered historical record as a tall, red-haired champion who led the golden host during the First and Second Liurnian Wars, repented through Celestial Dew at the Church of Vows, wed Queen Rennala of the Full Moon, sired Ranni, Radahn, and Rykard, and then abruptly abandoned Caria when Godfrey was banished in order to become Queen Marika's second King Consort. Even Miriel, Pastor of Vows, confesses bewilderment at how 'a mere champion' was elevated to Elden Lord—before noting that a royal sculptor summoned to Leyndell glimpsed a 'skeleton in his closet' so dangerous that the truth was hidden inside an enchanted statue requiring the Golden Order Fundamentalist incantation Law of Regression ('that all things yearn eternally to converge') to unmask.\n\nEstablished textual fact confirms both their metaphysical identity and their psychological divergence. In the Spoken Echoes preserved within the Queen's Bedchamber, Marika taunts Radagon just prior to the Shattering: 'O Radagon, leal hound of the Golden Order. Thou'rt yet to become me. Thou'rt yet to become a god. Let us be shattered, both. Mine other self.' I read three possibilities in that passage. First, Radagon is explicitly Marika's 'other self'—not an external usurper unrelated to her essence. Second, there existed a time or degree of separation in which Radagon was 'yet to become' fully fused with Marika's godhead, explaining how Radagon could campaign and reside in Liurnia with Rennala while Marika ruled from Leyndell. Third, their minds stood in fierce opposition: Marika had lost faith in the Golden Order and resolved to shatter the Elden Ring, whereas Radagon—the Order's 'leal hound'—desperately tried to mend it with the very same Numen stone hammer (Marika's Hammer).\n\nShadow of the Erdtree provides the missing physiological and metaphysical mechanism for how an Empyrean or God in Elden Ring can possess an autonomous 'other self' of the opposite sex and temperament. Along Miquella's pilgrimage across the Realm of Shadow, we witness Miquella literally carve away aspects of his own body and soul at Miquella's Crosses—culminating at the Stone Coffin Fissure, where he casts off his love in the form of St. Trina, a distinct female persona with her own voice, bodily form, sleep-mist domain, and explicit opposition to Miquella's pursuit of godhood ('Make Miquella stop... Godhood would be Miquella's prison'). If Miquella could house and divest St. Trina—an independent consciousness capable of speaking against him while still linked so intimately to his life that his death causes her immediate withering—then Marika's Shaman flesh, famed in the Tooth Whip description for its ability 'to meld harmoniously with others', possessed the exact same capacity for fission and fusion.\n\nWhere proven fact transitions into scholarly synthesis is the exact moment of Radagon's origin. Two primary syntheses align with the text without contradiction. Under the Fission Hypothesis, Marika divested her unwavering devotion to Order (alongside the cursed crimson hue associated in the Giant's Red Braid with the Fire Giants, which Radagon despised) as an independent champion—much as Miquella divested St. Trina—later recalling and re-fusing with him ('Thou'rt yet to become me') to sire pure-blooded Empyrean heirs free of external lineage. Under the Shamanic Convergence Hypothesis, Radagon began as a distinct red-haired aspect or vessel merged through Shamanic flesh-melding and the Law of Regression into Marika's godhead. In either reading, the outcome corresponds precisely to the Western alchemical Rebis (the two-headed male-female divine hermaphrodite forged of Gold and Red): a single vessel split down the soul, whose self-inflicted war shattered the world.",
       "key_figures": [
         "Queen Marika the Eternal",
         "Radagon of the Golden Order",
@@ -34,41 +26,48 @@
       "citations": [
         {
           "type": "dialogue",
-          "source": "Melina",
-          "quote": "O Radagon, leal hound of the Golden Order. Thou'rt yet to become me. Thou'rt yet to become a god. Let us be shattered, both. Mine other self."
+          "source": "Queen Marika via Melina",
+          "quote": "O Radagon, leal hound of the Golden Order. Thou'rt yet to become me. Thou'rt yet to become a god. Let us be shattered, both. Mine other self.",
+          "speaker_id": "marika",
+          "line_ids": [
+            100102010,
+            100102020,
+            100102030
+          ]
         },
         {
           "type": "item",
           "source": "Marika's Hammer",
-          "quote": "Stone hammer made in the lands of the Numen, outside the Lands Between. The tool with which Queen Marika shattered the Elden Ring and Radagon attempted to repair it."
+          "quote": "Stone hammer made in the lands of the Numen, outside the Lands Between. The tool with which Queen Marika shattered the Elden Ring and Radagon attempted to repair it.",
+          "item_id": "weapon_11150000"
         },
         {
           "type": "item",
           "source": "Law of Regression",
-          "quote": "The fundamentalists describe the Golden Order through the powers of regression and causality. Regression is the pull of meaning; that all things yearn eternally to converge."
+          "quote": "The fundamentalists describe the Golden Order through the powers of regression and causality. Regression is the pull of meaning; that all things yearn eternally to converge.",
+          "item_id": "goods_6730"
         },
         {
           "type": "item",
           "source": "Remembrance of the Rot Goddess",
-          "quote": "Miquella and Malenia are both the children of a single god. As such they are both Empyreans, but suffered afflictions from birth."
+          "quote": "Miquella and Malenia are both the children of a single god. As such they are both Empyreans, but suffered afflictions from birth.",
+          "item_id": "goods_2954"
         }
-      ]
+      ],
+      "evidence": "Confirmed",
+      "answer_short": "Radagon and Marika share an identity. The revelation tells us less about how or when they became one.",
+      "verdict": "Confirmed",
+      "reading": "The alchemical image of two wills in one vessel fits that conflict. Another reading is that the two aspects once existed separately. The statue settles the identity, but it cannot date the union.",
+      "source_note": "The transformed statue names Marika. Her hammer records two opposing actions, and her words reach us through Melina."
     },
     {
       "id": "mystery_metyr_silent_greater_will",
-      "title": "Metyr, the Broken Fingers, and the Long Silence of the Greater Will",
+      "title": "When did the Fingers lose contact?",
       "subtitle": "The Rotten Cosmic Root Beneath the Golden Order",
       "dlc": "Shadow of the Erdtree",
-      "question": "Were the Two Fingers truly relaying live decrees from the Greater Will during Queen Marika's reign and the Tarnished era, or had the Greater Will abandoned its emissaries long before the Golden Order even began?",
-      "summary": "Shadow of the Erdtree reveals through Count Ymir and Metyr, Mother of Fingers, that Metyr—the very first shooting star sent to the Lands Between, predating even the Elden Beast—was gravely wounded and abandoned by the Greater Will ages ago, meaning the Two Fingers guided Marika without genuine divine contact from the very foundation of the Erdtree.",
-      "proven_facts": [
-        "Remembrance of the Mother of Fingers identifies Metyr as 'the mother of all Two Fingers and Fingercreepers', 'a magnificently gleaming daughter of the Greater Will, and the first shooting star to fall upon the Lands Between.'",
-        "Staff of the Great Beyond states: 'The Mother received signs from the Greater Will from the beyond of the microcosm. Despite being broken and abandoned, she kept waiting for another message to come.'",
-        "Count Ymir states verbatim: 'There never was any hope. They were each of them defective. Unhinged, from the start. Marika herself. And the fingers that guided her.'",
-        "Count Ymir adds: 'It is their mother who is damaged and unhinged. The fingers are but unripe children. Victims in their own right.'",
-        "Lord's Divine Fortification (Gideon Ofnir's realization) and Finger Reader Enia already hinted in the Base Game that the Two Fingers had lost their purpose and required 'thousands, if not tens of thousands, of moons' to await counsel once blocked by Radagon's thorns."
-      ],
-      "content": "Throughout the Base Game, only small cracks betrayed the hollowness of the Two Fingers' theocracy. When the Tarnished reached the impenetrable thorns sealing the Erdtree—thorns bearing Radagon's cross-lattice seal rather than any invitation—the Two Fingers in Roundtable Hold froze utterly upright, straining skyward like dead antennae. Finger Reader Enia stunned the Tarnished by admitting that the Fingers had no answer and would require 'thousands, if not tens of thousands, of moons' to consult the Greater Will. Earlier still, Gideon Ofnir had discovered through long study (recorded in Lord's Divine Fortification) that 'the mere sight of the Two Fingers made him sick, for they had lost their purpose long, long ago.' Yet players and scholars lacked the smoking gun explaining *when* cosmic contact had ceased.\n\nShadow of the Erdtree answers that question unambiguously beneath the Cathedral of Manus Metyr. Deep within the flooded finger-ruins of the Realm of Shadow lurks Metyr, the Mother of Fingers—a colossal, wounded, multi-dactylic cosmic organism bearing a miniature black-hole microcosm suspended between her tail-fingers. Her Remembrance establishes cosmic chronology: Metyr was 'the first shooting star to fall upon the Lands Between,' arriving even prior to the golden star bearing the Elden Beast (Elden Stars). For an unknown primordial span, Metyr genuinely functioned as an interstellar receiver, picking up signs from the Greater Will through the microcosm above her tail. Then catastrophe struck. As the Staff of the Great Beyond states as hard canonical fact: 'Despite being broken and abandoned, she kept waiting for another message to come.' Her vacant wart-like eye inside her fingerprint head (Gazing Finger) stares endlessly into an empty heaven that never answers back.\n\nHigh Priest Count Ymir connects Metyr's abandonment directly to the birth of Queen Marika's Golden Order—and in doing so solves the deepest tragedy of both Marika and Miquella. Ymir declares: 'There never was any hope. They were each of them defective. Unhinged, from the start. Marika herself. And the fingers that guided her... It is their mother who is damaged and unhinged. The fingers are but unripe children. Victims in their own right.' Furthermore, Ymir reveals that 'Ever-young Miquella saw things for what they were. He knew that his bloodline was tainted. His roots mired in madness.'\n\nThe historical synthesis yielded by these facts reframes the entire Golden Order. The Greater Will is not an active, micromanaging tyrant pulling Marika's strings day by day; rather, as Ymir explains ('Long ago, we began as stardust, born of a great rupture far across the skies. We, too, are children of the Greater Will'), the Greater Will is a distant demiurgic prime mover—a lightless abyss (High Priest Hat) that seeded Metyr and the Elden Beast into the Lands Between and later withdrew after Metyr was wounded (plausibly, in scholarly synthesis, by the Nox's treasonous Fingerslayer Blade before their banishment underground, though the text leaves Metyr's assailant unnamed). Every subsequent decree issued by the 'unripe' Two Fingers to Marika—choosing Empyreans, assigning shadowbound beasts, demanding blind obedience—was improvised dogma transmitted down from a traumatized, malfunctioning cosmic mother desperately mimicking an absent Creator. When Marika finally declared her intent 'to search the depths of the Golden Order' because 'those blissful early days of blind belief are long past,' what she discovered at the bottom of the Erdtree's theology was silence—and madness.",
+      "question": "When did the Fingers lose contact?",
+      "summary": "Metyr kept waiting for another message. The silence may have begun long before the Shattering.",
+      "content": "Throughout the Base Game, only small cracks betrayed the hollowness of the Two Fingers' theocracy. When the Tarnished reached the impenetrable thorns sealing the Erdtree—thorns bearing Radagon's cross-lattice seal rather than any invitation—the Two Fingers in Roundtable Hold froze utterly upright, straining skyward like dead antennae. Finger Reader Enia stunned the Tarnished by admitting that the Fingers had no answer and would require 'thousands, if not tens of thousands, of moons' to consult the Greater Will. Earlier still, Gideon Ofnir had discovered through long study (recorded in Lord's Divine Fortification) that 'the mere sight of the Two Fingers made him sick, for they had lost their purpose long, long ago.' Yet players and scholars lacked the smoking gun explaining *when* cosmic contact had ceased.\n\nShadow of the Erdtree answers that question unambiguously beneath the Cathedral of Manus Metyr. Deep within the flooded finger-ruins of the Realm of Shadow lurks Metyr, the Mother of Fingers—a colossal, wounded, multi-dactylic cosmic organism bearing a miniature black-hole microcosm suspended between her tail-fingers. Her Remembrance establishes cosmic chronology: Metyr was 'the first shooting star to fall upon the Lands Between,' arriving even prior to the golden star bearing the Elden Beast (Elden Stars). For an unknown primordial span, Metyr genuinely functioned as an interstellar receiver, picking up signs from the Greater Will through the microcosm above her tail. Then catastrophe struck. As the Staff of the Great Beyond states as hard canonical fact: 'Despite being broken and abandoned, she kept waiting for another message to come.' Her vacant wart-like eye inside her fingerprint head (Gazing Finger) stares endlessly into an empty heaven that never answers back.\n\nHigh Priest Count Ymir connects Metyr's abandonment directly to the birth of Queen Marika's Golden Order—and in doing so solves the deepest tragedy of both Marika and Miquella. Ymir declares: 'There never was any hope. They were each of them defective. Unhinged, from the start. Marika herself. And the fingers that guided her... It is their mother who is damaged and unhinged. The fingers are but unripe children. Victims in their own right.' Furthermore, Ymir reveals that 'Ever-young Miquella saw things for what they were. He knew that his bloodline was tainted. His roots mired in madness.'\n\nThe historical synthesis yielded by these facts reframes the entire Golden Order. The Greater Will is not an active, micromanaging tyrant pulling Marika's strings day by day; rather, as Ymir explains ('Long ago, we began as stardust, born of a great rupture far across the skies. We, too, are children of the Greater Will'), the Greater Will is a distant demiurgic prime mover—a lightless abyss (High Priest Hat) that seeded Metyr and the Elden Beast into the Lands Between and later withdrew after Metyr was wounded (plausibly, in scholarly synthesis, by the Nox's treasonous Fingerslayer Blade before their banishment underground, though the text leaves Metyr's assailant unnamed). In this reading, every subsequent decree issued by the 'unripe' Two Fingers to Marika—choosing Empyreans, assigning shadowbound beasts, demanding blind obedience—was improvised dogma transmitted down from a traumatized, malfunctioning cosmic mother desperately mimicking an absent Creator. When Marika finally declared her intent 'to search the depths of the Golden Order' because 'those blissful early days of blind belief are long past,' what she discovered at the bottom of the Erdtree's theology was silence—and madness.",
       "key_figures": [
         "Metyr, Mother of Fingers",
         "Count Ymir, Mother of Fingers",
@@ -82,41 +81,50 @@
         {
           "type": "item",
           "source": "Remembrance of the Mother of Fingers",
-          "quote": "The mother of all Two Fingers and Fingercreepers was in turn a magnificently gleaming daughter of the Greater Will, and the first shooting star to fall upon the Lands Between."
+          "quote": "The mother of all Two Fingers and Fingercreepers was in turn a magnificently gleaming daughter of the Greater Will, and the first shooting star to fall upon the Lands Between.",
+          "item_id": "goods_2002909"
         },
         {
           "type": "item",
           "source": "Staff of the Great Beyond",
-          "quote": "The Mother received signs from the Greater Will from the beyond of the microcosm. Despite being broken and abandoned, she kept waiting for another message to come."
+          "quote": "The Mother received signs from the Greater Will from the beyond of the microcosm. Despite being broken and abandoned, she kept waiting for another message to come.",
+          "item_id": "weapon_33510000"
         },
         {
           "type": "dialogue",
           "source": "Count Ymir",
-          "quote": "There never was any hope. They were each of them defective. Unhinged, from the start. Marika herself. And the fingers that guided her."
+          "quote": "There never was any hope. They were each of them defective. Unhinged, from the start. Marika herself. And the fingers that guided her.",
+          "speaker_id": "ymir",
+          "line_ids": [
+            1200800040,
+            1200800050
+          ]
         },
         {
           "type": "dialogue",
           "source": "Count Ymir",
-          "quote": "It is their mother who is damaged and unhinged. The fingers are but unripe children. Victims in their own right."
+          "quote": "It is their mother who is damaged and unhinged. The fingers are but unripe children. Victims in their own right.",
+          "speaker_id": "ymir",
+          "line_ids": [
+            1201100030,
+            1201100040
+          ]
         }
-      ]
+      ],
+      "evidence": "Strongly supported",
+      "answer_short": "Metyr kept waiting for another message. The silence may have begun long before the Shattering.",
+      "verdict": "Strongly supported",
+      "reading": "Ymir traces the trouble to the beginning of the order. His account is also an argument for his own authority. A later loss of contact would fit the staff’s wording too.",
+      "source_note": "Metyr’s staff describes the wait, while her remembrance locates her arrival in the earliest history of the Lands Between."
     },
     {
       "id": "mystery_shaman_village_jar_saints",
-      "title": "Shaman Village, Bonny Village, and the Horror of the Hornsent Jar-Saints",
+      "title": "What happened to Marika’s village?",
       "subtitle": "How Queen Marika's People Were Butchered into Living Vessels",
       "dlc": "Shadow of the Erdtree",
-      "question": "Who was Queen Marika before her godhood, why did she harbor such implacable hatred toward the Hornsent and the Omen curse, and what was the true origin of Living Jars across the realm?",
-      "summary": "Marika hailed from the quiet, flower-strewn Shaman Village in the Hinterland; the neighboring Hornsent potentates of Bonny Village abducted, flayed, and butchered her Shaman sisters—whose Numen flesh uniquely melded with other tissue—stuffing them alive with criminals inside subterranean greatjars in a grotesque bid to manufacture 'saints'.",
-      "proven_facts": [
-        "Golden Braid confirms Shaman Village is Queen Marika's ancestral home, where she left a severed braid of her golden hair as an offering to the Grandmother and 'never returned home again.'",
-        "Minor Erdtree ('Only the kindness of gold, without Order') reveals: 'Marika bathed the village of her home in gold, knowing full well that there was no one to heal.'",
-        "Tooth Whip states: 'The flesh of shamans was said to meld harmoniously with others.'",
-        "Innard Meat states: 'This is what becomes of the condemned, who get sliced up and stuffed into jars to become saints instead.'",
-        "Greatjar states: 'They offer their prayers to the innards of the greatjars, such that they might be reborn one day into sainthood. This is the cycle of death and rebirth, taken into the hands of mortal men.'",
-        "Hornsent ghosts in Bonny Village and Belurat Gaol explicitly mock the Shamans, telling them their sole purpose is to be stuffed into jars to cleanse the impure."
-      ],
-      "content": "In the Base Game, Queen Marika's origins were reduced to a single enigmatic sentence on the Numen's Rune and Marika's Hammer: she was of the same stock as the Numen—long-lived, seldom-born beings from outside the Lands Between—and bore an obsessive revulsion toward anything bearing horns, locking her own horned twin sons Morgott and Mohg in the Subterranean Shunning-Grounds and hunting Omen children across Leyndell. Meanwhile, the Living Jars of the Lands Between (such as Iron Fist Alexander and Jar-Bairn) seemed almost whimsical warrior-vessels filled with the corpses of fallen heroes gathered from battlefields to fertilize Minor Erdtrees. Shadow of the Erdtree strips away that veneer to expose one of FromSoftware's bleakest historical atrocities—and in doing so renders Marika's entire psychology devastatingly human.\n\nHidden behind the Shadow Keep's statue of Marika—accessible only via the 'O Mother' gesture found beside a headless tree-woman outside Bonny Village—lies the Hinterland and Shaman Village (in Japanese, *Miko no Mura*, 'Village of the Shrine Maidens'). No enemies patrol its sunny hillside of golden wildflowers; a gentle reprise of the Elden Ring leitmotif plays over empty cottages. At its center stands a tiny illusory tree holding Marika's secret incantation, Minor Erdtree: 'Only the kindness of gold, without Order... Marika bathed the village of her home in gold, knowing full well that there was no one to heal.' Beside it, inside the hollow trunk of the petrified Grandmother, rests Marika's severed Golden Braid: 'What was her prayer? Her wish, her confession? There is no one left to answer, and Marika never returned home again.'\n\nWhy was there no one left in Shaman Village to heal? Just across the ravine sits Bonny Village and the freezing subterranean gaols of Belurat and Lamenting Visage. As the Tooth Whip recovered from Bonny Village's butchery hut explains, 'The flesh of shamans was said to meld harmoniously with others.'(Notice how this biological trait immediately explains why Marika's descendant Godrick the Grafted could graft foreign limbs onto his Golden Lineage torso in Stormveil!) To the Hornsent inquisitors and caterpillar-masked Greater Potentates, the Shamans' grafting-compatible flesh made them ideal living mortar. Whipping the captive women with poisoned teeth until their wounds festered and oozed so their skin would fuse more readily, the Hornsent sliced up condemned criminals (Innard Meat) and packed their mutilated remains around living Shamans inside massive sealed jars, consigning them to pitch-black gaols in hopes of artificially birthing morally purified 'saints'—producing instead weeping, amalgamated flesh-monsters.\n\nThis proven archaeological record transforms two major mysteries through clear historical synthesis. First, Marika's later institution of Erdtree burial and warrior Living Jars in the Lands Between represents a sanitization of her people's trauma: replacing torture-gaols of living victims with honorable funerary jars bearing already-dead warriors to the Erdtree's roots. Second, Marika's ruthless persecution of the Omen in Leyndell—and her unleashing of Messmer's genocidal crusade upon Belurat—was driven by generational terror and vengeance. Every spiraled horn erupting from her own twin sons Morgott and Mohg was, to Marika's eyes, the hated mark of the Hornsent executioners who had annihilated her village—a trauma confirmed when the Hornsent Grandam boasts that the Omen curse plaguing Marika's progeny was invoked by the tower's own vengeful hexes.",
+      "question": "What happened to Marika’s village?",
+      "summary": "Marika returned to an empty village. The nearby gaols suggest what may have happened to its people.",
+      "content": "In the Base Game, Queen Marika's origins were reduced to a single enigmatic sentence on the Numen's Rune and Marika's Hammer: she was of the same stock as the Numen—long-lived, seldom-born beings from outside the Lands Between—and bore an obsessive revulsion toward anything bearing horns, locking her own horned twin sons Morgott and Mohg in the Subterranean Shunning-Grounds and hunting Omen children across Leyndell. Meanwhile, the Living Jars of the Lands Between (such as Iron Fist Alexander and Jar-Bairn) seemed almost whimsical warrior-vessels filled with the corpses of fallen heroes gathered from battlefields to fertilize Minor Erdtrees. Shadow of the Erdtree strips away that veneer to expose one of FromSoftware's bleakest historical atrocities—and in doing so renders Marika's entire psychology devastatingly human.\n\nHidden behind the Shadow Keep's statue of Marika—accessible only via the 'O Mother' gesture found beside a headless tree-woman outside Bonny Village—lies the Hinterland and Shaman Village (in Japanese, *Miko no Mura*, 'Village of the Shrine Maidens'). No enemies patrol its sunny hillside of golden wildflowers; a gentle reprise of the Elden Ring leitmotif plays over empty cottages. At its center stands a tiny illusory tree holding Marika's secret incantation, Minor Erdtree: 'Only the kindness of gold, without Order... Marika bathed the village of her home in gold, knowing full well that there was no one to heal.' Beside it, inside the hollow trunk of the petrified Grandmother, rests Marika's severed Golden Braid: 'What was her prayer? Her wish, her confession? There is no one left to answer, and Marika never returned home again.'\n\nWhy was there no one left in Shaman Village to heal? Just across the ravine sits Bonny Village and the freezing subterranean gaols of Belurat and Lamenting Visage. As the Tooth Whip recovered from Bonny Village's butchery hut explains, 'The flesh of shamans was said to meld harmoniously with others.'(Notice how this biological trait immediately explains why Marika's descendant Godrick the Grafted could graft foreign limbs onto his Golden Lineage torso in Stormveil!) To the Hornsent inquisitors and caterpillar-masked Greater Potentates, the Shamans' grafting-compatible flesh made them ideal living mortar. Whipping the captive women with poisoned teeth until their wounds festered and oozed so their skin would fuse more readily, the Hornsent sliced up condemned criminals (Innard Meat) and packed their mutilated remains around living Shamans inside massive sealed jars, consigning them to pitch-black gaols in hopes of artificially birthing morally purified 'saints'—producing instead weeping, amalgamated flesh-monsters.\n\nThis reading of the surviving evidence reframes two mysteries through clear historical synthesis. First, Marika's later institution of Erdtree burial and warrior Living Jars in the Lands Between represents a sanitization of her people's trauma: replacing torture-gaols of living victims with honorable funerary jars bearing already-dead warriors to the Erdtree's roots. Second, Marika's ruthless persecution of the Omen in Leyndell—and her unleashing of Messmer's genocidal crusade upon Belurat—was driven by generational terror and vengeance. Every spiraled horn erupting from her own twin sons Morgott and Mohg was, to Marika's eyes, the hated mark of the Hornsent executioners who had annihilated her village—a reading suggested when the Hornsent Grandam boasts that the Omen curse plaguing Marika's progeny was invoked by the tower's own vengeful hexes.",
       "key_figures": [
         "Queen Marika the Eternal",
         "Hornsent Grandam",
@@ -130,39 +138,41 @@
         {
           "type": "item",
           "source": "Minor Erdtree",
-          "quote": "Secret incantation of Queen Marika. Only the kindness of gold, without Order. Creates a small, illusory Erdtree that continuously restores the HP of nearby allies. Marika bathed the village of her home in gold, knowing full well that there was no one to heal."
+          "quote": "Secret incantation of Queen Marika. Only the kindness of gold, without Order. Creates a small, illusory Erdtree that continuously restores the HP of nearby allies. Marika bathed the village of her home in gold, knowing full well that there was no one to heal.",
+          "item_id": "goods_2006670"
         },
         {
           "type": "item",
           "source": "Golden Braid",
-          "quote": "A braid of golden hair, cut loose. Queen Marika's offering to the Grandmother. Boosts holy damage negation by the utmost. What was her prayer? Her wish, her confession? There is no one left to answer, and Marika never returned home again."
+          "quote": "A braid of golden hair, cut loose. Queen Marika's offering to the Grandmother. Boosts holy damage negation by the utmost. What was her prayer? Her wish, her confession? There is no one left to answer, and Marika never returned home again.",
+          "item_id": "accessory_7120"
         },
         {
           "type": "item",
           "source": "Tooth Whip",
-          "quote": "As the wounds ripen they grow inflamed and ooze pus. The flesh of shamans was said to meld harmoniously with others."
+          "quote": "As the wounds ripen they grow inflamed and ooze pus. The flesh of shamans was said to meld harmoniously with others.",
+          "item_id": "weapon_20500000"
         },
         {
           "type": "item",
           "source": "Innard Meat",
-          "quote": "This is what becomes of the condemned, who get sliced up and stuffed into jars to become saints instead."
+          "quote": "This is what becomes of the condemned, who get sliced up and stuffed into jars to become saints instead.",
+          "item_id": "goods_2001700"
         }
-      ]
+      ],
+      "evidence": "Strongly supported",
+      "answer_short": "Marika returned to an empty village. The nearby gaols suggest what may have happened to its people.",
+      "verdict": "Strongly supported",
+      "reading": "The connection gives the later crusade a possible motive. No surviving record lists every victim or proves that revenge alone guided Marika.",
+      "source_note": "Minor Erdtree describes a home with nobody left to heal. The whip and the contents of the jars connect shamans with the gaols."
     },
     {
       "id": "mystery_seduction_betrayal_divine_gate",
-      "title": "The Seduction and Betrayal at the Gate of Divinity",
+      "title": "Whom did Marika betray at the gate?",
       "subtitle": "How Marika Seized Godhood at Enir-Ilim and Birthed Both Erdtree and Scadutree",
       "dlc": "Shadow of the Erdtree",
-      "question": "How did a mortal Shaman survivor reach the pinnacle of the Hornsent's sacred tower of Enir-Ilim, what was the 'seduction and the betrayal' that birthed Gold and Shadow, and how does Enir-Ilim's Secret Rite function?",
-      "summary": "At the summit of Enir-Ilim—a towering spiral of petrified corpses built by the Hornsent to reach the heavens—Marika gained access to the Hornsent's own Gate of Divinity, enacted a treacherous coup ('an affair from which Gold arose, and so too was Shadow born'), ascended as vessel of the Elden Ring, and simultaneously spawned the luminous Erdtree and its twisted, orderless counterpart, the Scadutree.",
-      "proven_facts": [
-        "Enir-Ilim's Gate of Divinity is constructed physically from thousands of fused, bleeding-fresh and petrified horned corpses forming two towering pillars open to a churning sky.",
-        "Secret Rite Scroll states verbatim: 'Few can decipher the scroll, which describes the secret rite of the divine gateway said to be found at the tower enshrouded by shadow. \"A lord will usher in a god's return, and the lord's soul will require a vessel.\"'",
-        "Hornsent Grandam and the Dancing Lion invocation curse Marika explicitly as 'the strumpet' ('Cleanse away the strumpet's vile progeny'), proving the Hornsent viewed Marika's ascension as an intimate betrayal from within their trust.",
-        "Remembrance of the Shadow Sunflower states: 'The Scadutree is the shadow of the Erdtree. Born of dark notions that bear no sense of Order, that twist and bend its stock, rendering it brittle.'",
-        "Spira states: 'The spiral is a normalized Crucible current that, one day, will form a column that stretches to the gods.'"
-      ],
+      "question": "Whom did Marika betray at the gate?",
+      "summary": "The gate was a place of divine ascent. The identity of the betrayed party and the terms of the bargain are still unclear.",
       "content": "Hovering above the sealed heights of Enir-Ilim stands the most terrible monument in Elden Ring: the Gate of Divinity, two colossal monoliths formed entirely of entwined humanoid corpses rising toward the firmament. Long before Miquella ever climbed those stairs, Queen Marika stood within that exact archway—bloodied, bare-shouldered, reaching into a mass of organic tissue to draw golden strands aloft and hold them like a rune-arc before a roaring, wind-swept sky. In the story narration of Shadow of the Erdtree (voiced from Needle Knight Leda's perspective), Miquella speaks of 'the beginning. The seduction. And the betrayal. An affair from which Gold arose. And so, too, was Shadow born.' Every word of that testimony correlates directly with archaeological and textual evidence inside the expansion.\n\nFirst, the architectural and liturgical facts: Enir-Ilim was NOT built by Marika, nor for the Golden Order. As Spira and the Spiraltree Seal confirm, the white spiral tower was the supreme sanctuary of the Hornsent tower priests, designed to harness 'a normalized Crucible current that, one day, will form a column that stretches to the gods.' The Secret Rite Scroll stored in the Shadow Keep's Specimen Storehouse codifies the tower's liturgy for operating its Divine Gateway: 'A lord will usher in a god's return, and the lord's soul will require a vessel.' The Hornsent themselves amassed the thousands of sacrificial bodies fused into the Gate, preparing to usher in their own tutelary divinity.\n\nSecond, the 'seduction and betrayal': why does the Hornsent Grandam repeatedly call Marika a 'strumpet' (*kanpu* in the original Japanese—specifically a treacherous, adulterous, or wicked woman who deceives through intimacy or false alliance)? A despised captive Shaman trapped in a Bonny Village gaol could never casually stroll past Enir-Ilim's Divine Bird Warriors and Inquisitors to the holy of holies. Through seduction—whether political alliance, feigned compliance as a successful 'saint' emerged from the jar-rite, or an intimate pact with a Hornsent lord/consort candidate—Marika won passage to the Divine Gateway under the secret guidance of Metyr's Two Fingers. Once at the threshold, she betrayed the Hornsent utterly: seizing the divine ascension for herself, claiming the Elden Ring under the Two Fingers' mandate, and appropriating the Crucible's primordial vital energy to raise the Golden Erdtree.\n\nYet because Marika's Golden Order excluded everything chaotic, mortal, and horned that did not fit its gleaming ideal, the ascension split reality in two. As the Remembrance of the Shadow Sunflower establishes, 'The Scadutree is the shadow of the Erdtree. Born of dark notions that bear no sense of Order, that twist and bend its stock, rendering it brittle.' Gold could not be distilled without precipitating Shadow. Eventually, to bury what Messmer's Remembrance calls 'the original sin, and a hatred that would not be confined,' Marika draped a vast metaphysical veil over the center of the continent—severing the Land of Shadow, the Scadutree, Enir-Ilim sealed in shadow-thorns, and Messmer's purging army from the visible Lands Between.",
       "key_figures": [
         "Queen Marika the Eternal",
@@ -176,41 +186,45 @@
         {
           "type": "item",
           "source": "Secret Rite Scroll",
-          "quote": "Few can decipher the scroll, which describes the secret rite of the divine gateway said to be found at the tower enshrouded by shadow. \"A lord will usher in a god's return, and the lord's soul will require a vessel.\""
+          "quote": "Few can decipher the scroll, which describes the secret rite of the divine gateway said to be found at the tower enshrouded by shadow. \"A lord will usher in a god's return, and the lord's soul will require a vessel.\"",
+          "item_id": "goods_2008014"
         },
         {
           "type": "dialogue",
           "source": "Hornsent Grandam",
-          "quote": "Cleanse away the strumpet's vile progeny."
+          "quote": "Cleanse away the strumpet's vile progeny.",
+          "speaker_id": "hornsent_grandam",
+          "line_ids": [
+            21030450
+          ]
         },
         {
           "type": "item",
           "source": "Remembrance of the Shadow Sunflower",
-          "quote": "The Scadutree is the shadow of the Erdtree. Born of dark notions that bear no sense of Order, that twist and bend its stock, rendering it brittle."
+          "quote": "The Scadutree is the shadow of the Erdtree. Born of dark notions that bear no sense of Order, that twist and bend its stock, rendering it brittle.",
+          "item_id": "goods_2002902"
         },
         {
           "type": "item",
           "source": "Spira",
-          "quote": "The spiral is a normalized Crucible current that, one day, will form a column that stretches to the gods."
+          "quote": "The spiral is a normalized Crucible current that, one day, will form a column that stretches to the gods.",
+          "item_id": "goods_2007720"
         }
-      ]
+      ],
+      "evidence": "Unresolved",
+      "answer_short": "The gate was a place of divine ascent. The identity of the betrayed party and the terms of the bargain are still unclear.",
+      "verdict": "Unresolved",
+      "reading": "Marika could have turned on former allies. The Grandam could also be describing the consequences of the later crusade. The scroll gives a ritual, not a witness account of Marika’s ascent.",
+      "source_note": "The scroll describes a rite requiring a lord and a vessel. The Grandam remembers a betrayal."
     },
     {
       "id": "mystery_messmer_melina_sibling_fire",
-      "title": "Messmer and Melina: The Hidden Siblings Who Bore a Vision of Fire",
+      "title": "Is Melina the younger sister of Messmer?",
       "subtitle": "Marika's Eldest Cursed Son, the Kindling Maiden, and the Butterfly Triad",
       "dlc": "Both",
-      "question": "Who is Melina's mother and true family, how is she connected to Messmer the Impaler, and when were Messmer and Melina born relative to Marika's other demigod children?",
-      "summary": "Messmer's Kindling explicitly confirms that Messmer the Impaler had a younger sister who, like him, 'bore a vision of fire'—unequivocally identifying Melina, the burned and bodiless Kindling Maiden born at the foot of the Erdtree, as Queen Marika's daughter and Messmer's sister.",
-      "proven_facts": [
-        "Messmer's Kindling states verbatim: 'The kindling that burned inside Messmer the Impaler. A dark thing, eaten away at by a wicked serpent. Burns the sealing tree said to be found at the old Rauh ruins. Messmer, much like his younger sister, bore a vision of fire.'",
-        "Melina states in the Base Game that her purpose was given to her 'by my mother inside the Erdtree long ago,' that she was 'born at the foot of the Erdtree,' and is 'burned and bodiless'—and internal game files designate her `MaricaOfDaughter`.",
-        "Blade of Calling calls Melina 'the kindling maiden' and states: 'The one who walks alongside flame, Shall one day meet the road of Destined Death.'",
-        "Remembrance of the Wild Boar Rider (Commander Gaius) states that Messmer and Gaius 'were as elder brothers to the lion [Radahn]', proving Messmer lived openly alongside the Carian/Leyndell demigods prior to Radahn's maturity and BEFORE the Land of Shadow was permanently sealed.",
-        "Remembrance of the Impaler states: 'A malevolent snake writhed within Messmer, and so his very mother plucked out his eye and put in its place a seal of grace. Yet, having done so, her fear compelled her to secret away her child within the realm of shadow.'",
-        "The Base Game's Nascent Butterfly (Miquella) and Aeonian Butterfly (Malenia) are paired with the Smoldering Butterfly (Melina's eternal kindling) and DLC Black Pyrefly (Messmer's army flame)."
-      ],
-      "content": "For two years after Elden Ring's release, Melina remained the story's quietest enigma. She knew Queen Marika's verbatim Spoken Echoes across the churches of the Lands Between, wielded the golden Erdtree incantation Minor Erdtree during the fight against Morgott alongside the Black Knife Assassin moveset on her Blade of Calling, spoke of being 'born at the foot of the Erdtree' where her mother inside the Erdtree gave her a purpose, and possessed a sealed left eye that—in the surviving Frenzied Flame post-credits scene—snaps open to reveal a violet-gloam iris while her golden right eye fades to ash as she vows to deliver Destined Death. Even the game's three Base Game butterflies pointed toward a missing piece: the Aeonian Butterfly clearly belonged to Malenia, and the eternally youthful Nascent Butterfly to Miquella, leaving the Smoldering Butterfly ('serves as kindling for a number of items') pointing toward a third red/pink-haired child of Marika and Radagon.\n\nShadow of the Erdtree locks this genealogy securely into place with a single decisive text: Messmer's Kindling. Describing the dark ember burning within Messmer the Impaler—used to incinerate the Sealing Tree of Enir-Ilim just as Melina uses her own inner flame at the Forge of the Giants to incinerate the Erdtree's thorns—the item reads: 'Messmer, much like his younger sister, bore a vision of fire.' No other daughter of Queen Marika in the entire canon bears an intrinsic vision of fire and serves literally as living kindling to burn a sacred tree. Melina is Messmer's younger sister, and Queen Marika is mother to them both.\n\nEqually vital is what Shadow of the Erdtree reveals about *when* Messmer lived. A widespread assumption prior to examining DLC remembrances was that Messmer and the Land of Shadow were sealed away before Godfrey's era even began. Three DLC texts refute that assumption as proven fact. First, Commander Gaius's Remembrance states that Messmer and the Albinauric Gaius 'were as elder brothers to the lion'—meaning young Starscourge Radahn (son of Radagon and Rennala, born *after* the Second Liurnian War!) personally knew Messmer as an older brother figure. Second, Rellana's Remembrance confirms that Rennala's younger sister, a Carian royal princess, renounced her birthright after the Erdtree-Caria peace to follow Messmer into his crusade. Third, Godwyn's personal Death Knights already existed and traveled into the Land of Shadow searching for a cadaver surrogate *after* Godwyn's assassination, or before complete severance.\n\nIn scholarly synthesis, the red hair shared by Messmer and Radagon (and the strawberry-rose tint of Melina's hair), combined with their innate Empyrean-like curses from birth—Messmer harboring the Abyssal Serpent and shadow-licked flame, Melina harboring a vision of world-burning fire and ties to Destined Death—strongly indicates that Messmer and Melina were born of Marika's union with her red-haired other self Radagon *prior* to Radagon's public campaign in Liurnia (or during an early unrecorded phase of Marika's dual existence). Terrified alike by Messmer's Abyssal Serpent and by a child whose inner fire threatened the timber of the Erdtree itself, Marika plucked out Messmer's eye, replaced it with a Seal of Grace, dispatched him to shoulder the blame and horror of purging the Hornsent, and veiled him forever in shadow—while Melina's body was burned away, leaving her bodiless spirit tethered to Torrent and the long-term contingency of burning Radagon's thorns should the Golden Order ever require unmaking.",
+      "question": "Is Melina the younger sister of Messmer?",
+      "summary": "Melina is a strong candidate. Messmer’s Kindling names a younger sister who shared his vision of fire, but leaves her unnamed.",
+      "content": "The Blade of Calling connects a kindling maiden with the road to Destined Death. Melina follows that road at the Forge of the Giants.\n\nFire and purpose link the two figures. A shared role could also explain the parallel without proving kinship. No cited record identifies the sister by name or establishes her father.",
       "key_figures": [
         "Messmer the Impaler",
         "Melina",
@@ -224,40 +238,42 @@
         {
           "type": "item",
           "source": "Messmer's Kindling",
-          "quote": "The kindling that burned inside Messmer the Impaler. A dark thing, eaten away at by a wicked serpent. Burns the sealing tree said to be found at the old Rauh ruins. Messmer, much like his younger sister, bore a vision of fire."
+          "quote": "The kindling that burned inside Messmer the Impaler. A dark thing, eaten away at by a wicked serpent. Burns the sealing tree said to be found at the old Rauh ruins. Messmer, much like his younger sister, bore a vision of fire.",
+          "item_id": "goods_2008021"
         },
         {
           "type": "item",
           "source": "Remembrance of the Impaler",
-          "quote": "A malevolent snake writhed within Messmer, and so his very mother plucked out his eye and put in its place a seal of grace. Yet, having done so, her fear compelled her to secret away her child within the realm of shadow."
+          "quote": "A malevolent snake writhed within Messmer, and so his very mother plucked out his eye and put in its place a seal of grace. Yet, having done so, her fear compelled her to secret away her child within the realm of shadow.",
+          "item_id": "goods_2002901"
         },
         {
           "type": "item",
           "source": "Blade of Calling",
-          "quote": "Dagger given to one who set out on a journey to fulfill her duty long ago. The power of its former owner, the kindling maiden, is still apparent. The one who walks alongside flame, Shall one day meet the road of Destined Death."
+          "quote": "Dagger given to one who set out on a journey to fulfill her duty long ago. The power of its former owner, the kindling maiden, is still apparent. The one who walks alongside flame, Shall one day meet the road of Destined Death.",
+          "item_id": "weapon_1160000"
         },
         {
           "type": "item",
           "source": "Remembrance of the Wild Boar Rider",
-          "quote": "Both were as elder brothers to the lion, and both were cursed from birth. In spite of, or perhaps because of this very reason, Gaius was both Messmer's friend and the leader of his men."
+          "quote": "Both were as elder brothers to the lion, and both were cursed from birth. In spite of, or perhaps because of this very reason, Gaius was both Messmer's friend and the leader of his men.",
+          "item_id": "goods_2002900"
         }
-      ]
+      ],
+      "evidence": "Strongly supported",
+      "answer_short": "Melina is a strong candidate. Messmer’s Kindling names a younger sister who shared his vision of fire, but leaves her unnamed.",
+      "verdict": "Strongly supported",
+      "reading": "Fire and purpose link the two figures. A shared role could also explain the parallel without proving kinship. No cited record identifies the sister by name or establishes her father.",
+      "source_note": "The Blade of Calling connects a kindling maiden with the road to Destined Death. Melina follows that road at the Forge of the Giants."
     },
     {
       "id": "mystery_miquella_vow_radahn_aeonia",
-      "title": "Miquella's Vow with Radahn, Malenia's Whisper in Aeonia, and Mohg's Stolen Vessel",
+      "title": "Did Radahn consent to the vow?",
       "subtitle": "Solving the Greatest Unanswered Question of the Shattering War",
       "dlc": "Shadow of the Erdtree",
-      "question": "Why did Malenia march all the way south to Caelid bypassing Leyndell and Stormveil to fight General Radahn, what did she whisper in his ear as the Scarlet Aeonia bloomed, and why did Mohg abduct Miquella?",
-      "summary": "Malenia marched on Caelid specifically to fulfill the childhood Vow between Miquella and Radahn by slaying Radahn in honorable battle so his soul could ascend with Miquella at Enir-Ilim; as she bloomed, she whispered 'Miquella awaits thee, O promised consort'—while Miquella simultaneously charmed Mohg both to enter the Land of Shadow through cursed blood and later to repurpose Mohg's slain Omen body as the physical vessel for Radahn's resurrected soul.",
-      "proven_facts": [
-        "Young Lion's Helm reveals the exact words Malenia whispered to Radahn in the Elden Ring story trailer during the Battle of Aeonia: 'When Malenia, Blade of Miquella, let the rotflower blossom in Aeonia, Radahn heard a murmur in his ear— \"Miquella awaits thee, O promised consort.\"'",
-        "Remembrance of a God and a Lord states: 'In their childhood, Miquella saw in Radahn a lord. His strength, and his kindness, that stood in stark contrast with their afflicted selves. And so Miquella made his heartfelt wish. That Radahn would one day be his king consort.'",
-        "Secret Rite Scroll codifies the two mechanical requirements of Enir-Ilim's Gate of Divinity: 'A lord will usher in a god's return, and the lord's soul will require a vessel.'",
-        "Sir Ansbach confirms that Miquella charmed Lord Mohg ('used Lord Mohg to gain entrance to the land of shadow') after Ansbach himself had once wounded Miquella with his scythe trying to free his master, and upon reading the Secret Rite Scroll deduces: 'he plans to use his corpse as the vessel of his king consort. He has forsaken Lord Mohg's soul. He desires only his empty shell.'",
-        "Miquella's Phase 2 cutscene explicitly thanks both Malenia and the Tarnished: 'My loyal blade. And champion of the festival. Both your deeds will ever be praised in song. Now, the vow will be honoured, and my Lord brother's soul will return. So that he may be my consort.'"
-      ],
-      "content": "Throughout the Base Game, two strategic anomalies in the Shattering War defied conventional military explanation. First: why did Malenia the Severed march her Cleanrot legion down the entire length of the Lands Between—sparing a groveling Godrick at Stormveil after defeating him and completely ignoring Great Runes in Liurnia and Leyndell—solely to fight Starscourge Radahn to the death in Caelid? In the 2021 cinematic story trailer, Malenia drove her blade into Radahn's shoulder, leaned against his helm, murmured a silent sentence into his ear, and snapped her unalloyed gold needle to unleash the Scarlet Aeonia for the very first time, sacrificing her own lifelong pride to ensure Radahn's death. Second: how did Mohg, Lord of Blood, slip unnoticed into the heart of the Haligtree to steal Miquella's cocoon without Miquella—the most fearsome mind-compeller in the world (Bewitching Branch)—resisting him?\n\nShadow of the Erdtree locks every piece of this puzzle together with chilling precision. In childhood, afflicted by eternal youth while watching Malenia rot from within, Miquella admired his elder half-brother Radahn above all others for combining lion-like martial might with gentle kindness (the same kindness that led Radahn to master gravity magic in Sellia merely so he would never have to abandon his scrawny horse Leonard). When Miquella learned from Count Ymir and his own research that Marika's Order was rotten at its root and discovered Enir-Ilim's Secret Rite Scroll ('A lord will usher in a god's return, and the lord's soul will require a vessel'), he forged a childhood vow with Radahn: if Miquella and Malenia honored their side of the pact, Radahn would serve as his Promised Consort.\n\nWhether Radahn later hesitated to abandon his duty holding back the stars over Sellia, or whether the Vow itself demanded a glorious warrior's death in battle so Radahn's soul could pass to the Realm of Shadow (where 'all manners of Death wash up,' per the Suppressing Pillar), Radahn did not yield passively. Thus Malenia marched south as Miquella's executioner-emissary. The Young Lion's Helm reveals her verbatim whisper at the instant of bloom: 'Miquella awaits thee, O promised consort.' Yet Malenia's gamble failed by inches! Radahn survived the Scarlet Rot as a mindless, howling husk devouring corpses on the Wailing Dunes, trapping his soul inside a rotting body until the Tarnished and the Redmane Festival finally granted him death.\n\nSimultaneously, Miquella turned Mohg's obsession against him. As Sir Ansbach testifies—having once cleaved Miquella in a desperate duel before having his own heart stolen by Miquella's charm—Miquella enchanted Mohg, utilizing Mohg's cursed Omen blood and communion with the Formless Mother to sever his own Golden Lineage ties to the Erdtree and cross into the veiled Land of Shadow. Even worse, once the Tarnished slew both Radahn at Caelid and Mohg at Mohgwyn Palace (which is why defeating *both* bosses is mandatory to enter the expansion!), Leda and Miquella's followers absconded with Mohg's corpse—its horned Omen biology resonating directly with the Hornsent's Crucible gateway—and implanted Radahn's returned warrior soul into Mohg's dead flesh (visible in Promised Consort Radahn's Omen horns protruding from his gauntlets and his Bloodflame slash attack). What looked in the Base Game like Miquella's tragic abduction was, in truth, Miquella's terrifyingly ruthless improvisation.",
+      "question": "Did Radahn consent to the vow?",
+      "summary": "Miquella wanted Radahn as consort. Radahn’s own answer is absent from the final memory.",
+      "content": "Throughout the Base Game, two strategic anomalies in the Shattering War defied conventional military explanation. First: why did Malenia the Severed march her Cleanrot legion down the entire length of the Lands Between—sparing a groveling Godrick at Stormveil after defeating him and completely ignoring Great Runes in Liurnia and Leyndell—solely to fight Starscourge Radahn to the death in Caelid? In the 2021 cinematic story trailer, Malenia drove her blade into Radahn's shoulder, leaned against his helm, murmured a silent sentence into his ear, and snapped her unalloyed gold needle to unleash the Scarlet Aeonia for the very first time, sacrificing her own lifelong pride to ensure Radahn's death. Second: how did Mohg, Lord of Blood, slip unnoticed into the heart of the Haligtree to steal Miquella's cocoon without Miquella—the most fearsome mind-compeller in the world (Bewitching Branch)—resisting him?\n\nShadow of the Erdtree locks every piece of this puzzle together with chilling precision. In childhood, afflicted by eternal youth while watching Malenia rot from within, Miquella admired his elder half-brother Radahn above all others for combining lion-like martial might with gentle kindness (the same kindness that led Radahn to master gravity magic in Sellia merely so he would never have to abandon his scrawny horse Leonard). When Miquella learned from Count Ymir and his own research that Marika's Order was rotten at its root and discovered Enir-Ilim's Secret Rite Scroll ('A lord will usher in a god's return, and the lord's soul will require a vessel'), he forged a childhood vow with Radahn: if Miquella and Malenia honored their side of the pact, Radahn would serve as his Promised Consort.\n\nWhether Radahn later hesitated to abandon his duty holding back the stars over Sellia, or whether the Vow itself demanded a glorious warrior's death in battle so Radahn's soul could pass to the Realm of Shadow (where 'all manners of Death wash up,' per the Suppressing Pillar), Radahn did not yield passively. Thus Malenia marched south as Miquella's executioner-emissary. The Young Lion's Helm reveals her verbatim whisper at the instant of bloom: 'Miquella awaits thee, O promised consort.' Yet Malenia's gamble failed by inches! Radahn survived the Scarlet Rot as a mindless, howling husk devouring corpses on the Wailing Dunes, trapping his soul inside a rotting body until the Tarnished and the Redmane Festival finally granted him death.\n\nSimultaneously, Miquella turned Mohg's obsession against him. As Sir Ansbach testifies—having once cleaved Miquella in a desperate duel before having his own heart stolen by Miquella's charm—Miquella enchanted Mohg, utilizing Mohg's cursed Omen blood and communion with the Formless Mother to sever his own Golden Lineage ties to the Erdtree and cross into the veiled Land of Shadow. Even worse, once the Tarnished slew both Radahn at Caelid and Mohg at Mohgwyn Palace (which is why defeating *both* bosses is mandatory to enter the expansion!), Leda and Miquella's followers absconded with Mohg's corpse—its horned Omen biology resonating directly with the Hornsent's Crucible gateway—and implanted Radahn's returned warrior soul into Mohg's dead flesh (visible in Promised Consort Radahn's Omen horns protruding from his gauntlets and his Bloodflame slash attack). The apparent abduction may instead have been Miquella's terrifyingly ruthless improvisation.",
       "key_figures": [
         "Miquella the Kind",
         "Starscourge Radahn",
@@ -270,40 +286,53 @@
         {
           "type": "item",
           "source": "Young Lion's Helm",
-          "quote": "When Malenia, Blade of Miquella, let the rotflower blossom in Aeonia, Radahn heard a murmur in his ear— \"Miquella awaits thee, O promised consort.\""
+          "quote": "When Malenia, Blade of Miquella, let the rotflower blossom in Aeonia, Radahn heard a murmur in his ear— \"Miquella awaits thee, O promised consort.\"",
+          "item_id": "protector_5270000"
         },
         {
           "type": "item",
           "source": "Remembrance of a God and a Lord",
-          "quote": "In their childhood, Miquella saw in Radahn a lord. His strength, and his kindness, that stood in stark contrast with their afflicted selves. And so Miquella made his heartfelt wish. That Radahn would one day be his king consort."
+          "quote": "In their childhood, Miquella saw in Radahn a lord. His strength, and his kindness, that stood in stark contrast with their afflicted selves. And so Miquella made his heartfelt wish. That Radahn would one day be his king consort.",
+          "item_id": "goods_2002907"
         },
         {
           "type": "dialogue",
           "source": "Sir Ansbach",
-          "quote": "As if using Lord Mohg to gain entrance to the land of shadow were not enough, he plans to use his corpse as the vessel of his king consort. He has forsaken Lord Mohg's soul. He desires only his empty shell."
+          "quote": "As if using Lord Mohg to gain entrance to the land of shadow were not enough, he plans to use his corpse as the vessel of his king consort. He has forsaken Lord Mohg's soul. He desires only his empty shell.",
+          "speaker_id": "ansbach",
+          "line_ids": [
+            1161000040,
+            1161000050,
+            1161000060
+          ]
         },
         {
           "type": "dialogue",
           "source": "Miquella the Kind",
-          "quote": "My loyal blade. And champion of the festival. Both your deeds will ever be praised in song. Now, the vow will be honoured, and my Lord brother's soul will return. So that he may be my consort."
+          "quote": "My loyal blade. And champion of the festival. Both your deeds will ever be praised in song. Now, the vow will be honoured, and my Lord brother's soul will return. So that he may be my consort.",
+          "speaker_id": "miquella",
+          "line_ids": [
+            21041000,
+            21041100,
+            21041200,
+            21041300
+          ]
         }
-      ]
+      ],
+      "evidence": "Unresolved",
+      "answer_short": "Miquella wanted Radahn as consort. Radahn’s own answer is absent from the final memory.",
+      "verdict": "Unresolved",
+      "reading": "A promise might have included a trial by battle. Another reading treats the battle as resistance. Miquella’s account alone cannot settle the terms.",
+      "source_note": "The helm preserves Malenia’s message. Ansbach explains the role of Mohg’s body. Neither tells us what Radahn wanted."
     },
     {
       "id": "mystery_godwyn_eclipse_unalloyed_gold",
-      "title": "Godwyn's Half-Death, the Failed Eclipse of Castle Sol, and Unalloyed Gold",
+      "title": "Why did the eclipse fail?",
       "subtitle": "Why Miquella Abandoned Golden Order Fundamentalism",
       "dlc": "Both",
-      "question": "Why did Godwyn the Golden mutate into the clam-faced Prince of Death spreading Deathroot across the Lands Between, and why did Miquella's Eclipse ritual at Castle Sol fail to resurrect or grant him a true death?",
-      "summary": "Because Ranni slew her own Empyrean flesh at the exact instant the Black Knives slew Godwyn's soul, the Cursemark of Death split into two half-wheels, leaving Godwyn's living, soulless demigod body interred in the Greatroots where it metastasized through the Erdtree's root network—and because Radahn held the stars and celestial bodies in stasis, Miquella's Castle Sol Eclipse ritual could neither restore a soul nor grant Godwyn true death.",
-      "proven_facts": [
-        "Cursemark of Death states verbatim: 'This cursemark was carved at the moment of Death of the first demigod, and should have taken the shape of a circle. However, two demigods perished at the same time, breaking the cursemark into two half-wheels. Ranni was the first of the demigods whose flesh perished, while the Prince of Death perished in soul alone.'",
-        "Prince of Death's Pustule confirms Godwyn was given honored Erdtree burial 'deep under the capital, at the Erdtree's roots,' allowing his soulless, death-blighted flesh to infect the global root system as Deathroot.",
-        "Radagon's Rings of Light confirms: 'the young Miquella abandoned fundamentalism, for it could do nothing to treat Malenia's accursed rot. This was the beginning of unalloyed gold.'",
-        "Golden Epitaph preserves Miquella's prayer for Godwyn: 'O brother, lord brother, please die a true death.'",
-        "A spirit in Castle Sol laments to Lord Miquella that though they prayed endlessly for the sun to be swallowed, 'the sun has not been swallowed. Our prayers were lacking. Your comrade remains soulless.'"
-      ],
-      "content": "To understand why Godwyn the Golden became an ecological plague rather than a mourned martyr, one must grasp how life and death function under Queen Marika's Golden Order. By plucking the Rune of Death (Destined Death) from the Elden Ring and sealing it within Maliketh's blade, Marika did not make living beings invulnerable to violence; rather, she institutionalized Erdtree Burial, whereby the souls and remembrance-essences of heroes returned through the underground Greatroots to the Erdtree to be recycled and honoured. When Ranni the Witch stole a fragment of Destined Death and orchestrated the Night of the Black Knives, she exploited a loophole in that metaphysical law. At the exact moment Black Knife Tiche and Alecto's assassins carved Destined Death into Godwyn's back in Leyndell, Ranni carved the matching fatal wound into her own Empyrean body atop the Divine Tower of Liurnia.\n\nAs the Cursemark of Death records, the circular wheel of complete mortality split into two inverted centipede half-wheels. Ranni's body burned to a charred husk while her soul survived free of the Two Fingers' biological leash. Godwyn suffered the horrifying inverse: his soul was annihilated forever by Destined Death, while his golden demigod flesh remained biologically alive, proliferating endlessly without a governing spirit. Unaware of the contagion within his corpse, Leyndell gave its beloved scion supreme honors—interring him directly at the confluence of the Nameless Eternal City's Greatroots in Deeproot Depths. Feeding upon the Erdtree's primordial root network, Godwyn's living cadaver ballooned into a vast aquatic-fungal monstrosity with vacant clam-shell eyes and a mermaid tail, sprouting eyes and face-like cysts (Deathroot and surrogates like the Stormveil corpse-visage and the Land of Shadow's cadaver surrogates guarded by his Death Knights) that resurrected skeletons as Those Who Live in Death.\n\nWhile Golden Order Fundamentalist fanatics like D, Hunter of the Dead treated Those Who Live in Death as abominations to be eradicated, young Miquella responded with grief and scientific determination. Having already grown disillusioned with his father Radagon's Fundamentalism because its mathematical laws of Regression and Causality could not cure Malenia's Scarlet Rot (Radagon's Rings of Light), Miquella crafted the Golden Epitaph praying, 'O brother, lord brother, please die a true death,' and authorized the Mausoleum recruits at Castle Sol in the Mountaintops of the Giants to invoke a solar Eclipse—a celestial symbol revered by the soulless demigods of the Walking Mausoleums to ward off Destined Death and revive or settle soulless remains.\n\nWhy did Castle Sol's Eclipse fail, leaving its spirit commander weeping, 'The sun has not been swallowed... Your comrade remains soulless'? Two converging causes explain the failure. First, on the strictly proven plane of metaphysics, Godwyn's soul was not merely wandering in limbo like Radahn's slain spirit—it had been *destroyed* by Destined Death, which is why Fia's solution (Mending Rune of the Death-Prince) accepts Godwyn as First of the Dead rather than resurrecting his golden youth. Second, in astronomical synthesis supported by Castle Sol's focus on celestial alignment, General Radahn's Starscourge conquest had arrested the motion of the heavens themselves, freezing celestial fate in stasis across the Lands Between.",
+      "question": "Why did the eclipse fail?",
+      "summary": "The eclipse never came. Radahn’s arrest of the stars offers one possible explanation.",
+      "content": "To understand why Godwyn the Golden became an ecological plague rather than a mourned martyr, one must grasp how life and death function under Queen Marika's Golden Order. By plucking the Rune of Death (Destined Death) from the Elden Ring and sealing it within Maliketh's blade, Marika did not make living beings invulnerable to violence; rather, she institutionalized Erdtree Burial, whereby the souls and remembrance-essences of heroes returned through the underground Greatroots to the Erdtree to be recycled and honoured. When Ranni the Witch stole a fragment of Destined Death and orchestrated the Night of the Black Knives, she exploited a loophole in that metaphysical law. At the exact moment Black Knife Tiche and Alecto's assassins carved Destined Death into Godwyn's back in Leyndell, Ranni carved the matching fatal wound into her own Empyrean body atop the Divine Tower of Liurnia.\n\nAs the Cursemark of Death records, the circular wheel of complete mortality split into two inverted centipede half-wheels. Ranni's body burned to a charred husk while her soul survived free of the Two Fingers' biological leash. Godwyn suffered the horrifying inverse: his soul was annihilated forever by Destined Death, while his golden demigod flesh remained biologically alive, proliferating endlessly without a governing spirit. Unaware of the contagion within his corpse, Leyndell gave its beloved scion supreme honors—interring him directly at the confluence of the Nameless Eternal City's Greatroots in Deeproot Depths. Feeding upon the Erdtree's primordial root network, Godwyn's living cadaver ballooned into a vast aquatic-fungal monstrosity with vacant clam-shell eyes and a mermaid tail, sprouting eyes and face-like cysts (Deathroot and surrogates like the Stormveil corpse-visage and the Land of Shadow's cadaver surrogates guarded by his Death Knights) that resurrected skeletons as Those Who Live in Death.\n\nWhile Golden Order Fundamentalist fanatics like D, Hunter of the Dead treated Those Who Live in Death as abominations to be eradicated, young Miquella responded with grief and scientific determination. Having already grown disillusioned with his father Radagon's Fundamentalism because its mathematical laws of Regression and Causality could not cure Malenia's Scarlet Rot (Radagon's Rings of Light), Miquella crafted the Golden Epitaph praying, 'O brother, lord brother, please die a true death,' and authorized the Mausoleum recruits at Castle Sol in the Mountaintops of the Giants to invoke a solar Eclipse—a celestial symbol revered by the soulless demigods of the Walking Mausoleums to ward off Destined Death and revive or settle soulless remains.\n\nWhy did Castle Sol's Eclipse fail, leaving its spirit commander weeping, 'The sun has not been swallowed... Your comrade remains soulless'? Two possible causes may explain the failure. First, in one reading, Godwyn's soul was not merely wandering in limbo like Radahn's slain spirit—it had been *destroyed* by Destined Death, which is why Fia's solution (Mending Rune of the Death-Prince) accepts Godwyn as First of the Dead rather than resurrecting his golden youth. Second, in astronomical synthesis supported by Castle Sol's focus on celestial alignment, General Radahn's Starscourge conquest had arrested the motion of the heavens themselves, freezing celestial fate in stasis across the Lands Between.",
       "key_figures": [
         "Godwyn the Golden",
         "Lunar Princess Ranni",
@@ -316,41 +345,42 @@
         {
           "type": "item",
           "source": "Cursemark of Death",
-          "quote": "However, two demigods perished at the same time, breaking the cursemark into two half-wheels. Ranni was the first of the demigods whose flesh perished, while the Prince of Death perished in soul alone."
+          "quote": "However, two demigods perished at the same time, breaking the cursemark into two half-wheels. Ranni was the first of the demigods whose flesh perished, while the Prince of Death perished in soul alone.",
+          "item_id": "goods_8191"
         },
         {
           "type": "item",
           "source": "Golden Epitaph",
-          "quote": "A sword made to commemorate the death of Godwyn the Golden, first of the demigods to die. Infused with the humble prayer of a young boy; \"O brother, lord brother, please die a true death.\""
+          "quote": "A sword made to commemorate the death of Godwyn the Golden, first of the demigods to die. Infused with the humble prayer of a young boy; \"O brother, lord brother, please die a true death.\"",
+          "item_id": "weapon_2070000"
         },
         {
           "type": "item",
           "source": "Radagon's Rings of Light",
-          "quote": "And yet, the young Miquella abandoned fundamentalism, for it could do nothing to treat Malenia's accursed rot. This was the beginning of unalloyed gold."
+          "quote": "And yet, the young Miquella abandoned fundamentalism, for it could do nothing to treat Malenia's accursed rot. This was the beginning of unalloyed gold.",
+          "item_id": "goods_6710"
         },
         {
           "type": "item",
           "source": "Remembrance of the Lichdragon",
-          "quote": "After Godwyn the Golden became the Prince of Death, the ancient dragon fought long and hard against the Death within its companion. Alas, victory was never achieved and its only reward was corruption."
+          "quote": "After Godwyn the Golden became the Prince of Death, the ancient dragon fought long and hard against the Death within its companion. Alas, victory was never achieved and its only reward was corruption.",
+          "item_id": "goods_2960"
         }
-      ]
+      ],
+      "evidence": "Interpretation",
+      "answer_short": "The eclipse never came. Radahn’s arrest of the stars offers one possible explanation.",
+      "verdict": "Interpretation",
+      "reading": "Perhaps the heavens were held still. Perhaps the rite could never restore a soul lost to Destined Death. The accounts establish the loss more securely than either explanation.",
+      "source_note": "The cursemark describes Godwyn’s death in soul. The epitaph records a plea for his true death."
     },
     {
       "id": "mystery_gloam_eyed_queen_destined_death",
-      "title": "The Gloam-Eyed Queen, the Godskin Hunt, and Melina's Violet Eye",
+      "title": "Is Melina the Gloam-Eyed Queen?",
       "subtitle": "The Rival Empyrean Defeated by Maliketh Before the Golden Order",
       "dlc": "Base Game",
-      "question": "Who was the Gloam-Eyed Queen, when did Maliketh defeat her and seal Destined Death, and why does Melina unveil a gloam-violet eye promising Destined Death in the Lord of Frenzied Flame ending?",
-      "summary": "The Gloam-Eyed (or Dusk-Eyed) Queen was a rival Empyrean chosen by the Two Fingers who channeled the primordial Rune of Death through her Godslayer's Greatsword to lead the Godskin Apostles and Nobles in god-hunts until Marika's shadowbound beast Maliketh defeated her and sealed Destined Death—creating the Deathless Golden Order—while leaving lingering spiritual/inherited echoes in Melina's sealed left eye.",
-      "proven_facts": [
-        "Black Flame Ritual states: 'The Gloam-Eyed Queen led the apostles. It is said that she was an Empyrean chosen by the Fingers.'",
-        "Godslayer's Greatsword states: 'Sacred sword of the Dusk-Eyed Queen who controlled the Godskin Apostles before her defeat at the hands of Maliketh. The black flames wielded by the apostles are channeled from this sword.'",
-        "Scouring Black Flame states: 'The black flame could once slay gods. But when Maliketh sealed Destined Death, the true power of the black flame was lost.'",
-        "Godskin Swaddling Cloth confirms the Queen swaddled newborn apostles in smooth skin like a mother cradling infants.",
-        "Enia states: 'The Rune of Death goes by two names; the other is Destined Death. The forbidden shadow, plucked from the Golden Order upon its creation...'",
-        "In the surviving-Melina Frenzied Flame ending, Melina's right golden eye turns milky-blind while her previously tattooed-shut left eye opens to reveal a twilight-purple ('gloam') iris as she declares she will deliver 'Destined Death.'"
-      ],
-      "content": "Before the Golden Order existed as a theological system—indeed, as the defining violent act that *created* the Golden Order—Queen Marika faced an existential rival sanctioned by the very same cosmic bureaucracy that backed her: the Gloam-Eyed Queen (rendered alternately as 'Dusk-Eyed Queen' in the Godslayer's Greatsword, both translating the single Japanese title *Yoime no Joō*, 'Queen of the Gloam/Evening-Twilight Eye'). As Black Flame Ritual states unequivocally, 'she was an Empyrean chosen by the Fingers.' Just as Ranni, Miquella, and Malenia coexisted as rival Empyrean candidates in a later epoch, the early post-Crucible age saw multiple Finger-chosen Empyreans embodying radically incompatible visions of cosmic law.\n\nWhere Marika's vision centered on abundant, undying gold, the Gloam-Eyed Queen embodied the sacred finality of god-slaying mortality. Wielding the helical Godslayer's Greatsword—whose twin spiraling blades deliberately evoke the DNA-like helix of the Crucible and Enir-Ilim's spiral currents, and which guards the basement of the Divine Tower of Caelid—she channeled the unsealed Rune of Death as crimson-tinged Black Flame. Maternal yet horrifying, she birthed and swaddled the serpentine-tailed, multi-vertebrae Godskin Apostles and Crucible-tailed Godskin Nobles in the Godskin Swaddling Cloth, dispatching them on 'God Hunts' whose trophies still drape their bodies as stitched, golden-eyed divine pelts.\n\nMarika answered with her own Finger-granted shadowbound half-brother, Maliketh. In a decisive war prior to the formal establishment of the Deathless Golden Order, Maliketh defeated the Gloam-Eyed Queen and her apostles, wrested control of the Rune of Death, and sealed it away inside his own black blade. That moment—described by Finger Reader Enia as Destined Death being 'plucked from the Golden Order upon its creation'—stripped the Godskins' fire of its crimson mortality, leaving behind the monochrome black-and-white flame they wield today, and left Queen Marika unchallenged as eternal god-queen.\n\nYet what became of the Gloam-Eyed Queen's power—and why does Melina open a claw-sealed left eye of unmistakable dusk-violet hue to promise 'Destined Death' once the Erdtree burns to ash beneath the Frenzied Flame? Here strict historiography separates proven fact from competing syntheses. It is proven fact that Melina calls Marika ('my mother inside the Erdtree') her mother and is confirmed by Messmer's Kindling as Messmer's younger sister, ruling out any theory that Melina was an unrelated ancient stranger who never descended from Marika. Within that canonical boundary, two coherent syntheses account for her gloam eye: either Marika, after Maliketh defeated the Gloam-Eyed Queen, sealed a remnant of Destined Death behind her own daughter Melina's left eye in exact parallel to how Marika plucked out Messmer's right eye and sealed his Abyssal Serpent behind a Seal of Grace; or Melina inherited the latent metaphysical mantle of Destined Death specifically to serve as Marika's fail-safe Kindling Maiden ('The one who walks alongside flame, Shall one day meet the road of Destined Death'). When Chaos incinerates Marika's golden grace from Melina's right eye, the seal over her left eye breaks, awakening twilight mortality once more.",
+      "question": "Is Melina the Gloam-Eyed Queen?",
+      "summary": "The two figures are associated with Destined Death. Melina’s eye alone cannot establish that they are the same person.",
+      "content": "The ritual and the sword identify the Godskins’ leader. Enia describes what was removed from the Golden Order.\n\nMelina may carry a related power, or her appearance may simply echo an older story. Neither possibility requires the queen to have survived as Melina.",
       "key_figures": [
         "Gloam-Eyed Queen",
         "Maliketh, the Black Blade",
@@ -363,39 +393,44 @@
         {
           "type": "item",
           "source": "Black Flame Ritual",
-          "quote": "The Gloam-Eyed Queen led the apostles. It is said that she was an Empyrean chosen by the Fingers."
+          "quote": "The Gloam-Eyed Queen led the apostles. It is said that she was an Empyrean chosen by the Fingers.",
+          "item_id": "goods_6240"
         },
         {
           "type": "item",
           "source": "Godslayer's Greatsword",
-          "quote": "Sacred sword of the Gloam-Eyed Queen who controlled the Godskin Apostles before her defeat at the hands of Maliketh. The black flames wielded by the apostles are channeled from this sword."
+          "quote": "Sacred sword of the Gloam-Eyed Queen who controlled the Godskin Apostles before her defeat at the hands of Maliketh. The black flames wielded by the apostles are channeled from this sword.",
+          "item_id": "weapon_4070000"
         },
         {
           "type": "item",
           "source": "Scouring Black Flame",
-          "quote": "The black flame could once slay gods. But when Maliketh sealed Destined Death, the true power of the black flame was lost."
+          "quote": "The black flame could once slay gods. But when Maliketh sealed Destined Death, the true power of the black flame was lost.",
+          "item_id": "goods_6230"
         },
         {
           "type": "dialogue",
           "source": "Finger Reader Enia",
-          "quote": "The Rune of Death goes by two names; the other is Destined Death."
+          "quote": "The Rune of Death goes by two names; the other is Destined Death.",
+          "speaker_id": "enia",
+          "line_ids": [
+            102030030
+          ]
         }
-      ]
+      ],
+      "evidence": "Unresolved",
+      "answer_short": "The two figures are associated with Destined Death. Melina’s eye alone cannot establish that they are the same person.",
+      "verdict": "Unresolved",
+      "reading": "Melina may carry a related power, or her appearance may simply echo an older story. Neither possibility requires the queen to have survived as Melina.",
+      "source_note": "The ritual and the sword identify the Godskins’ leader. Enia describes what was removed from the Golden Order."
     },
     {
       "id": "mystery_placidusax_bayle_dragons",
-      "title": "Dragonlord Placidusax's Fled God and Bayle the Dread's Rebellion",
+      "title": "Why did the Dragonlord’s god flee?",
       "subtitle": "The Prehistoric Elden Ring of Farum Azula and the Birth of Dragon Communion",
       "dlc": "Both",
-      "question": "Who ruled the Lands Between before Queen Marika and the Erdtree, how did Dragonlord Placidusax lose three of his five heads, why did his god flee, and how did Dragon Communion originate?",
-      "summary": "In prehistoric antiquity, the five-headed Ancient Dragon Placidusax reigned from Farum Azula as Elden Lord to a predecessor vessel-god of the Elden Ring; his empire fractured when Bayle the Dread—progenitor of all modern feathered/fleshy drakes—launched a titanic coup that tore off three of Placidusax's heads (two of which remain locked onto Bayle's back!) and crippled Bayle's wings and leg, prompting Placidusax to institute Dragon Communion so mortals would hunt Bayle's bloodline forever.",
-      "proven_facts": [
-        "Remembrance of the Dragonlord states: 'The Dragonlord whose seat lies at the heart of the storm beyond time is said to have been Elden Lord in the age before the Erdtree. Once his god was fled, the lord continued to await its return.'",
-        "Inside Maliketh's boss chamber in Crumbling Farum Azula, an ancient bas-relief depicts a larger, multi-ringed, root-cascading configuration of the Elden Ring completely predating Marika's Golden Order.",
-        "Old Lord's Talisman confirms Placidusax originally possessed heads exceeding the two surviving ones (visible physically as three severed neck-stumps on his model, originally four or five total).",
-        "Dragon Communion Priestess Florissax reveals verbatim: 'In a time long past, Bayle turned upon the Dragonlord. The foul traitor assailed our master and inflicted a grievous wound, only to make a hasty retreat. ...Becoming a sworn enemy of the brood. Since that day, Bayle and his bloodline—the drakes— have served as sacrifices for Dragon Communion.'",
-        "Bayle the Dread's physical character model atop Jagged Peak still has two severed Ancient Dragon heads of Placidusax clamped by their jaws onto his neck/shoulders, while missing his own left leg and wing flesh."
-      ],
+      "question": "Why did the Dragonlord’s god flee?",
+      "summary": "Placidusax waited for his absent god. Bayle’s rebellion is recorded, but its connection to that departure remains uncertain.",
       "content": "Queen Marika was neither the first vessel of the Elden Ring nor the architect of the title 'Elden Lord.' High in the tempest of Crumbling Farum Azula—an aerial necropolis and royal mausoleum slowly disintegrating since being struck by a meteor in antiquity (Ruins Greatsword)—sits a colossal mural inside Maliketh's sanctum showing a primeval, intricately braided Elden Ring with cascading root-filaments that correspond to the chaotic abundance of the Crucible age rather than Radagon's rigid geometric lattice. At the storm's eye beyond time waits Dragonlord Placidusax, scarred, missing three of his five necks, posture folded upward like a stone Two-Fingers antenna trying to contact a vanished deity. His Remembrance states the foundational fact: Placidusax was 'Elden Lord in the age before the Erdtree. Once his god was fled, the lord continued to await its return.'\n\nFor years, scholars wondered what cataclysm could possibly have maimed an immortal, gravel-stone-scaled Elden Lord capable of halting time and detonating nuclear bolts of red lightning—and why the Lands Between contained two biologically distinct species of dragon: four-winged, immortal, stone-scaled Ancient Dragons (Lansseax, Fortissax, Gransax, Senessax) who wielded red lightning and were honored by Leyndell, versus two-winged, mortal, flesh-and-blood modern drakes (Agheel, Smarag, Ekzykes, Borealis, Greyoll) whose hearts were devoured by mortals at ruined Churches of Dragon Communion.\n\nShadow of the Erdtree solves both mysteries simultaneously on the lightning-blasted slopes of Jagged Peak. As Dragon Communion Priestess Florissax—herself once an Ancient Dragon who surrendered her immortal stone scales for mortal flesh (Priestess Heart) to serve her lord's vengeance—recounts: 'In a time long past, Bayle turned upon the Dragonlord. The foul traitor assailed our master and inflicted a grievous wound, only to make a hasty retreat... Since that day, Bayle and his bloodline—the drakes—have served as sacrifices for Dragon Communion.' Visual archaeology confirms the savagery of their duel down to the last bone: clinging permanently to Bayle the Dread's scarred back are two severed heads of Placidusax, jaws still sunk deep into the traitor's flesh, while Bayle himself lost his left hind leg, his forearm talons (exposing raw lightning-channeled bone), and his wing membranes, replacing them in his second phase with phantom pinions of pure flame-lightning.\n\nIn historical synthesis, Bayle's rebellion shattered the prehistoric Dragon Empire from within. Whether Placidusax's unnamed Empyrean god fled *because* of Bayle's coup, because of the meteor strike that shattered Farum Azula, or because Metyr's Fingers shifted cosmic patronage toward terrestrial humanoid Empyreans (culminating in the Gloam-Eyed Queen and Marika), the crippled Dragonlord withdrew into the storm beyond time while weaponizing nascent humanity's hunger for power: inventing Dragon Communion as an eternal blood-bounty against Bayle's mortal drake progeny—unaware that Bayle's indomitable heart ('Bayle's Tyranny') will one day burn away and usurp the very body and soul of whoever dares consume it.",
       "key_figures": [
         "Dragonlord Placidusax",
@@ -409,40 +444,48 @@
         {
           "type": "item",
           "source": "Remembrance of the Dragonlord",
-          "quote": "The Dragonlord whose seat lies at the heart of the storm beyond time is said to have been Elden Lord in the age before the Erdtree. Once his god was fled, the lord continued to await its return."
+          "quote": "The Dragonlord whose seat lies at the heart of the storm beyond time is said to have been Elden Lord in the age before the Erdtree. Once his god was fled, the lord continued to await its return.",
+          "item_id": "goods_2958"
         },
         {
           "type": "dialogue",
           "source": "Dragon Communion Priestess Florissax",
-          "quote": "In a time long past, Bayle turned upon the Dragonlord. The foul traitor assailed our master and inflicted a grievous wound, only to make a hasty retreat. ...Becoming a sworn enemy of the brood. Since that day, Bayle and his bloodline—the drakes— have served as sacrifices for Dragon Communion."
+          "quote": "In a time long past, Bayle turned upon the Dragonlord. The foul traitor assailed our master and inflicted a grievous wound, only to make a hasty retreat. ...Becoming a sworn enemy of the brood. Since that day, Bayle and his bloodline—the drakes— have served as sacrifices for Dragon Communion.",
+          "speaker_id": "florissax",
+          "line_ids": [
+            1060300000,
+            1060300010,
+            1060300020,
+            1060300030
+          ]
         },
         {
           "type": "item",
           "source": "Priestess Heart",
-          "quote": "The priestess was once an ancient dragon herself, but sacrificed that form for feeble flesh to aid in the destruction of Bayle the Dread."
+          "quote": "The priestess was once an ancient dragon herself, but sacrificed that form for feeble flesh to aid in the destruction of Bayle the Dread.",
+          "item_id": "goods_2002020"
         },
         {
           "type": "item",
           "source": "Bayle's Tyranny",
-          "quote": "Even after being consumed, the throbbing heart of Bayle continues to resist its subjugation, never weakening. One day, the fire within will consume the very body and soul of its Communion devourer. One day."
+          "quote": "Even after being consumed, the throbbing heart of Bayle continues to resist its subjugation, never weakening. One day, the fire within will consume the very body and soul of its Communion devourer. One day.",
+          "item_id": "goods_2007000"
         }
-      ]
+      ],
+      "evidence": "Unresolved",
+      "answer_short": "Placidusax waited for his absent god. Bayle’s rebellion is recorded, but its connection to that departure remains uncertain.",
+      "verdict": "Unresolved",
+      "reading": "The rebellion may have destabilized the old order. It could instead have followed an earlier loss of divine patronage. The accounts give no shared date.",
+      "source_note": "The Dragonlord’s remembrance describes the wait. Florissax recounts Bayle’s attack."
     },
     {
       "id": "mystery_night_of_black_knives_numen",
-      "title": "The Night of the Black Knives: Ranni, the Numen Assassins, and Marika's Complicity Question",
+      "title": "Did Marika authorize the Night of the Black Knives?",
       "subtitle": "Untangling the Conspiracy That Triggered the Shattering",
       "dlc": "Both",
-      "question": "Who orchestrated the Night of the Black Knives, why did the all-female Numen Black Knife Assassins later hunt Ranni's Carian retinue (Blaidd and Iji) while imprisoning their own ringleader Alecto on the Moonlight Altar, and was Queen Marika herself complicit?",
-      "summary": "Lunar Princess Ranni explicitly confesses to stealing a fragment of the Rune of Death, forging the god-slaying Black Knives through a dark ritual with Praetor Rykard's complicity, and splitting the Cursemark of Death with Godwyn to free herself from the Two Fingers—while the Black Knife Assassins' confirmed Numen kinship to Marika, Alecto's imprisonment in a Carian evergaol, and Maliketh's 'betrayal' by Marika expose a fractured alliance of convenience that turned murderous once Ranni hijacked the plot for her own Empyrean escape.",
-      "proven_facts": [
-        "Ranni states verbatim to Rogier/the Tarnished: 'I stole a fragment of the Rune of Death, and used it to forge the god-slaying black knives through fearsome rite. I did it all.'",
-        "Blasphemous Claw confirms Ranni rewarded her brother Rykard with a trace of the Rune of Death on the night of the plot so Rykard could challenge Maliketh as a last resort.",
-        "Black Knife Armor states: 'The assassins that carried out the deeds of the Night of the Black Knives were all women, and rumored to be Numen who had close ties with Marika herself.'",
-        "Black Knife Tiche's ashes confirm Tiche died protecting her mother, Black Knife Ringleader Alecto, during their flight from Leyndell—yet Alecto is locked inside the Ringleader's Evergaol on the Carians' private Moonlight Altar, and Black Knife Assassins later slaughter Iji and assault Blaidd at Ranni's Rise.",
-        "Remembrance of the Black Blade states: 'Marika's sole need of her shadow was a vessel to lock away Destined Death. Even then, she betrayed him.'"
-      ],
-      "content": "At first glance, the Night of the Black Knives appears solved early in Liurnia when Lunar Princess Ranni calmly admits to the Tarnished: 'I stole a fragment of the Rune of Death, and used it to forge the god-slaying black knives through fearsome rite. I did it all.' Yet when every piece of textual and spatial evidence is laid side by side, Ranni's confession reveals itself to be half of a far deadlier convergence of conspiracies—one linking Caria, Volcano Manor, the banished Eternal Cities, and Numen women close to Queen Marika herself.\n\nConsider the established facts that complicate a purely solo Carian operation. First, the perpetrators who crept through Leyndell in silent scale-mail and carved the centipede wheel into Godwyn's back were not Carian Glintstone Knights or Nox Nightmaidens alone (though Rogier notes their ties to the Eternal City, and their Ordina liturgical town guards Miquella's Haligtree portal): per the Black Knife Armor, they 'were all women, and rumored to be Numen who had close ties with Marika herself'—wielding the exact same acrobatic dagger art Melina displays with her Blade of Calling. Second, when the assassins fled Leyndell after killing Godwyn, Leyndell's defenders killed Black Knife Tiche as she shielded her mother, Ringleader Alecto. Yet where did Alecto end up imprisoned? Inside the Ringleader's Evergaol atop the Moonlight Altar—a plateau sealed behind Astel and accessible *only* via Ranni's Dark Moon Ring! And at the climax of Ranni's quest, Black Knife corpses pile around a maddened Blaidd outside Ranni's Rise while Black Knife Assassins cut down War Counselor Iji in black-red flames of Destined Death.\n\nWhy would Ranni imprison the leader of her own hired assassins on Carian sacred ground, and why would those assassins hunt Ranni's inner circle to the death—especially when Maliketh's Remembrance adds the bombshell regarding Marika: 'Marika's sole need of her shadow was a vessel to lock away Destined Death. Even then, she betrayed him'?\n\nScholarly synthesis must carefully distinguish what is proven regarding Marika's 'betrayal' of Maliketh from what is inferred regarding Godwyn. Proven fact: Marika already resolved before the Shattering to dismantle the Golden Order ('Let us be shattered, both'), warned her demigod children that if they failed to become Lords or Gods they would amount 'only to sacrifices,' and betrayed Maliketh either by allowing access to the Rune of Death or by shattering the Elden Ring whose Deathless integrity Maliketh existed to guard. Under the Dual-Agenda Synthesis—the explanation best reconciling every item description—the Numen women (linked culturally to both Marika's Shaman/Numen ancestry and Eternal City scions) entered a conspiracy with Ranni expecting a clean regicide of the Golden Order's heir or a full unsealing of Death, unaware that Ranni intended to *hijack the ritual ritualistically* at the exact millisecond of Godwyn's murder by slaying her own body. By splitting the Cursemark in half, Ranni cheated Destined Death of a complete circle, created the monstrous unintended byproduct of Deathroot inside Godwyn's corpse, left the Numen assassins hunted fugitives who lost Tiche in the escape, and locked Alecto away once their pact collapsed—Explaining at once Ranni's genuine ownership of the ritual, the Numen assassins' bitter vendetta against Ranni's retainers, and Marika's catastrophic grief-and-defiance shattering of the Elden Ring.",
+      "question": "Did Marika authorize the Night of the Black Knives?",
+      "summary": "Ranni admits her part in the plot. The assassins’ reported ties to Marika leave room for suspicion without establishing her consent.",
+      "content": "At first glance, the Night of the Black Knives appears solved early in Liurnia when Lunar Princess Ranni calmly admits to the Tarnished: 'I stole a fragment of the Rune of Death, and used it to forge the god-slaying black knives through fearsome rite. I did it all.' Yet when every piece of textual and spatial evidence is laid side by side, Ranni's confession reveals itself to be half of a far deadlier convergence of conspiracies—one linking Caria, Volcano Manor, the banished Eternal Cities, and Numen women close to Queen Marika herself.\n\nConsider the established facts that complicate a purely solo Carian operation. First, the perpetrators who crept through Leyndell in silent scale-mail and carved the centipede wheel into Godwyn's back were not Carian Glintstone Knights or Nox Nightmaidens alone (though Rogier notes their ties to the Eternal City, and their Ordina liturgical town guards Miquella's Haligtree portal): per the Black Knife Armor, they 'were all women, and rumored to be Numen who had close ties with Marika herself'—wielding the exact same acrobatic dagger art Melina displays with her Blade of Calling. Second, when the assassins fled Leyndell after killing Godwyn, Leyndell's defenders killed Black Knife Tiche as she shielded her mother, Ringleader Alecto. Yet where did Alecto end up imprisoned? Inside the Ringleader's Evergaol atop the Moonlight Altar—a plateau sealed behind Astel and accessible *only* via Ranni's Dark Moon Ring! And at the climax of Ranni's quest, Black Knife corpses pile around a maddened Blaidd outside Ranni's Rise while Black Knife Assassins cut down War Counselor Iji in black-red flames of Destined Death.\n\nWhy would Ranni imprison the leader of her own hired assassins on Carian sacred ground, and why would those assassins hunt Ranni's inner circle to the death—especially when Maliketh's Remembrance adds the bombshell regarding Marika: 'Marika's sole need of her shadow was a vessel to lock away Destined Death. Even then, she betrayed him'?\n\nScholarly synthesis must carefully distinguish what is proven regarding Marika's 'betrayal' of Maliketh from what is inferred regarding Godwyn. One reading is that Marika resolved before the Shattering to dismantle the Golden Order ('Let us be shattered, both'), warned her demigod children that if they failed to become Lords or Gods they would amount 'only to sacrifices,' and betrayed Maliketh either by allowing access to the Rune of Death or by shattering the Elden Ring whose Deathless integrity Maliketh existed to guard. Under the Dual-Agenda Synthesis—the explanation best reconciling every item description—the Numen women (linked culturally to both Marika's Shaman/Numen ancestry and Eternal City scions) entered a conspiracy with Ranni expecting a clean regicide of the Golden Order's heir or a full unsealing of Death, unaware that Ranni intended to *hijack the ritual ritualistically* at the exact millisecond of Godwyn's murder by slaying her own body. By splitting the Cursemark in half, Ranni cheated Destined Death of a complete circle, created the monstrous unintended byproduct of Deathroot inside Godwyn's corpse, left the Numen assassins hunted fugitives who lost Tiche in the escape, and locked Alecto away once their pact collapsed—Explaining at once Ranni's genuine ownership of the ritual, the Numen assassins' bitter vendetta against Ranni's retainers, and Marika's catastrophic grief-and-defiance shattering of the Elden Ring.",
       "key_figures": [
         "Lunar Princess Ranni",
         "Godwyn the Golden",
@@ -457,24 +500,33 @@
         {
           "type": "item",
           "source": "Black Knife Armor",
-          "quote": "The assassins that carried out the deeds of the Night of the Black Knives were all women, and rumored to be Numen who had close ties with Marika herself."
+          "quote": "The assassins that carried out the deeds of the Night of the Black Knives were all women, and rumored to be Numen who had close ties with Marika herself.",
+          "item_id": "protector_180100"
         },
         {
           "type": "item",
           "source": "Black Knife Tiche",
-          "quote": "Tiche was one of the assassins who, on the night of the plot, imbued her black knife with the Rune of Death and slew Godwyn the Golden. She was the daughter of the Black Knife Ringleader, Alecto, and was killed protecting her mother during their flight from the royal capital."
+          "quote": "Tiche was one of the assassins who, on the night of the plot, imbued her black knife with the Rune of Death and slew Godwyn the Golden. She was the daughter of the Black Knife Ringleader, Alecto, and was killed protecting her mother during their flight from the royal capital.",
+          "item_id": "goods_200000"
         },
         {
           "type": "item",
           "source": "Remembrance of the Black Blade",
-          "quote": "Maliketh was a shadowbound beast given to his Empyrean. Marika's sole need of her shadow was a vessel to lock away Destined Death. Even then, she betrayed him."
+          "quote": "Maliketh was a shadowbound beast given to his Empyrean. Marika's sole need of her shadow was a vessel to lock away Destined Death. Even then, she betrayed him.",
+          "item_id": "goods_2956"
         },
         {
           "type": "item",
           "source": "Black Knifeprint",
-          "quote": "On the Night of the Black Knives, someone stole a fragment of Death from Maliketh, the Black Blade, and imbued its power into the assassins' daggers. This mark is evidence of the ritual, and hides the truth of the conspiracy."
+          "quote": "On the Night of the Black Knives, someone stole a fragment of Death from Maliketh, the Black Blade, and imbued its power into the assassins' daggers. This mark is evidence of the ritual, and hides the truth of the conspiracy.",
+          "item_id": "goods_8172"
         }
-      ]
+      ],
+      "evidence": "Unresolved",
+      "answer_short": "Ranni admits her part in the plot. The assassins’ reported ties to Marika leave room for suspicion without establishing her consent.",
+      "verdict": "Unresolved",
+      "reading": "The women could have acted independently of someone they knew. A secret alliance remains possible, but proximity is weaker evidence than a direct order.",
+      "source_note": "The armor presents the association as a rumor. Tiche’s ashes describe the escape, and the Black Blade’s remembrance mentions a betrayal without naming this plot."
     }
   ],
   "eras": [
@@ -537,27 +589,40 @@
             {
               "type": "dialogue",
               "source": "Hyetta",
-              "quote": "All that there is came from the One Great. Then came fractures, and births, and souls."
+              "quote": "All that there is came from the One Great. Then came fractures, and births, and souls.",
+              "speaker_id": "hyetta",
+              "line_ids": [
+                310053040,
+                310053050
+              ]
             },
             {
               "type": "dialogue",
               "source": "Count Ymir",
-              "quote": "Long ago, we began as stardust, born of a great rupture far across the skies. We, too, are children of the Greater Will."
+              "quote": "Long ago, we began as stardust, born of a great rupture far across the skies. We, too, are children of the Greater Will.",
+              "speaker_id": "ymir",
+              "line_ids": [
+                1200500030,
+                1200500040
+              ]
             },
             {
               "type": "item",
               "source": "Remembrance of the Mother of Fingers",
-              "quote": "The mother of all Two Fingers and Fingercreepers was in turn a magnificently gleaming daughter of the Greater Will, and the first shooting star to fall upon the Lands Between."
+              "quote": "The mother of all Two Fingers and Fingercreepers was in turn a magnificently gleaming daughter of the Greater Will, and the first shooting star to fall upon the Lands Between.",
+              "item_id": "goods_2002909"
             },
             {
               "type": "item",
               "source": "Elden Stars",
-              "quote": "It is said that long ago, the Greater Will sent a golden star bearing a beast into the Lands Between, which would later become the Elden Ring."
+              "quote": "It is said that long ago, the Greater Will sent a golden star bearing a beast into the Lands Between, which would later become the Elden Ring.",
+              "item_id": "goods_6720"
             },
             {
               "type": "item",
               "source": "Staff of the Great Beyond",
-              "quote": "The Mother received signs from the Greater Will from the beyond of the microcosm. Despite being broken and abandoned, she kept waiting for another message to come."
+              "quote": "The Mother received signs from the Greater Will from the beyond of the microcosm. Despite being broken and abandoned, she kept waiting for another message to come.",
+              "item_id": "weapon_33510000"
             }
           ]
         },
@@ -576,22 +641,26 @@
             {
               "type": "item",
               "source": "Aspects of the Crucible: Horns",
-              "quote": "This is a manifestation of the Erdtree's primal vital energies—an aspect of the primordial crucible, where all life was once blended together."
+              "quote": "This is a manifestation of the Erdtree's primal vital energies—an aspect of the primordial crucible, where all life was once blended together.",
+              "item_id": "goods_7510"
             },
             {
               "type": "item",
               "source": "Rauh Burrow",
-              "quote": "Relic found at the ancient ruins of Rauh. In the center of the stone is a small nest-like hole. Once this is inhabited by a sprite, the stone can be used as a ritual implement."
+              "quote": "Relic found at the ancient ruins of Rauh. In the center of the stone is a small nest-like hole. Once this is inhabited by a sprite, the stone can be used as a ritual implement.",
+              "item_id": "goods_2020029"
             },
             {
               "type": "item",
               "source": "Taylew the Golem Smith",
-              "quote": "Taylew was said to be the runt of the litter and the first to stop moving, but it was he who became the guardian deity of smithery."
+              "quote": "Taylew was said to be the runt of the litter and the first to stop moving, but it was he who became the guardian deity of smithery.",
+              "item_id": "goods_2212000"
             },
             {
               "type": "item",
               "source": "Antiquity Scholar's Cookbook [1]",
-              "quote": "A record of crafting techniques left by the hornsent academics who studied the ancient ruins of Rauh. Details techniques for working with sprites thought lost to antiquity."
+              "quote": "A record of crafting techniques left by the hornsent academics who studied the ancient ruins of Rauh. Details techniques for working with sprites thought lost to antiquity.",
+              "item_id": "goods_2009341"
             }
           ]
         },
@@ -611,22 +680,31 @@
             {
               "type": "item",
               "source": "Remembrance of the Dragonlord",
-              "quote": "The Dragonlord whose seat lies at the heart of the storm beyond time is said to have been Elden Lord in the age before the Erdtree. Once his god was fled, the lord continued to await its return."
+              "quote": "The Dragonlord whose seat lies at the heart of the storm beyond time is said to have been Elden Lord in the age before the Erdtree. Once his god was fled, the lord continued to await its return.",
+              "item_id": "goods_2958"
             },
             {
               "type": "dialogue",
               "source": "Dragon Communion Priestess Florissax",
-              "quote": "In a time long past, Bayle turned upon the Dragonlord. The foul traitor assailed our master and inflicted a grievous wound, only to make a hasty retreat. ...Becoming a sworn enemy of the brood."
+              "quote": "In a time long past, Bayle turned upon the Dragonlord. The foul traitor assailed our master and inflicted a grievous wound, only to make a hasty retreat. ...Becoming a sworn enemy of the brood.",
+              "speaker_id": "florissax",
+              "line_ids": [
+                1060300000,
+                1060300010,
+                1060300020
+              ]
             },
             {
               "type": "item",
               "source": "Gravel Stone Seal",
-              "quote": "Sacred seal made from Gravel Stone thought to be an ancient dragon scale. Enhances Dragon Cult incantations of the Royal Capital. The worship of the ancient dragons does not conflict with belief in the Erdtree. After all, this seal, and lightning itself, are both imbued with gold."
+              "quote": "Sacred seal made from Gravel Stone thought to be an ancient dragon scale. Enhances Dragon Cult incantations of the Royal Capital. The worship of the ancient dragons does not conflict with belief in the Erdtree. After all, this seal, and lightning itself, are both imbued with gold.",
+              "item_id": "weapon_34030000"
             },
             {
               "type": "item",
               "source": "Rock Heart",
-              "quote": "Heart consumed in the ancient, original form of Dragon Communion. Use while disrobed to turn one's human flesh into an ancient dragon. The change cannot be undone except by death. Using this heart while already transformed temporarily boosts Dragon Communion incantations. The last thing the partaker saw with human eyes was a sunset, its colors faded and tarnished—a remote thing from eternity."
+              "quote": "Heart consumed in the ancient, original form of Dragon Communion. Use while disrobed to turn one's human flesh into an ancient dragon. The change cannot be undone except by death. Using this heart while already transformed temporarily boosts Dragon Communion incantations. The last thing the partaker saw with human eyes was a sunset, its colors faded and tarnished—a remote thing from eternity.",
+              "item_id": "goods_2002010"
             }
           ]
         },
@@ -646,22 +724,26 @@
             {
               "type": "item",
               "source": "Fingerslayer Blade",
-              "quote": "The hidden treasure of the Eternal City of Nokron; a blade said to have been born of a corpse. This blood-drenched fetish is proof of the high treason committed by the Eternal City and symbolizes its downfall. Cannot be wielded by those without a fate, but is said to be able to harm the Greater Will and its vassals."
+              "quote": "The hidden treasure of the Eternal City of Nokron; a blade said to have been born of a corpse. This blood-drenched fetish is proof of the high treason committed by the Eternal City and symbolizes its downfall. Cannot be wielded by those without a fate, but is said to be able to harm the Greater Will and its vassals.",
+              "item_id": "goods_8159"
             },
             {
               "type": "item",
               "source": "Moon of Nokstella",
-              "quote": "This talisman represents the lost black moon. The moon of Nokstella was the guide of countless stars."
+              "quote": "This talisman represents the lost black moon. The moon of Nokstella was the guide of countless stars.",
+              "item_id": "accessory_1140"
             },
             {
               "type": "item",
               "source": "Nox Mirrorhelm",
-              "quote": "Worn by those committed to high treason, it wards off the intervention of the Greater Will and its vassal Fingers."
+              "quote": "Worn by those committed to high treason, it wards off the intervention of the Greater Will and its vassal Fingers.",
+              "item_id": "protector_1300000"
             },
             {
               "type": "item",
               "source": "Frozen Lightning Spear",
-              "quote": "The Dragonkin were born in the Eternal City, where they knew no true sky, nor true lightning. Instead, ice lightning was their weapon."
+              "quote": "The Dragonkin were born in the Eternal City, where they knew no true sky, nor true lightning. Instead, ice lightning was their weapon.",
+              "item_id": "goods_6921"
             }
           ]
         },
@@ -681,22 +763,26 @@
             {
               "type": "item",
               "source": "Founding Rain of Stars",
-              "quote": "Thought to be the founding glintstone sorcery. The glimpse of the primeval current that the astrologer saw became real, and the stars' amber rained down on this land."
+              "quote": "Thought to be the founding glintstone sorcery. The glimpse of the primeval current that the astrologer saw became real, and the stars' amber rained down on this land.",
+              "item_id": "goods_4210"
             },
             {
               "type": "item",
               "source": "Sword of Night and Flame",
-              "quote": "Astrologers, who preceded the sorcerers, established themselves in mountaintops that nearly touched the sky, and considered the Fire Giants their neighbors."
+              "quote": "Astrologers, who preceded the sorcerers, established themselves in mountaintops that nearly touched the sky, and considered the Fire Giants their neighbors.",
+              "item_id": "weapon_2140000"
             },
             {
               "type": "item",
               "source": "Twinbird Kite Shield",
-              "quote": "Shield featuring a vividly painted twinbird. The twinbird is said to be the envoy of an outer god, and mother of the Deathbirds."
+              "quote": "Shield featuring a vividly painted twinbird. The twinbird is said to be the envoy of an outer god, and mother of the Deathbirds.",
+              "item_id": "weapon_31090000"
             },
             {
               "type": "item",
               "source": "Explosive Ghostflame",
-              "quote": "In the time when there was no Erdtree, death was burned in ghostflame. Deathbirds were the keepers of that fire."
+              "quote": "In the time when there was no Erdtree, death was burned in ghostflame. Deathbirds were the keepers of that fire.",
+              "item_id": "goods_5010"
             }
           ]
         }
@@ -761,22 +847,26 @@
             {
               "type": "item",
               "source": "Spira",
-              "quote": "The spiral is a normalized Crucible current that, one day, will form a column that stretches to the gods."
+              "quote": "The spiral is a normalized Crucible current that, one day, will form a column that stretches to the gods.",
+              "item_id": "goods_2007720"
             },
             {
               "type": "item",
               "source": "Euporia",
-              "quote": "Twinblade symbolizing abundance. The secret treasure of the tower. Though the blades, fashioned from golden shoots, are largely wilted and darkened, their luster can be restored by dealing damage to foes."
+              "quote": "Twinblade symbolizing abundance. The secret treasure of the tower. Though the blades, fashioned from golden shoots, are largely wilted and darkened, their luster can be restored by dealing damage to foes.",
+              "item_id": "weapon_10500000"
             },
             {
               "type": "item",
               "source": "Enraged Divine Beast",
-              "quote": "Divine beasts are messengers of the heavens, and their rage mirrors the tumult of the skies, of which storms are the pinnacle."
+              "quote": "Divine beasts are messengers of the heavens, and their rage mirrors the tumult of the skies, of which storms are the pinnacle.",
+              "item_id": "accessory_8180"
             },
             {
               "type": "item",
               "source": "Greatsword of Damnation",
-              "quote": "Golden greatsword that once pierced the body of Midra, master of the manse. Used by the hornsent in the execution of a damnation like no other."
+              "quote": "Golden greatsword that once pierced the body of Midra, master of the manse. Used by the hornsent in the execution of a damnation like no other.",
+              "item_id": "weapon_3510000"
             }
           ]
         },
@@ -794,22 +884,26 @@
             {
               "type": "item",
               "source": "Tooth Whip",
-              "quote": "Whip bestrewn with rotting, misshapen teeth. Filthy and seething with disease, the teeth are embedded in the whip and dose the victim with deadly poison upon each strike. As the wounds ripen they grow inflamed and ooze pus. The flesh of shamans was said to meld harmoniously with others."
+              "quote": "Whip bestrewn with rotting, misshapen teeth. Filthy and seething with disease, the teeth are embedded in the whip and dose the victim with deadly poison upon each strike. As the wounds ripen they grow inflamed and ooze pus. The flesh of shamans was said to meld harmoniously with others.",
+              "item_id": "weapon_20500000"
             },
             {
               "type": "item",
               "source": "Caterpillar Mask",
-              "quote": "Grotesque mask constructed from countless solidified caterpillars. A ritual implement of the greater potentates of Bonny Village. Used to ward off thoughts of impurity, doubt, temptation, and other wickednesses one is vulnerable to while absorbed in divine ritual."
+              "quote": "Grotesque mask constructed from countless solidified caterpillars. A ritual implement of the greater potentates of Bonny Village. Used to ward off thoughts of impurity, doubt, temptation, and other wickednesses one is vulnerable to while absorbed in divine ritual.",
+              "item_id": "protector_5070000"
             },
             {
               "type": "item",
               "source": "Greatjar",
-              "quote": "They offer their prayers to the innards of the greatjars, such that they might be reborn one day into sainthood. This is the cycle of death and rebirth, taken into the hands of mortal men."
+              "quote": "They offer their prayers to the innards of the greatjars, such that they might be reborn one day into sainthood. This is the cycle of death and rebirth, taken into the hands of mortal men.",
+              "item_id": "protector_5320000"
             },
             {
               "type": "item",
               "source": "Innard Meat",
-              "quote": "Scraps of flesh for filling great jars. Rancorous spirits cling to the pinkish-red, twitching meat. Throw at enemies to inflict damage. This is what becomes of the condemned, who get sliced up and stuffed into jars to become saints instead."
+              "quote": "Scraps of flesh for filling great jars. Rancorous spirits cling to the pinkish-red, twitching meat. Throw at enemies to inflict damage. This is what becomes of the condemned, who get sliced up and stuffed into jars to become saints instead.",
+              "item_id": "goods_2001700"
             }
           ]
         },
@@ -828,30 +922,40 @@
             {
               "type": "item",
               "source": "Secret Rite Scroll",
-              "quote": "\"A lord will usher in a god's return, and the lord's soul will require a vessel.\""
+              "quote": "\"A lord will usher in a god's return, and the lord's soul will require a vessel.\"",
+              "item_id": "goods_2008014"
             },
             {
               "type": "item",
               "source": "Minor Erdtree",
-              "quote": "Secret incantation of Queen Marika. Only the kindness of gold, without Order. Creates a small, illusory Erdtree that continuously restores the HP of nearby allies. Marika bathed the village of her home in gold, knowing full well that there was no one to heal."
+              "quote": "Secret incantation of Queen Marika. Only the kindness of gold, without Order. Creates a small, illusory Erdtree that continuously restores the HP of nearby allies. Marika bathed the village of her home in gold, knowing full well that there was no one to heal.",
+              "item_id": "goods_2006670"
             },
             {
               "type": "item",
               "source": "Golden Braid",
-              "quote": "A braid of golden hair, cut loose. Queen Marika's offering to the Grandmother. Boosts holy damage negation by the utmost. What was her prayer? Her wish, her confession? There is no one left to answer, and Marika never returned home again."
+              "quote": "A braid of golden hair, cut loose. Queen Marika's offering to the Grandmother. Boosts holy damage negation by the utmost. What was her prayer? Her wish, her confession? There is no one left to answer, and Marika never returned home again.",
+              "item_id": "accessory_7120"
             },
             {
               "type": "dialogue",
               "source": "Count Ymir",
-              "quote": "He knew that his bloodline was tainted. His roots mired in madness. A tragedy if ever there was one. That he would feel compelled to renounce everything. When the blame...lay squarely with the mother."
+              "quote": "He knew that his bloodline was tainted. His roots mired in madness. A tragedy if ever there was one. That he would feel compelled to renounce everything. When the blame...lay squarely with the mother.",
+              "speaker_id": "ymir",
+              "line_ids": [
+                1200900010,
+                1200900020,
+                1200900030,
+                1200900040
+              ]
             }
           ]
         },
         {
           "id": "era2_ch4_twin_trees_and_hidden_children",
-          "title": "Chapter II.4 — Twin Trees of Gold and Shadow, and the Cursed Birth of Messmer and Melina",
+          "title": "Chapter II.4 — Two trees and two visions of fire",
           "dlc": "Both",
-          "content": "Marika's apotheosis at the Gate of Divinity transformed the Primordial Crucible itself. Channeling the Elden Ring's vital energies into a single towering axis above the future site of Leyndell (and directly atop the buried Greatroots of the Nameless Eternal City), she raised the Golden Erdtree—a radiant world-tree pouring blessings of golden sap upon those admitted into her nascent Order. Yet metaphysics in Elden Ring obeys a strict conservation of shadow: one cannot distil pure, unchanging Order out of the wild Crucible without precipitating everything dark, chaotic, and repressed that Order rejects. Thus alongside the Erdtree sprouted the Scadutree (*Kageju*, 'Shadow Tree')—a dual-trunked, twisting colossus bleeding golden sap as one spiraling trunk strangles the other. As the Remembrance of the Shadow Sunflower states verbatim: 'The Scadutree is the shadow of the Erdtree. Born of dark notions that bear no sense of Order, that twist and bend its stock, rendering it brittle.'\n\nThat same duality manifested immediately within Queen Marika's earliest hidden children: Messmer and his younger sister Melina. Born with Radagon's unmistakable red hair (and in Melina's case, pale rose-red tresses), both siblings entered existence marked by fire—the singular element fatal to a wooden world-tree. Inside Messmer writhed an even darker horror: the Base or Abyssal Serpent (*Naraku no Hebi*), an entity 'shorn of light' that gnawed constantly at his inner kindling and infused his flames with writhing black shadow. Though two wise winged serpents accompanied Messmer as loyal guardians to help keep the Base Serpent in check (Winged Serpent Helm, Messmer's Helm), Marika herself was gripped by maternal dread. As the Remembrance of the Impaler recounts: 'A malevolent snake writhed within Messmer, and so his very mother plucked out his eye and put in its place a seal of grace.'\n\nSoon afterward came Messmer's younger sister, linked irrevocably to him by Messmer's Kindling: 'Messmer, much like his younger sister, bore a vision of fire.' Whereas Messmer despised his own serpent-eaten flame ('Time and time again he hoped to rid himself of it, but ever did it burn,' per Messmer's Orb) and clung desperately to his mother's approval—commissioning white-remedy physicians at Shadow Keep to soothe the jarred Shamans his mother mourned—Melina's destiny led down a different, hidden path: rendered 'burned and bodiless' at the foot of the Erdtree, bearing a claw-marked seal over her own gloam-violet left eye, and preserved in spirit to serve centuries later as the Kindling Maiden.\n\nCrucially, before Marika dropped the veil that erased Messmer from Leyndell's public annals, Messmer lived openly within the royal family circle long enough to forge lifelong bonds across the Lands Between. Alongside his cursed Albinauric comrade Commander Gaius—a fellow student of Sellia's alabaster gravity master—Messmer acted 'as elder brothers to the lion' (young General Radahn), inspiring Leyndell noble houses so deeply that Fire Knights like Hilde, Kood, Wego, and Salza abandoned aristocratic privilege to wear his reviled serpent crest, while Carian Princess Rellana, younger sister of Queen Rennala, surrendered her lunar birthright (gifted a lustrous lock of hair by Rennala herself) to stand forever as the Sword of Messmer.",
+          "content": "The Remembrance of the Shadow Sunflower calls the Scadutree the shadow of the Erdtree. Its twisting trunks are an unsettling counterpart to the single golden tree above Leyndell. Reading them as two sides of Marika’s Order helps explain the image, though the description does not say when either tree grew.\n\nMessmer carries his own uneasy pairing. His helm names the winged serpents who guard him against the serpent within. His orb preserves a more personal detail. For all the destruction he would bring with his flame, he once longed to be rid of it.\n\nHis kindling introduces a younger sister with a similar vision of fire. Melina makes a compelling candidate because her journey leads to the Forge of the Giants. The family connection remains an inference.\n\nBefore the crusade there were other ties to the Lands Between. Rellana left her Carian birthright to stand with Messmer. The lock of hair her sister gave her makes that departure feel less like the fall of a dynasty and more like a private farewell.",
           "key_figures": [
             "Queen Marika the Eternal",
             "Messmer the Impaler",
@@ -864,22 +968,32 @@
             {
               "type": "item",
               "source": "Remembrance of the Shadow Sunflower",
-              "quote": "The Scadutree is the shadow of the Erdtree. Born of dark notions that bear no sense of Order, that twist and bend its stock, rendering it brittle."
+              "quote": "The Scadutree is the shadow of the Erdtree. Born of dark notions that bear no sense of Order, that twist and bend its stock, rendering it brittle.",
+              "item_id": "goods_2002902"
             },
             {
               "type": "item",
               "source": "Messmer's Helm",
-              "quote": "The winged snakes were Messmer's constant companions. They were there when the base serpent was sealed away behind his eye. They were there through his eternity of suffering."
+              "quote": "The winged snakes were Messmer's constant companions. They were there when the base serpent was sealed away behind his eye. They were there through his eternity of suffering.",
+              "item_id": "protector_5220000"
+            },
+            {
+              "type": "item",
+              "source": "Messmer's Kindling",
+              "quote": "The kindling that burned inside Messmer the Impaler. A dark thing, eaten away at by a wicked serpent. Burns the sealing tree said to be found at the old Rauh ruins. Messmer, much like his younger sister, bore a vision of fire.",
+              "item_id": "goods_2008021"
             },
             {
               "type": "item",
               "source": "Messmer's Orb",
-              "quote": "Messmer despised his own fire. Time and time again he hoped to rid himself of it, but ever did it burn."
+              "quote": "Messmer despised his own fire. Time and time again he hoped to rid himself of it, but ever did it burn.",
+              "item_id": "goods_2007820"
             },
             {
               "type": "item",
               "source": "Remembrance of the Twin Moon Knight",
-              "quote": "Once a Carian princess, Rellana disavowed her birthright and chose to stand at Messmer's side instead, knowing full well that not even the brilliance of the moon could grant him succor. Before long, she became known as the Sword of Messmer."
+              "quote": "Once a Carian princess, Rellana disavowed her birthright and chose to stand at Messmer's side instead, knowing full well that not even the brilliance of the moon could grant him succor. Before long, she became known as the Sword of Messmer.",
+              "item_id": "goods_2002903"
             }
           ]
         },
@@ -900,22 +1014,26 @@
             {
               "type": "item",
               "source": "Remembrance of the Dancing Lion",
-              "quote": "When the Impaler's army assailed the tower, the ritual of the lion dance was turned toward martial ends—its divinity, its fury, its light-footed beauty."
+              "quote": "When the Impaler's army assailed the tower, the ritual of the lion dance was turned toward martial ends—its divinity, its fury, its light-footed beauty.",
+              "item_id": "goods_2002905"
             },
             {
               "type": "item",
               "source": "Mantle of Thorns",
-              "quote": "The image of the misshapen Scadutree is an edict: Spurn all that exists. Wound all that exists. For we have been abandoned."
+              "quote": "The image of the misshapen Scadutree is an edict: Spurn all that exists. Wound all that exists. For we have been abandoned.",
+              "item_id": "goods_2004900"
             },
             {
               "type": "item",
               "source": "Remembrance of the Saint of the Bud",
-              "quote": "After the church was burned to the ground, Romina discovered a twisted divine element, which she weaved into the baleful scarlet rot."
+              "quote": "After the church was burned to the ground, Romina discovered a twisted divine element, which she weaved into the baleful scarlet rot.",
+              "item_id": "goods_2002904"
             },
             {
               "type": "item",
               "source": "Outer God Heirloom",
-              "quote": "The clan, who lost everything in the great fires, peered upon the corpse of their ancestor, normally an act of sanctity, and saw in its shadow a twisted deity. The clan had suffered such torment that the horrible thing was taken as an object of worship."
+              "quote": "The clan, who lost everything in the great fires, peered upon the corpse of their ancestor, normally an act of sanctity, and saw in its shadow a twisted deity. The clan had suffered such torment that the horrible thing was taken as an object of worship.",
+              "item_id": "accessory_8020"
             }
           ]
         }
@@ -979,17 +1097,20 @@
             {
               "type": "item",
               "source": "Godfrey Icon",
-              "quote": "A legendary talisman depicting the Elden Lord Godfrey. Raises charge attack power of sorceries, incantations, and skills. Godfrey was a ferocious warrior. When he vowed to become a lord, he took the Beast Regent Serosh upon his back to suppress the ceaseless lust for battle that raged within."
+              "quote": "A legendary talisman depicting the Elden Lord Godfrey. Raises charge attack power of sorceries, incantations, and skills. Godfrey was a ferocious warrior. When he vowed to become a lord, he took the Beast Regent Serosh upon his back to suppress the ceaseless lust for battle that raged within.",
+              "item_id": "accessory_3090"
             },
             {
               "type": "item",
               "source": "Talisman of Lord's Bestowal",
-              "quote": "A talisman depicting Godfrey, first Elden lord, receiving the precious sap. Increases poise after using a flask of tears. The Lord accepted the sap stoically, without any sign of wavering. No wonder Lord of the Erdtree casts a long shadow over the lands."
+              "quote": "A talisman depicting Godfrey, first Elden lord, receiving the precious sap. Increases poise after using a flask of tears. The Lord accepted the sap stoically, without any sign of wavering. No wonder Lord of the Erdtree casts a long shadow over the lands.",
+              "item_id": "accessory_8200"
             },
             {
               "type": "item",
               "source": "Crucible Axe Helm",
-              "quote": "Helm of the Crucible Knights who served Godfrey, the first Elden Lord. The axe ornamentation is the knight Ordovis's mark, displayed also by his men. Holds the power of the crucible of life, the primordial form of the Erdtree. Strengthens Aspects of the Crucible incantations."
+              "quote": "Helm of the Crucible Knights who served Godfrey, the first Elden Lord. The axe ornamentation is the knight Ordovis's mark, displayed also by his men. Holds the power of the crucible of life, the primordial form of the Erdtree. Strengthens Aspects of the Crucible incantations.",
+              "item_id": "protector_570000"
             }
           ]
         },
@@ -1009,23 +1130,32 @@
           "citations": [
             {
               "type": "dialogue",
-              "source": "Melina",
-              "quote": "Put the Giants to the sword, and confine the flame atop the mount. Let a new epoch begin. An epoch glistening with life. Brandish the Elden Ring, for the Age of the Erdtree!"
+              "source": "Queen Marika via Melina",
+              "quote": "Put the Giants to the sword, and confine the flame atop the mount. Let a new epoch begin. An epoch glistening with life. Brandish the Elden Ring, for the Age of the Erdtree!",
+              "speaker_id": "marika",
+              "line_ids": [
+                100104030,
+                100104040,
+                100104050
+              ]
             },
             {
               "type": "item",
               "source": "Remembrance of the Fire Giant",
-              "quote": "The Fire Giant is a survivor of the War against the Giants. Upon realizing the flames of their forge would never die, Queen Marika marked him with a curse. \"O trifling giant, mayest thou tend thy flame for eternity.\""
+              "quote": "The Fire Giant is a survivor of the War against the Giants. Upon realizing the flames of their forge would never die, Queen Marika marked him with a curse. \"O trifling giant, mayest thou tend thy flame for eternity.\"",
+              "item_id": "goods_2961"
             },
             {
               "type": "item",
               "source": "Flame of the Fell God",
-              "quote": "Arghanthy, the chief guardian of the Flame, had kept this incantation a well-kept secret until it was stolen by Adan. The fell god still lurks within the Fire Giants."
+              "quote": "Arghanthy, the chief guardian of the Flame, had kept this incantation a well-kept secret until it was stolen by Adan. The fell god still lurks within the Fire Giants.",
+              "item_id": "goods_6110"
             },
             {
               "type": "item",
               "source": "One-Eyed Shield",
-              "quote": "Once worshipped by the giants, this evil deity is believed to have been slain by Queen Marika."
+              "quote": "Once worshipped by the giants, this evil deity is believed to have been slain by Queen Marika.",
+              "item_id": "weapon_32150000"
             }
           ]
         },
@@ -1043,17 +1173,20 @@
             {
               "type": "item",
               "source": "Elden Lord Crown",
-              "quote": "The age of the Erdtree began amongst conflict, when Godfrey was lord of the battlefield. He led the War against the Giants. Faced the Storm Lord, alone."
+              "quote": "The age of the Erdtree began amongst conflict, when Godfrey was lord of the battlefield. He led the War against the Giants. Faced the Storm Lord, alone.",
+              "item_id": "protector_460000"
             },
             {
               "type": "item",
               "source": "The Stormhawk King",
-              "quote": "Ashes of a hawk revered by all others as sovereign back in the days when Stormveil's winds still raged like no other. This ancient monarch is proud however, refusing to answer anyone's summons."
+              "quote": "Ashes of a hawk revered by all others as sovereign back in the days when Stormveil's winds still raged like no other. This ancient monarch is proud however, refusing to answer anyone's summons.",
+              "item_id": "goods_8194"
             },
             {
               "type": "item",
               "source": "Grafted Blade Greatsword",
-              "quote": "The storied sword of Castle Morne. A revenger's weapon, it is burdened with oceans of anger and regret. One of the legendary armaments. A lone surviving champion from a country now vanished was so determined to continue fighting that he claimed the swords of an entire clan of warriors."
+              "quote": "The storied sword of Castle Morne. A revenger's weapon, it is burdened with oceans of anger and regret. One of the legendary armaments. A lone surviving champion from a country now vanished was so determined to continue fighting that he claimed the swords of an entire clan of warriors.",
+              "item_id": "weapon_4100000"
             }
           ]
         },
@@ -1075,17 +1208,20 @@
             {
               "type": "item",
               "source": "Remembrance of the Full Moon Queen",
-              "quote": "In her youth, Rennala was a prominent champion who charmed the academy with her lunar magic, becoming its master. She also led the Glintstone Knights and established the house of Caria as royalty."
+              "quote": "In her youth, Rennala was a prominent champion who charmed the academy with her lunar magic, becoming its master. She also led the Glintstone Knights and established the house of Caria as royalty.",
+              "item_id": "goods_2959"
             },
             {
               "type": "item",
               "source": "Celestial Dew",
-              "quote": "A hidden Tear found in the Eternal City. Also known as a Night Tear. Allows one to carry out an Absolution at the Church of Vows, reversing all antagonizations. Once upon a time, the stars of the night sky guided fate, and this is a recollection of those times."
+              "quote": "A hidden Tear found in the Eternal City. Also known as a Night Tear. Allows one to carry out an Absolution at the Church of Vows, reversing all antagonizations. Once upon a time, the stars of the night sky guided fate, and this is a recollection of those times.",
+              "item_id": "goods_2130"
             },
             {
               "type": "item",
               "source": "Radagon Icon",
-              "quote": "As the husband of Rennala of Caria, the red-haired Radagon studied sorcery, and as the husband of Queen Marika, he studied incantations. Thus did the hero aspire to be complete."
+              "quote": "As the husband of Rennala of Caria, the red-haired Radagon studied sorcery, and as the husband of Queen Marika, he studied incantations. Thus did the hero aspire to be complete.",
+              "item_id": "accessory_3070"
             }
           ]
         },
@@ -1105,22 +1241,36 @@
             {
               "type": "item",
               "source": "Elden Lord Crown",
-              "quote": "And then, there came a moment. When his last worthy enemy fell. And it was then, as the story is told, that the hue of Lord Godfrey's eyes faded."
+              "quote": "And then, there came a moment. When his last worthy enemy fell. And it was then, as the story is told, that the hue of Lord Godfrey's eyes faded.",
+              "item_id": "protector_460000"
             },
             {
               "type": "dialogue",
-              "source": "Melina",
-              "quote": "My Lord, and thy warriors. I divest each of thee of thy grace. With thine eyes dimmed, ye will be driven from the Lands Between. Ye will wage war in a land afar, where ye will live, and die."
+              "source": "Queen Marika via Melina",
+              "quote": "My Lord, and thy warriors. I divest each of thee of thy grace. With thine eyes dimmed, ye will be driven from the Lands Between. Ye will wage war in a land afar, where ye will live, and die.",
+              "speaker_id": "marika",
+              "line_ids": [
+                100041010,
+                100041020,
+                100041030
+              ]
             },
             {
               "type": "dialogue",
-              "source": "Melina",
-              "quote": "Then, after thy death, I will give back what I once claimed. Return to the Lands Between, wage war, and brandish the Elden Ring. Grow strong in the face of death. Warriors of my lord. Lord Godfrey."
+              "source": "Queen Marika via Melina",
+              "quote": "Then, after thy death, I will give back what I once claimed. Return to the Lands Between, wage war, and brandish the Elden Ring. Grow strong in the face of death. Warriors of my lord. Lord Godfrey.",
+              "speaker_id": "marika",
+              "line_ids": [
+                100044010,
+                100044020,
+                100044030
+              ]
             },
             {
               "type": "item",
               "source": "Remembrance of Hoarah Loux",
-              "quote": "When Godfrey, first Elden Lord was robbed of his grace, becoming Tarnished, he took with him his kinfolk and left the Lands Between. After the Long March of the Tarnished came to an end, Godfrey divested himself of kingship, becoming a simple warrior once more."
+              "quote": "When Godfrey, first Elden Lord was robbed of his grace, becoming Tarnished, he took with him his kinfolk and left the Lands Between. After the Long March of the Tarnished came to an end, Godfrey divested himself of kingship, becoming a simple warrior once more.",
+              "item_id": "goods_2957"
             }
           ]
         }
@@ -1181,23 +1331,32 @@
           "citations": [
             {
               "type": "dialogue",
-              "source": "Melina",
-              "quote": "I declare mine intent, to search the depths of the Golden Order. Through understanding of the proper way, our faith, our grace, is increased. Those blissful early days of blind belief are long past."
+              "source": "Queen Marika via Melina",
+              "quote": "I declare mine intent, to search the depths of the Golden Order. Through understanding of the proper way, our faith, our grace, is increased. Those blissful early days of blind belief are long past.",
+              "speaker_id": "marika",
+              "line_ids": [
+                100103010,
+                100103020,
+                100103030
+              ]
             },
             {
               "type": "item",
               "source": "Golden Order Seal",
-              "quote": "A formless sacred seal depicting the ceremonial observation of Order. Enhances Golden Order Fundamentalist incantations. Fundamentalism is scholarship in all but name. Scales incantations using both intelligence and faith."
+              "quote": "A formless sacred seal depicting the ceremonial observation of Order. Enhances Golden Order Fundamentalist incantations. Fundamentalism is scholarship in all but name. Scales incantations using both intelligence and faith.",
+              "item_id": "weapon_34060000"
             },
             {
               "type": "item",
               "source": "Law of Causality",
-              "quote": "One of the incantations of the Golden Order fundamentalists. One of the key fundamentals. Manifests a small ring of causality within that allows the caster to automatically retaliate upon receiving a certain number of blows. The fundamentalists describe the Golden Order through the powers of regression and causality. Causality is the pull between meanings; that which links all things in a chain of relation."
+              "quote": "One of the incantations of the Golden Order fundamentalists. One of the key fundamentals. Manifests a small ring of causality within that allows the caster to automatically retaliate upon receiving a certain number of blows. The fundamentalists describe the Golden Order through the powers of regression and causality. Causality is the pull between meanings; that which links all things in a chain of relation.",
+              "item_id": "goods_6760"
             },
             {
               "type": "item",
               "source": "Bloodboon",
-              "quote": "The mother of truth craves wounds. When Mohg stood before her, deep underground, his accursed blood erupted with fire, and he was besotted with the defilement that he was born into."
+              "quote": "The mother of truth craves wounds. When Mohg stood before her, deep underground, his accursed blood erupted with fire, and he was besotted with the defilement that he was born into.",
+              "item_id": "goods_6310"
             }
           ]
         },
@@ -1217,17 +1376,20 @@
             {
               "type": "item",
               "source": "Lightning Spear",
-              "quote": "Long ago, Godwyn the Golden defeated the ancient dragon Fortissax, and befriended his fallen foe—an event that gave rise to the ancient dragon cult in the capital."
+              "quote": "Long ago, Godwyn the Golden defeated the ancient dragon Fortissax, and befriended his fallen foe—an event that gave rise to the ancient dragon cult in the capital.",
+              "item_id": "goods_6900"
             },
             {
               "type": "item",
               "source": "Fortissax's Lightning Spear",
-              "quote": "During the War of the Ancient Dragons, these twin red lightning stakes were the hallmark of one ancient dragon who was called the mightiest boulderstone."
+              "quote": "During the War of the Ancient Dragons, these twin red lightning stakes were the hallmark of one ancient dragon who was called the mightiest boulderstone.",
+              "item_id": "goods_6941"
             },
             {
               "type": "item",
               "source": "Gravel Stone Seal",
-              "quote": "Sacred seal made from Gravel Stone thought to be an ancient dragon scale. Enhances Dragon Cult incantations of the Royal Capital. The worship of the ancient dragons does not conflict with belief in the Erdtree. After all, this seal, and lightning itself, are both imbued with gold."
+              "quote": "Sacred seal made from Gravel Stone thought to be an ancient dragon scale. Enhances Dragon Cult incantations of the Royal Capital. The worship of the ancient dragons does not conflict with belief in the Erdtree. After all, this seal, and lightning itself, are both imbued with gold.",
+              "item_id": "weapon_34030000"
             }
           ]
         },
@@ -1248,22 +1410,26 @@
             {
               "type": "item",
               "source": "Remembrance of the Rot Goddess",
-              "quote": "Miquella and Malenia are both the children of a single god. As such they are both Empyreans, but suffered afflictions from birth. One was cursed with eternal childhood, and the other harbored rot within."
+              "quote": "Miquella and Malenia are both the children of a single god. As such they are both Empyreans, but suffered afflictions from birth. One was cursed with eternal childhood, and the other harbored rot within.",
+              "item_id": "goods_2954"
             },
             {
               "type": "item",
               "source": "Blue Dancer Charm",
-              "quote": "The dancer in blue represents a fairy, who in legend bestowed a flowing sword upon a blind swordsman. Blade in hand, the swordsman sealed away an ancient god—a god that was Rot itself."
+              "quote": "The dancer in blue represents a fairy, who in legend bestowed a flowing sword upon a blind swordsman. Blade in hand, the swordsman sealed away an ancient god—a god that was Rot itself.",
+              "item_id": "accessory_2110"
             },
             {
               "type": "item",
               "source": "Prosthesis-Wearer Heirloom",
-              "quote": "Though born into the accursed rot, when the young girl encountered her mentor and his flowing blade, she gained wings of unparalleled strength."
+              "quote": "Though born into the accursed rot, when the young girl encountered her mentor and his flowing blade, she gained wings of unparalleled strength.",
+              "item_id": "accessory_1070"
             },
             {
               "type": "item",
               "source": "Haligtree Crest Surcoat",
-              "quote": "Though watered with Miquella's own blood since it was a sapling, the Haligtree ultimately failed to grow into an Erdtree."
+              "quote": "Though watered with Miquella's own blood since it was a sapling, the Haligtree ultimately failed to grow into an Erdtree.",
+              "item_id": "protector_1750100"
             }
           ]
         },
@@ -1283,17 +1449,20 @@
             {
               "type": "item",
               "source": "Remembrance of the Starscourge",
-              "quote": "The Red Lion General wielded gravitational powers which he learned in Sellia during his younger days. All so he would never have to abandon his beloved but scrawny steed."
+              "quote": "The Red Lion General wielded gravitational powers which he learned in Sellia during his younger days. All so he would never have to abandon his beloved but scrawny steed.",
+              "item_id": "goods_2951"
             },
             {
               "type": "item",
               "source": "Collapsing Stars",
-              "quote": "A gravitational technique mastered by the young Radahn. \"I thank you for your tutelage, for now I can challenge the stars.\""
+              "quote": "A gravitational technique mastered by the young Radahn. \"I thank you for your tutelage, for now I can challenge the stars.\"",
+              "item_id": "goods_4721"
             },
             {
               "type": "item",
               "source": "Serpent-Hunter",
-              "quote": "Thought to have been used to hunt an immortal great serpent in the distant past, it manifests a long blade of light when facing such a creature. When their master's heroic aspirations degenerated into mere greed, his men searched for a weapon with which they might halt their lord."
+              "quote": "Thought to have been used to hunt an immortal great serpent in the distant past, it manifests a long blade of light when facing such a creature. When their master's heroic aspirations degenerated into mere greed, his men searched for a weapon with which they might halt their lord.",
+              "item_id": "weapon_17030000"
             }
           ]
         },
@@ -1314,12 +1483,20 @@
             {
               "type": "item",
               "source": "Ranni's Dark Moon",
-              "quote": "This moon was encountered by a young Ranni, led by the hand of her mother, Rennala. What she beheld was cold, dark, and veiled in occult mystery."
+              "quote": "This moon was encountered by a young Ranni, led by the hand of her mother, Rennala. What she beheld was cold, dark, and veiled in occult mystery.",
+              "item_id": "goods_4361"
             },
             {
               "type": "dialogue",
-              "source": "Melina",
-              "quote": "Hear me, Demigods. My children beloved. Make of thyselves that which ye desire. Be it a Lord. Be it a God. But should ye fail to become aught at all, ye will be forsaken. Amounting only to sacrifices..."
+              "source": "Queen Marika via Melina",
+              "quote": "Hear me, Demigods. My children beloved. Make of thyselves that which ye desire. Be it a Lord. Be it a God. But should ye fail to become aught at all, ye will be forsaken. Amounting only to sacrifices...",
+              "speaker_id": "marika",
+              "line_ids": [
+                100101010,
+                100101020,
+                100101030,
+                100101040
+              ]
             }
           ]
         }
@@ -1385,17 +1562,20 @@
             {
               "type": "item",
               "source": "Maliketh's Black Blade",
-              "quote": "After a fragment of Death was stolen on that fateful night, Maliketh bound the blade within his own flesh, such that none might ever rob Death again."
+              "quote": "After a fragment of Death was stolen on that fateful night, Maliketh bound the blade within his own flesh, such that none might ever rob Death again.",
+              "item_id": "weapon_4020000"
             },
             {
               "type": "item",
               "source": "Black Knife",
-              "quote": "Dagger once belonging to one of the assassins who murdered Godwyn the Golden on the Night of the Black Knives. A ritual performed on the oddly misshapen blade imbued it with the power of the stolen Rune of Death."
+              "quote": "Dagger once belonging to one of the assassins who murdered Godwyn the Golden on the Night of the Black Knives. A ritual performed on the oddly misshapen blade imbued it with the power of the stolen Rune of Death.",
+              "item_id": "weapon_1010000"
             },
             {
               "type": "item",
               "source": "Cursemark of Death",
-              "quote": "This cursemark was carved at the moment of Death of the first demigod, and should have taken the shape of a circle. However, two demigods perished at the same time, breaking the cursemark into two half-wheels. Ranni was the first of the demigods whose flesh perished, while the Prince of Death perished in soul alone."
+              "quote": "This cursemark was carved at the moment of Death of the first demigod, and should have taken the shape of a circle. However, two demigods perished at the same time, breaking the cursemark into two half-wheels. Ranni was the first of the demigods whose flesh perished, while the Prince of Death perished in soul alone.",
+              "item_id": "goods_8191"
             }
           ]
         },
@@ -1415,17 +1595,25 @@
             {
               "type": "item",
               "source": "Prince of Death's Pustule",
-              "quote": "It is said that this pustule came from the visage of the Prince of Death, he who used to be called Godwyn. As First Dead of the demigods, it's said he's buried deep under the capital, at the Erdtree's roots."
+              "quote": "It is said that this pustule came from the visage of the Prince of Death, he who used to be called Godwyn. As First Dead of the demigods, it's said he's buried deep under the capital, at the Erdtree's roots.",
+              "item_id": "accessory_1190"
             },
             {
               "type": "dialogue",
-              "source": "Melina",
-              "quote": "O Radagon, leal hound of the Golden Order. Thou'rt yet to become me. Thou'rt yet to become a god. Let us be shattered, both. Mine other self."
+              "source": "Queen Marika via Melina",
+              "quote": "O Radagon, leal hound of the Golden Order. Thou'rt yet to become me. Thou'rt yet to become a god. Let us be shattered, both. Mine other self.",
+              "speaker_id": "marika",
+              "line_ids": [
+                100102010,
+                100102020,
+                100102030
+              ]
             },
             {
               "type": "item",
               "source": "Marika's Hammer",
-              "quote": "Stone hammer made in the lands of the Numen, outside the Lands Between. The tool with which Queen Marika shattered the Elden Ring and Radagon attempted to repair it. The hammer partially broke upon shattering the Ring, becoming splintered with rune fragments."
+              "quote": "Stone hammer made in the lands of the Numen, outside the Lands Between. The tool with which Queen Marika shattered the Elden Ring and Radagon attempted to repair it. The hammer partially broke upon shattering the Ring, becoming splintered with rune fragments.",
+              "item_id": "weapon_11150000"
             }
           ]
         },
@@ -1445,12 +1633,14 @@
             {
               "type": "item",
               "source": "Remembrance of the Omen King",
-              "quote": "Though born one of the graceless Omen, Morgott took it upon himself to become the Erdtree's protector. He loved not in return, for he was never loved, but nevertheless, love it he did."
+              "quote": "Though born one of the graceless Omen, Morgott took it upon himself to become the Erdtree's protector. He loved not in return, for he was never loved, but nevertheless, love it he did.",
+              "item_id": "goods_2952"
             },
             {
               "type": "item",
               "source": "Remembrance of the Grafted",
-              "quote": "A feeble man sought power through the grotesque act of grafting. \"One day we'll return together, to our home, bathed in rays of gold.\""
+              "quote": "A feeble man sought power through the grotesque act of grafting. \"One day we'll return together, to our home, bathed in rays of gold.\"",
+              "item_id": "goods_2950"
             }
           ]
         },
@@ -1469,17 +1659,20 @@
             {
               "type": "item",
               "source": "Remembrance of the Blasphemous",
-              "quote": "Rykard took the form of a giant serpent that he might devour, grow, and live eternally. \"I understand. The road of blasphemy is long and perilous. One cannot walk it unprepared to sin.\""
+              "quote": "Rykard took the form of a giant serpent that he might devour, grow, and live eternally. \"I understand. The road of blasphemy is long and perilous. One cannot walk it unprepared to sin.\"",
+              "item_id": "goods_2953"
             },
             {
               "type": "item",
               "source": "Blasphemous Blade",
-              "quote": "Sacred sword of Rykard, Lord of Blasphemy. Remains of the countless heroes he has devoured writhe upon the surface of this blade. Now they share the same blood, bound together as family."
+              "quote": "Sacred sword of Rykard, Lord of Blasphemy. Remains of the countless heroes he has devoured writhe upon the surface of this blade. Now they share the same blood, bound together as family.",
+              "item_id": "weapon_3140000"
             },
             {
               "type": "item",
               "source": "Serpent-Hunter",
-              "quote": "When their master's heroic aspirations degenerated into mere greed, his men searched for a weapon with which they might halt their lord."
+              "quote": "When their master's heroic aspirations degenerated into mere greed, his men searched for a weapon with which they might halt their lord.",
+              "item_id": "weapon_17030000"
             }
           ]
         },
@@ -1501,22 +1694,26 @@
             {
               "type": "item",
               "source": "Young Lion's Helm",
-              "quote": "When Malenia, Blade of Miquella, let the rotflower blossom in Aeonia, Radahn heard a murmur in his ear— \"Miquella awaits thee, O promised consort.\""
+              "quote": "When Malenia, Blade of Miquella, let the rotflower blossom in Aeonia, Radahn heard a murmur in his ear— \"Miquella awaits thee, O promised consort.\"",
+              "item_id": "protector_5270000"
             },
             {
               "type": "item",
               "source": "Scarlet Aeonia",
-              "quote": "Each time the scarlet flower blooms, Malenia's rot advances. It has bloomed twice already. With the third bloom, she will become a true goddess."
+              "quote": "Each time the scarlet flower blooms, Malenia's rot advances. It has bloomed twice already. With the third bloom, she will become a true goddess.",
+              "item_id": "goods_7240"
             },
             {
               "type": "item",
               "source": "Remembrance of the Blood Lord",
-              "quote": "Wishing to raise Miquella to full godhood, Mohg wished to become his consort, taking the role of monarch. But no matter how much of his bloody bedchamber he tried to share, he received no response from the young Empyrean."
+              "quote": "Wishing to raise Miquella to full godhood, Mohg wished to become his consort, taking the role of monarch. But no matter how much of his bloody bedchamber he tried to share, he received no response from the young Empyrean.",
+              "item_id": "goods_2955"
             },
             {
               "type": "item",
               "source": "Lord of Blood's Exultation",
-              "quote": "\"Render up your offerings of blood to your Lord. Drench my consort's chamber. Slake his cocoon's thirst. His awakening shall herald the dawn of our dynasty.\""
+              "quote": "\"Render up your offerings of blood to your Lord. Drench my consort's chamber. Slake his cocoon's thirst. His awakening shall herald the dawn of our dynasty.\"",
+              "item_id": "accessory_2160"
             }
           ]
         }
@@ -1585,17 +1782,31 @@
             {
               "type": "dialogue",
               "source": "Opening Narrator",
-              "quote": "Arise now, ye Tarnished. Ye dead, who yet live. The call of long-lost grace speaks to us all."
+              "quote": "Arise now, ye Tarnished. Ye dead, who yet live. The call of long-lost grace speaks to us all.",
+              "speaker_id": "narrator",
+              "line_ids": [
+                15000000,
+                15000100,
+                15000200
+              ]
             },
             {
               "type": "dialogue",
               "source": "Melina",
-              "quote": "Torrent had your measure from the very start. Whereas I merely pretended. There is but one other thing I can do to offer you guidance. I can take you to the Roundtable Hold..."
+              "quote": "Torrent had your measure from the very start. Whereas I merely pretended. There is but one other thing I can do to offer you guidance. I can take you to the Roundtable Hold...",
+              "speaker_id": "melina",
+              "line_ids": [
+                100105040,
+                100105050,
+                100105060,
+                100105070
+              ]
             },
             {
               "type": "item",
               "source": "Remembrance of the Grafted",
-              "quote": "A feeble man sought power through the grotesque act of grafting. \"One day we'll return together, to our home, bathed in rays of gold.\""
+              "quote": "A feeble man sought power through the grotesque act of grafting. \"One day we'll return together, to our home, bathed in rays of gold.\"",
+              "item_id": "goods_2950"
             }
           ]
         },
@@ -1617,12 +1828,14 @@
             {
               "type": "item",
               "source": "Amber Starlight",
-              "quote": "If the stars command our fates, then amber-hued stars must command the fates of the gods. Such is the belief that inspired the use of these shards to prepare a most special draught."
+              "quote": "If the stars command our fates, then amber-hued stars must command the fates of the gods. Such is the belief that inspired the use of these shards to prepare a most special draught.",
+              "item_id": "goods_8142"
             },
             {
               "type": "item",
               "source": "Comet Azur",
-              "quote": "When Azur glimpsed into the primeval current, he saw darkness. He was left both bewitched and fearful of the abyss."
+              "quote": "When Azur glimpsed into the primeval current, he saw darkness. He was left both bewitched and fearful of the abyss.",
+              "item_id": "goods_4200"
             }
           ]
         },
@@ -1647,17 +1860,25 @@
             {
               "type": "dialogue",
               "source": "Lunar Princess Ranni",
-              "quote": "Mine will be an order not of gold, but the stars and moon of the chill night. I would keep them far from the earth beneath our feet. As it is now, life, and souls, and order are bound tightly together, but I would have them at a great remove."
+              "quote": "Mine will be an order not of gold, but the stars and moon of the chill night. I would keep them far from the earth beneath our feet. As it is now, life, and souls, and order are bound tightly together, but I would have them at a great remove.",
+              "speaker_id": "ranni",
+              "line_ids": [
+                106250040,
+                106250050,
+                106250060
+              ]
             },
             {
               "type": "item",
               "source": "Mending Rune of the Death-Prince",
-              "quote": "Formed of the two hallowbrand half-wheels combined, it will embed the principle of life within Death into Order. The Golden Order was created by confining Destined Death. Thus, this new Order will be one of Death restored."
+              "quote": "Formed of the two hallowbrand half-wheels combined, it will embed the principle of life within Death into Order. The Golden Order was created by confining Destined Death. Thus, this new Order will be one of Death restored.",
+              "item_id": "goods_8183"
             },
             {
               "type": "item",
               "source": "Dark Moon Ring",
-              "quote": "Ring depicting a leaden full moon. Symbolic of a cold oath, the ring is supposed to be given by Lunar Princess Ranni to her consort. Ranni is an Empyrean, meaning her consort would by rights earn the title of lord."
+              "quote": "Ring depicting a leaden full moon. Symbolic of a cold oath, the ring is supposed to be given by Lunar Princess Ranni to her consort. Ranni is an Empyrean, meaning her consort would by rights earn the title of lord.",
+              "item_id": "goods_8121"
             }
           ]
         },
@@ -1681,17 +1902,20 @@
             {
               "type": "item",
               "source": "Mending Rune of Perfect Order",
-              "quote": "The current imperfection of the Golden Order, or instability of ideology, can be blamed upon the fickleness of the gods no better than men. That is the fly in the ointment."
+              "quote": "The current imperfection of the Golden Order, or instability of ideology, can be blamed upon the fickleness of the gods no better than men. That is the fly in the ointment.",
+              "item_id": "goods_8182"
             },
             {
               "type": "item",
               "source": "Fingerprint Stone Shield",
-              "quote": "Part of the tomb of an ancient god, the Readerless Fingers relayed their message through these imprints, said to be the very seeds from which frenzy first sprouted."
+              "quote": "Part of the tomb of an ancient god, the Readerless Fingers relayed their message through these imprints, said to be the very seeds from which frenzy first sprouted.",
+              "item_id": "weapon_32130000"
             },
             {
               "type": "item",
               "source": "Mending Rune of the Fell Curse",
-              "quote": "If Order is defiled entirely, defilement is defilement no more, and for every curse, a cursed blessing."
+              "quote": "If Order is defiled entirely, defilement is defilement no more, and for every curse, a cursed blessing.",
+              "item_id": "goods_8184"
             }
           ]
         },
@@ -1713,17 +1937,23 @@
             {
               "type": "item",
               "source": "Unalloyed Gold Needle",
-              "quote": "\"There is something I must return to Malenia. The dignity, the sense of self, that allowed her to resist the call of the scarlet rot.\""
+              "quote": "\"There is something I must return to Malenia. The dignity, the sense of self, that allowed her to resist the call of the scarlet rot.\"",
+              "item_id": "goods_8196"
             },
             {
               "type": "item",
               "source": "Miquella's Needle",
-              "quote": "One of the unalloyed gold needles that Miquella crafted to ward away the meddling of outer gods. Capable of subduing the flame of frenzy if inherited, allowing one to cheat fate and avoid becoming Lord of Frenzied Flame."
+              "quote": "One of the unalloyed gold needles that Miquella crafted to ward away the meddling of outer gods. Capable of subduing the flame of frenzy if inherited, allowing one to cheat fate and avoid becoming Lord of Frenzied Flame.",
+              "item_id": "goods_2190"
             },
             {
               "type": "dialogue",
               "source": "Melina",
-              "quote": "Shall one day meet the road of Destined Death."
+              "quote": "Shall one day meet the road of Destined Death.",
+              "speaker_id": "melina",
+              "line_ids": [
+                20430400
+              ]
             }
           ]
         },
@@ -1747,17 +1977,27 @@
             {
               "type": "dialogue",
               "source": "Maliketh, the Black Blade",
-              "quote": "Thou, who approacheth Destined Death. I will not have it stolen from me again."
+              "quote": "Thou, who approacheth Destined Death. I will not have it stolen from me again.",
+              "speaker_id": "maliketh",
+              "line_ids": [
+                202060000,
+                202060010
+              ]
             },
             {
               "type": "dialogue",
               "source": "Godfrey, First Elden Lord",
-              "quote": "I've given thee courtesy enough."
+              "quote": "I've given thee courtesy enough.",
+              "speaker_id": "godfrey",
+              "line_ids": [
+                20080300
+              ]
             },
             {
               "type": "item",
               "source": "Sacred Relic Sword",
-              "quote": "Sword wrought from the remains of a god who should have lived a life eternal. Thoughts on what the weapon portends are many and varied. Some consider it the mark of a great sin, or a sign of great devastation. Some think it as the end of an age, while others; the beginning."
+              "quote": "Sword wrought from the remains of a god who should have lived a life eternal. Thoughts on what the weapon portends are many and varied. Some consider it the mark of a great sin, or a sign of great devastation. Some think it as the end of an age, while others; the beginning.",
+              "item_id": "weapon_3100000"
             }
           ]
         }
@@ -1823,17 +2063,25 @@
             {
               "type": "item",
               "source": "Leda's Armor",
-              "quote": "\"Kindly Miquella fashioned us as his needles to quell all, to ward away all.\""
+              "quote": "\"Kindly Miquella fashioned us as his needles to quell all, to ward away all.\"",
+              "item_id": "protector_5000100"
             },
             {
               "type": "item",
               "source": "Rellana's Twin Blades",
-              "quote": "Two swords as a single armament. When two-handing, a straight sword engraved with golden flame will be carried in the left hand. Here, and here alone, were moon and fire ever together."
+              "quote": "Two swords as a single armament. When two-handing, a straight sword engraved with golden flame will be carried in the left hand. Here, and here alone, were moon and fire ever together.",
+              "item_id": "weapon_67520000"
             },
             {
               "type": "dialogue",
               "source": "Hornsent Grandam",
-              "quote": "O Horn-deck'd beast, from higher sphere deliver'd. Take root inside the tower's sculpted keepers. We beg of thee to dance and cavort."
+              "quote": "O Horn-deck'd beast, from higher sphere deliver'd. Take root inside the tower's sculpted keepers. We beg of thee to dance and cavort.",
+              "speaker_id": "hornsent_grandam",
+              "line_ids": [
+                21030050,
+                21030100,
+                21030150
+              ]
             }
           ]
         },
@@ -1855,22 +2103,34 @@
             {
               "type": "item",
               "source": "Velvet Sword of St. Trina",
-              "quote": "When St. Trina was abandoned, the faint, light-purple mists coalesced into an intoxicating deep-purple cloud."
+              "quote": "When St. Trina was abandoned, the faint, light-purple mists coalesced into an intoxicating deep-purple cloud.",
+              "item_id": "weapon_2510000"
             },
             {
               "type": "item",
               "source": "Remembrance of Putrescence",
-              "quote": "All tainted flesh eventually becomes putrescence, and this clump of it imbibed St. Trina's nectar, which granted it eternal rest. And so it was that putrescence became her knight."
+              "quote": "All tainted flesh eventually becomes putrescence, and this clump of it imbibed St. Trina's nectar, which granted it eternal rest. And so it was that putrescence became her knight.",
+              "item_id": "goods_2002910"
             },
             {
               "type": "dialogue",
               "source": "St. Trina",
-              "quote": "Godhood would be Miquella's prison. A caged divinity...is beyond saving."
+              "quote": "Godhood would be Miquella's prison. A caged divinity...is beyond saving.",
+              "speaker_id": "st_trina",
+              "line_ids": [
+                1050300000,
+                1050300010
+              ]
             },
             {
               "type": "dialogue",
               "source": "St. Trina",
-              "quote": "You must kill Miquella... Grant him forgiveness."
+              "quote": "You must kill Miquella... Grant him forgiveness.",
+              "speaker_id": "st_trina",
+              "line_ids": [
+                1050400000,
+                1050400010
+              ]
             }
           ]
         },
@@ -1892,17 +2152,37 @@
             {
               "type": "dialogue",
               "source": "Sir Ansbach",
-              "quote": "As if using Lord Mohg to gain entrance to the land of shadow were not enough, he plans to use his corpse as the vessel of his king consort. He has forsaken Lord Mohg's soul. He desires only his empty shell."
+              "quote": "As if using Lord Mohg to gain entrance to the land of shadow were not enough, he plans to use his corpse as the vessel of his king consort. He has forsaken Lord Mohg's soul. He desires only his empty shell.",
+              "speaker_id": "ansbach",
+              "line_ids": [
+                1161000040,
+                1161000050,
+                1161000060
+              ]
             },
             {
               "type": "dialogue",
               "source": "Messmer the Impaler",
-              "quote": "Mother, wouldst thou truly Lordship sanction, in one so bereft of light? Yet...my purpose standeth unchanged. Those stripped of the Grace of Gold shall all meet death. In the embrace of Messmer's flame."
+              "quote": "Mother, wouldst thou truly Lordship sanction, in one so bereft of light? Yet...my purpose standeth unchanged. Those stripped of the Grace of Gold shall all meet death. In the embrace of Messmer's flame.",
+              "speaker_id": "messmer",
+              "line_ids": [
+                21060200,
+                21060300,
+                21060400,
+                21060500,
+                21060600
+              ]
             },
             {
               "type": "dialogue",
               "source": "Messmer the Impaler",
-              "quote": "Soon, Tarnished. Wilt thou be taken in the jaws... Of the abyssal serpent, shorn of light."
+              "quote": "Soon, Tarnished. Wilt thou be taken in the jaws... Of the abyssal serpent, shorn of light.",
+              "speaker_id": "messmer",
+              "line_ids": [
+                21101800,
+                21101900,
+                21102000
+              ]
             }
           ]
         },
@@ -1925,17 +2205,36 @@
             {
               "type": "dialogue",
               "source": "Midra, Lord of Frenzied Flame",
-              "quote": "Enough... I have endured...more than enough... I ask you forgive me, dearest Nanaya..."
+              "quote": "Enough... I have endured...more than enough... I ask you forgive me, dearest Nanaya...",
+              "speaker_id": "midra",
+              "line_ids": [
+                21070000,
+                21070100,
+                21070200
+              ]
             },
             {
               "type": "dialogue",
               "source": "Igon",
-              "quote": "Curse you, Bayle! I hereby vow! You will rue this day! Behold, a true drake warrior! And I, Igon! Your fears made flesh!"
+              "quote": "Curse you, Bayle! I hereby vow! You will rue this day! Behold, a true drake warrior! And I, Igon! Your fears made flesh!",
+              "speaker_id": "igon",
+              "line_ids": [
+                1030700000,
+                1030700010,
+                1030700020,
+                1030700030
+              ]
             },
             {
               "type": "dialogue",
               "source": "Count Ymir",
-              "quote": "Look here. At my fingers. I will be the true mother. And I will be the only mother!"
+              "quote": "Look here. At my fingers. I will be the true mother. And I will be the only mother!",
+              "speaker_id": "ymir",
+              "line_ids": [
+                1201300020,
+                1201300030,
+                1201300040
+              ]
             }
           ]
         },
@@ -1958,17 +2257,20 @@
             {
               "type": "item",
               "source": "Poleblade of the Bud",
-              "quote": "Once, in the crumbling, burning church, Romina held the bud in speechless silence. That bud would become her blade."
+              "quote": "Once, in the crumbling, burning church, Romina held the bud in speechless silence. That bud would become her blade.",
+              "item_id": "weapon_18510000"
             },
             {
               "type": "item",
               "source": "Rotten Butterflies",
-              "quote": "The scarlet butterflies are as the Goddess of Rot's wings. Bereft of a master, they were soothed by Romina, who reached out to them."
+              "quote": "The scarlet butterflies are as the Goddess of Rot's wings. Bereft of a master, they were soothed by Romina, who reached out to them.",
+              "item_id": "goods_2007200"
             },
             {
               "type": "item",
               "source": "Leda's Sword",
-              "quote": "Though polished to a mirror sheen, this blade still reeks with the stench of crusted blood that lingers from the cull of her knightly comrades."
+              "quote": "Though polished to a mirror sheen, this blade still reeks with the stench of crusted blood that lingers from the cull of her knightly comrades.",
+              "item_id": "weapon_67510000"
             }
           ]
         },
@@ -1990,27 +2292,47 @@
             {
               "type": "dialogue",
               "source": "Miquella the Kind",
-              "quote": "Tarnished one. Aspiring Lord of the old order. If you have known sin, if you grieve for this world, then yield the path forward to us. To I, Miquella, and my promised consort, Radahn."
+              "quote": "Tarnished one. Aspiring Lord of the old order. If you have known sin, if you grieve for this world, then yield the path forward to us. To I, Miquella, and my promised consort, Radahn.",
+              "speaker_id": "miquella",
+              "line_ids": [
+                21050350,
+                21050450,
+                21050550,
+                21050650,
+                21050750,
+                21050850
+              ]
             },
             {
               "type": "item",
               "source": "Light of Miquella",
-              "quote": "Miquella sought to accept all that was and would be, but found one that refused to be embraced. No wonder, as one god, and one king consort, is all the world needs."
+              "quote": "Miquella sought to accept all that was and would be, but found one that refused to be embraced. No wonder, as one god, and one king consort, is all the world needs.",
+              "item_id": "goods_2006700"
             },
             {
               "type": "item",
               "source": "Circlet of Light",
-              "quote": "This circle was to be the very foundation upon which Miquella's age of compassion would be built, should it have ever come to pass."
+              "quote": "This circle was to be the very foundation upon which Miquella's age of compassion would be built, should it have ever come to pass.",
+              "item_id": "protector_5272000"
             },
             {
               "type": "item",
               "source": "St. Trina's Blossom",
-              "quote": "St. Trina's life withered and fell, as fleeting as the seasons. At her last, she left a single water lily. Slightly boosts max FP. Despite the velvety-purple hue, the flower is in no way poisonous—it merely blooms in quietude."
+              "quote": "St. Trina's life withered and fell, as fleeting as the seasons. At her last, she left a single water lily. Slightly boosts max FP. Despite the velvety-purple hue, the flower is in no way poisonous—it merely blooms in quietude.",
+              "item_id": "protector_5300000"
             },
             {
               "type": "dialogue",
               "source": "Miquella the Kind",
-              "quote": "Lord brother. I'm going to be a god. If we honour our part of the vow, promise me you'll be my consort. I'll make the world a gentler place."
+              "quote": "Lord brother. I'm going to be a god. If we honour our part of the vow, promise me you'll be my consort. I'll make the world a gentler place.",
+              "speaker_id": "miquella",
+              "line_ids": [
+                21020000,
+                21020100,
+                21020200,
+                21020300,
+                21020400
+              ]
             }
           ]
         }

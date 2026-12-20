@@ -3,8 +3,8 @@
 build_site.py — Static Offline Bundle Compiler & Cross-Reference Engine
 for "The Codex of the Erdtree & Land of Shadow: Complete History of Elden Ring".
 
-Reads read-only canonical JSON datasets from R:\\EldenRing\\data\\ (or --data-dir)
-and compiles zero-CORS offline JavaScript bundles into R:\\EldenRing\\assets\\data\\
+Reads canonical JSON from data/ (or --data-dir)
+and compiles offline JavaScript bundles into assets/data/
 (or --out-dir) for dual compatibility across file:/// and http://localhost.
 """
 
@@ -18,6 +18,11 @@ import sys
 import time
 from pathlib import Path
 from typing import Any
+
+if __package__:
+    from .evidence import validate
+else:
+    from evidence import validate
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DATA_DIR = REPO_ROOT / "data"
@@ -268,7 +273,7 @@ def ensure_str_list(val: Any) -> list[str]:
     return [stringify_clean(val)]
 
 
-def normalize_citations(raw: Any) -> list[dict[str, str]]:
+def normalize_citations(raw: Any) -> list[dict[str, Any]]:
     if not raw or not isinstance(raw, list):
         return []
     out = []
@@ -283,7 +288,8 @@ def normalize_citations(raw: Any) -> list[dict[str, str]]:
                 ctype = "lore"
             source = stringify_clean(c.get("source") or c.get("item") or c.get("speaker") or c.get("name") or c.get("title") or "Primary Source")
             quote = stringify_clean(c.get("quote") or c.get("text") or c.get("line") or c.get("excerpt") or c.get("caption") or "")
-            out.append({"type": ctype, "source": source, "quote": quote})
+            refs = {k: c[k] for k in ("item_id", "speaker_id", "line_ids") if k in c}
+            out.append({"type": ctype, "source": source, "quote": quote, **refs})
         elif isinstance(c, str) and c.strip():
             if ":" in c:
                 src, qt = c.split(":", 1)
@@ -357,7 +363,11 @@ def compile_story(raw: Any) -> dict[str, Any]:
             "summary": summary,
             "content": content,
             "sections": sections,
-            "verdict": stringify_clean(m.get("verdict") or m.get("status") or "Resolved in Canon"),
+            "verdict": m.get("evidence"),
+            "evidence": m.get("evidence"),
+            "answer_short": m.get("answer_short"),
+            "reading": m.get("reading"),
+            "source_note": m.get("source_note"),
             "key_figures": ensure_str_list(m.get("key_figures") or m.get("related_characters") or m.get("figures")),
             "citations": normalize_citations(m.get("citations") or m.get("evidence") or m.get("sources")),
             "dlc": normalize_dlc(dlc_guess),
@@ -404,6 +414,7 @@ def compile_story(raw: Any) -> dict[str, Any]:
             c_content = stringify_clean(c_body_raw)
             chapters.append({
                 "id": chid,
+                "dlc": normalize_dlc(ch.get("dlc") or e.get("dlc")),
                 "title": ch_title,
                 "subtitle": stringify_clean(ch.get("subtitle") or ch.get("summary") or ""),
                 "content": c_content,
@@ -416,6 +427,7 @@ def compile_story(raw: Any) -> dict[str, Any]:
             "id": eid,
             "order": order,
             "era_label": era_label,
+            "dlc": normalize_dlc(e.get("dlc")),
             "title": title,
             "subtitle": stringify_clean(e.get("subtitle") or ""),
             "summary": stringify_clean(e.get("summary") or e.get("overview") or ""),
@@ -563,6 +575,7 @@ def compile_endings(raw: Any) -> dict[str, Any]:
                             "speaker": stringify_clean(line_obj.get("speaker") or e.get("patron_or_architect") or "Narrator"),
                             "line": txt,
                             "context": stringify_clean(line_obj.get("context") or line_obj.get("note") or ""),
+                            **{k: line_obj[k] for k in ("speaker_id", "line_ids") if k in line_obj},
                         })
                 elif isinstance(line_obj, str) and line_obj.strip():
                     transcript.append({"speaker": "Narrator", "line": line_obj.strip(), "context": ""})
@@ -574,6 +587,7 @@ def compile_endings(raw: Any) -> dict[str, Any]:
             "id": eid,
             "name": name,
             "type": stringify_clean(e.get("type") or "Ending"),
+            "kind": e.get("kind"),
             "dlc": normalize_dlc(e.get("dlc")),
             "patron_or_architect": stringify_clean(e.get("patron_or_architect") or e.get("patron") or ""),
             "mending_item": stringify_clean(e.get("mending_item") or e.get("key_item") or "None (Fractured Marika)"),
@@ -748,6 +762,7 @@ def compile_world(raw: Any, npcs_places_raw: Any, characters: list[dict[str, Any
                 "to": dst_id,
                 "relation": rel,
                 "category": classify_edge_relation(rel),
+                **({"evidence": e["evidence"]} if e.get("evidence") else {}),
             })
 
     places = []
@@ -1284,6 +1299,7 @@ def main() -> int:
     items = compile_items(items_raw)
     dialogue = compile_dialogue(dialogue_raw)
     xref = build_xref(story, characters, endings, world, items, dialogue)
+    validate(story, characters, world, endings, items, dialogue, xref)
 
     bundles = [
         ("er_story.js", "ER_STORY", story),
@@ -1315,7 +1331,7 @@ def main() -> int:
         f"  Items      : {counts['items']:,} (Base: {counts['base_items']:,} | SotE: {counts['dlc_items']:,} | Loading: {counts['loading_screens']:,})\n"
         f"  Dialogue   : {counts['dialogue_lines']:,} lines across {counts['speakers']:,} speakers (Base: {counts['base_lines']:,} | SotE: {counts['dlc_lines']:,})\n"
         f"  Characters : {counts['characters']:,} dossiers (Base: {counts['base_characters']:,} | SotE: {counts['dlc_characters']:,} | Both: {counts['both_characters']:,})\n"
-        f"  Chronicle  : {counts['eras']} eras, {counts['chapters']} chapters, {counts['mysteries']} mysteries, {counts['endings']} endings\n"
+        f"  Chronicle  : {counts['eras']} eras, {counts['chapters']} chapters, {counts['mysteries']} mysteries, {counts['endings']} endings and epilogues\n"
         f"  World      : {counts['outer_gods']} Outer Gods, {counts['factions']} factions, {counts['regions']} regions, {counts['lineage_nodes']} lineage nodes\n"
         f"  Cross-Refs : {len(xref['char_to_speakers'])} speaker-linked chars, {len(xref['char_to_items'])} item-linked chars"
     )

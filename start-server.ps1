@@ -19,7 +19,7 @@ Write-Host " THE CODEX OF THE ERDTREE & LAND OF SHADOW — LOCAL ARCHIVE SERVER"
 Write-Host "========================================================================" -ForegroundColor DarkYellow
 Write-Host " Serving Root : $SiteRoot"
 Write-Host " Local URL    : $Url"
-Write-Host " Direct File  : file:///R:/EldenRing/index.html (100% offline compatible)"
+Write-Host " Direct File  : $(Join-Path $SiteRoot 'index.html')"
 Write-Host " Press Ctrl+C to stop the server." -ForegroundColor Gray
 Write-Host "========================================================================" -ForegroundColor DarkYellow
 

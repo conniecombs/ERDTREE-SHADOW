@@ -45,19 +45,34 @@
         {
           "type": "dialogue",
           "source": "Ending Narrator",
-          "quote": "The fallen leaves tell a story. Of how a Tarnished became Elden Lord. In our home, across the fog, the Lands Between. Our seed will look back upon us, and recall. An Age of Fracture."
+          "quote": "The fallen leaves tell a story. Of how a Tarnished became Elden Lord. In our home, across the fog, the Lands Between. Our seed will look back upon us, and recall. An Age of Fracture.",
+          "speaker_id": "narrator",
+          "line_ids": [
+            20482000,
+            20482100,
+            20482200,
+            20483000,
+            20483100
+          ]
         },
         {
           "type": "item",
           "source": "Sacred Relic Sword",
-          "quote": "Sword wrought from the remains of a god who should have lived a life eternal. Thoughts on what the weapon portends are many and varied. Some consider it the mark of a great sin, or a sign of great devastation. Some think it as the end of an age, while others; the beginning."
+          "quote": "Sword wrought from the remains of a god who should have lived a life eternal. Thoughts on what the weapon portends are many and varied. Some consider it the mark of a great sin, or a sign of great devastation. Some think it as the end of an age, while others; the beginning.",
+          "item_id": "weapon_3100000"
         },
         {
           "type": "dialogue",
-          "source": "Melina",
-          "quote": "Return to the Lands Between, wage war, and brandish the Elden Ring. Grow strong in the face of death. Warriors of my lord. Lord Godfrey."
+          "source": "Queen Marika via Melina",
+          "quote": "Return to the Lands Between, wage war, and brandish the Elden Ring. Grow strong in the face of death. Warriors of my lord. Lord Godfrey.",
+          "speaker_id": "marika",
+          "line_ids": [
+            100044020,
+            100044030
+          ]
         }
-      ]
+      ],
+      "kind": "ending"
     },
     {
       "id": "age_of_the_duskborn",
@@ -104,19 +119,27 @@
         {
           "type": "item",
           "source": "Mending Rune of the Death-Prince",
-          "quote": "Formed of the two hallowbrand half-wheels combined, it will embed the principle of life within Death into Order. The Golden Order was created by confining Destined Death. Thus, this new Order will be one of Death restored."
+          "quote": "Formed of the two hallowbrand half-wheels combined, it will embed the principle of life within Death into Order. The Golden Order was created by confining Destined Death. Thus, this new Order will be one of Death restored.",
+          "item_id": "goods_8183"
         },
         {
           "type": "item",
           "source": "Cursemark of Death",
-          "quote": "This cursemark was carved at the moment of Death of the first demigod, and should have taken the shape of a circle. However, two demigods perished at the same time, breaking the cursemark into two half-wheels."
+          "quote": "This cursemark was carved at the moment of Death of the first demigod, and should have taken the shape of a circle. However, two demigods perished at the same time, breaking the cursemark into two half-wheels.",
+          "item_id": "goods_8191"
         },
         {
           "type": "dialogue",
           "source": "Ending Narrator",
-          "quote": "Our seed will look back upon us, and recall. The Age of the Duskborn"
+          "quote": "Our seed will look back upon us, and recall. The Age of the Duskborn",
+          "speaker_id": "narrator",
+          "line_ids": [
+            20485000,
+            20485100
+          ]
         }
-      ]
+      ],
+      "kind": "ending"
     },
     {
       "id": "age_of_order",
@@ -162,19 +185,27 @@
         {
           "type": "item",
           "source": "Mending Rune of Perfect Order",
-          "quote": "A rune of transcendental ideology which will attempt to perfect the Golden Order. The current imperfection of the Golden Order, or instability of ideology, can be blamed upon the fickleness of the gods no better than men. That is the fly in the ointment."
+          "quote": "A rune of transcendental ideology which will attempt to perfect the Golden Order. The current imperfection of the Golden Order, or instability of ideology, can be blamed upon the fickleness of the gods no better than men. That is the fly in the ointment.",
+          "item_id": "goods_8182"
         },
         {
           "type": "dialogue",
           "source": "Ending Narrator",
-          "quote": "Our seed will look back upon us, and recall. The Age of Order."
+          "quote": "Our seed will look back upon us, and recall. The Age of Order.",
+          "speaker_id": "narrator",
+          "line_ids": [
+            20484000,
+            20484100
+          ]
         },
         {
           "type": "item",
           "source": "Law of Regression",
-          "quote": "Regression is the pull of meaning; that all things yearn eternally to converge."
+          "quote": "Regression is the pull of meaning; that all things yearn eternally to converge.",
+          "item_id": "goods_6730"
         }
-      ]
+      ],
+      "kind": "ending"
     },
     {
       "id": "blessing_of_despair",
@@ -224,14 +255,22 @@
         {
           "type": "item",
           "source": "Mending Rune of the Fell Curse",
-          "quote": "The reviled curse will last eternally, and the world's children, grandchildren, and every generation hence, will be its pustules. If Order is defiled entirely, defilement is defilement no more, and for every curse, a cursed blessing."
+          "quote": "The reviled curse will last eternally, and the world's children, grandchildren, and every generation hence, will be its pustules. If Order is defiled entirely, defilement is defilement no more, and for every curse, a cursed blessing.",
+          "item_id": "goods_8184"
         },
         {
           "type": "dialogue",
           "source": "Ending Narrator",
-          "quote": "Our seed will look back upon us, and recall. The reviled curse that defined our age. The Blessing of Despair."
+          "quote": "Our seed will look back upon us, and recall. The reviled curse that defined our age. The Blessing of Despair.",
+          "speaker_id": "narrator",
+          "line_ids": [
+            20486000,
+            20486100,
+            20486200
+          ]
         }
-      ]
+      ],
+      "kind": "ending"
     },
     {
       "id": "age_of_the_stars",
@@ -298,19 +337,32 @@
         {
           "type": "dialogue",
           "source": "Lunar Princess Ranni",
-          "quote": "Mine will be an order not of gold, but the stars and moon of the chill night. I would keep them far from the earth beneath our feet. As it is now, life, and souls, and order are bound tightly together, but I would have them at a great remove."
+          "quote": "Mine will be an order not of gold, but the stars and moon of the chill night. I would keep them far from the earth beneath our feet. As it is now, life, and souls, and order are bound tightly together, but I would have them at a great remove.",
+          "speaker_id": "ranni",
+          "line_ids": [
+            106250040,
+            106250050,
+            106250060
+          ]
         },
         {
           "type": "item",
           "source": "Dark Moon Ring",
-          "quote": "A warning is engraved within; \"Whoever thou mayest be, take not the ring from this place, the solitude beyond the night is better mine alone.\""
+          "quote": "A warning is engraved within; \"Whoever thou mayest be, take not the ring from this place, the solitude beyond the night is better mine alone.\"",
+          "item_id": "goods_8121"
         },
         {
           "type": "dialogue",
           "source": "Lunar Princess Ranni",
-          "quote": "Now cometh the age of the stars. A thousand year voyage under the wisdom of the Moon."
+          "quote": "Now cometh the age of the stars. A thousand year voyage under the wisdom of the Moon.",
+          "speaker_id": "ranni",
+          "line_ids": [
+            20490300,
+            20490400
+          ]
         }
-      ]
+      ],
+      "kind": "ending"
     },
     {
       "id": "lord_of_frenzied_flame_standard",
@@ -340,19 +392,37 @@
         {
           "type": "dialogue",
           "source": "Hyetta",
-          "quote": "All that there is came from the One Great. Then came fractures, and births, and souls. But the Greater Will made a mistake. Torment, despair, affliction. Every sin, every curse. Every one, born of the mistake. And so, what was borrowed must be returned. Melt it all away, with the yellow chaos flame. Until all is One again."
+          "quote": "All that there is came from the One Great. Then came fractures, and births, and souls. But the Greater Will made a mistake. Torment, despair, affliction. Every sin, every curse. Every one, born of the mistake. And so, what was borrowed must be returned. Melt it all away, with the yellow chaos flame. Until all is One again.",
+          "speaker_id": "hyetta",
+          "line_ids": [
+            310053040,
+            310053050,
+            310053060,
+            310053070,
+            310053080,
+            310053090,
+            310053100,
+            310053110
+          ]
         },
         {
           "type": "dialogue",
           "source": "Shabriri",
-          "quote": "May chaos take the world! May chaos take the world!"
+          "quote": "May chaos take the world! May chaos take the world!",
+          "speaker_id": "shabriri",
+          "line_ids": [
+            318083090,
+            318083100
+          ]
         },
         {
           "type": "item",
           "source": "Midra's Flame of Frenzy",
-          "quote": "The Lord of Frenzied Flame shall take their torment, despair. Their affliction. Every sin, every curse. All melted away. Yet Midra, like others before him, was too weak to become a Lord."
+          "quote": "The Lord of Frenzied Flame shall take their torment, despair. Their affliction. Every sin, every curse. All melted away. Yet Midra, like others before him, was too weak to become a Lord.",
+          "item_id": "goods_2007300"
         }
-      ]
+      ],
+      "kind": "ending"
     },
     {
       "id": "lord_of_frenzied_flame_melina_epilogue",
@@ -388,29 +458,43 @@
           "line": "Destined Death."
         }
       ],
-      "translation_and_lore_analysis": "ESTABLISHED FACT & VISUAL TEXTURE: Following the exact solar-headed chaos eruption of the Frenzied Flame coronation, the screen fades not to credits, but back onto the ash-choked floor of the ruined Erdtree. A cloaked figure steps quietly through grey cinders and kneels to pick up a small golden ring pulsing faintly with dying embers before hissing out into silence—**Torrent's Spectral Steed Whistle**, confirming heart-wrenchingly that even spectral Torrent's spirit has been burned out by the Flame of Chaos! Throwing back her hood, **Melina** reveals a striking physical transfiguration: her soot-darkened hair hangs loose and unbraided; her right eye—once glowing with Queen Marika's golden Erdtree grace—has bleached to a pale, blind milky-grey; and the three-claw beast/bird tattoo sealing her left eyelid dissolves away as her left eye opens for the first and only time in Elden Ring, gleaming a deep twilight **gloam-violet** (*yoime* hue) as she swears to hunt the Lord of Frenzied Flame to the ends of existence and deliver **Destined Death**.\n\nHISTORICAL & METAPHYSICAL SYNTHESIS (MELINA, MESSMER, AND DESTINED DEATH): Combined with Shadow of the Erdtree's revelation in Messmer's Kindling (*'Messmer, much like his younger sister, bore a vision of fire'*), this surviving epilogue unlocks Melina's deepest ontological secret. Look at the exact symmetry between Queen Marika's two fire-bearing children:\n1. **Messmer** harbored the **Abyssal Serpent** inside his flesh; Queen Marika plucked out his eye and placed a golden **Seal of Grace** over the socket to suppress that dark power until Messmer crushed the grace-seal in phase two.\n2. **Melina** bears a golden Erdtree eye on the right and a claw-tattoo seal over her left eye concealing the twilight power of **Destined Death**—the exact domain once held by the rival Empyrean **Gloam-Eyed Queen** before Maliketh defeated her! Once the Frenzied Flame incinerates the Erdtree (extinguishing Marika's golden grace in Melina's right eye) and Maliketh's death has already unbound the Rune of Death back into reality, the seal over Melina's left eye breaks.\n\nIn dramatic tragedy, Shabriri tricked the Tarnished with a half-truth: saving Melina's life against her explicit consent robbed her of her chosen agency, murdered Torrent and every living soul she fought to protect, and forged her into an immortal nemesis—fulfilling at last the prophetic inscription on her own Blade of Calling: *'The one who walks alongside flame, Shall one day meet the road of Destined Death.'*",
+      "translation_and_lore_analysis": "In the epilogue Melina picks up the whistle in the ashes. Her closed eye opens, and she promises Destined Death. The scene leaves both her future and the origin of that power uncertain.\n\nMessmer’s sealed eye offers a visual parallel. His kindling mentions a sister, and Melina’s role at the Forge lends weight to that connection. A resemblance is also possible without a shared parent. Neither detail proves that Melina is the Gloam-Eyed Queen.",
       "citations": [
         {
           "type": "dialogue",
           "source": "Melina",
-          "quote": "Lord of Frenzied Flame... I will seek you, as far as you may travel... To deliver you what is yours. Destined Death."
+          "quote": "Lord of Frenzied Flame... I will seek you, as far as you may travel... To deliver you what is yours. Destined Death.",
+          "speaker_id": "melina",
+          "line_ids": [
+            20500000,
+            20500110,
+            20500200,
+            20500300
+          ]
         },
         {
           "type": "dialogue",
           "source": "Melina",
-          "quote": "However ruined this world has become, however mired in torment and despair..."
+          "quote": "However ruined this world has become, however mired in torment and despair...",
+          "speaker_id": "melina",
+          "line_ids": [
+            100180040
+          ]
         },
         {
           "type": "item",
           "source": "Blade of Calling",
-          "quote": "The one who walks alongside flame, Shall one day meet the road of Destined Death."
+          "quote": "The one who walks alongside flame, Shall one day meet the road of Destined Death.",
+          "item_id": "weapon_1160000"
         },
         {
           "type": "item",
           "source": "Messmer's Kindling",
-          "quote": "Messmer, much like his younger sister, bore a vision of fire."
+          "quote": "Messmer, much like his younger sister, bore a vision of fire.",
+          "item_id": "goods_2008021"
         }
-      ]
+      ],
+      "kind": "variant"
     },
     {
       "id": "sote_age_of_compassion_finale",
@@ -431,50 +515,92 @@
       "point_of_no_return": "Burning the Sealing Tree behind Romina immediately advances all Realm of Shadow NPC questlines into their final Enir-Ilim states—locking out unfinished steps for Sir Ansbach, Thiollier/St. Trina, Redmane Freyja, Moore, and Hornsent if not completed beforehand. Note: Shadow of the Erdtree intentionally does NOT add an alternate mending prompt inside the Base Game Erdtree, because Miquella's entire theology rejects Marika's Elden Ring lineage and requires slaying the Tarnished 'Lord of the old order' at Enir-Ilim.",
       "verbatim_transcript": [
         {
-          "speaker": "Miquella the Kind (Phase 1 Opening Appeal)",
-          "line": "Lord brother. At long last, you are returned. Tarnished one. Aspiring Lord of the old order. If you have known sin, if you grieve for this world, then yield the path forward to us. To I, Miquella, and my promised consort, Radahn."
+          "speaker": "Miquella the Kind",
+          "context": "Opening of phase one",
+          "line": "My loyal blade. And champion of the festival. Both your deeds will ever be praised in song. Now, the vow will be honoured, and my Lord brother's soul will return. So that he may be my consort.",
+          "speaker_id": "miquella",
+          "line_ids": [
+            21041000,
+            21041100,
+            21041200,
+            21041300
+          ]
         },
         {
-          "speaker": "Miquella the Kind (Phase 2 Apotheosis at the Gate of Divinity)",
-          "line": "My loyal blade. And champion of the festival. Both your deeds will ever be praised in song. Now, the vow will be honoured, and my Lord brother's soul will return. So that he may be my consort."
+          "speaker": "Miquella the Kind",
+          "context": "Transition to phase two",
+          "line": "Lord brother. At long last, you are returned. Tarnished one. Aspiring Lord of the old order. If you have known sin, if you grieve for this world, then yield the path forward to us. To I, Miquella, and my promised consort, Radahn.",
+          "speaker_id": "miquella",
+          "line_ids": [
+            21050050,
+            21050150,
+            21050350,
+            21050450,
+            21050550,
+            21050650,
+            21050750,
+            21050850
+          ]
         },
         {
-          "speaker": "Miquella the Kind (Full Age of Compassion Oath — Preserved in TalkMsg_dlc01 21050000–21050800 & Echoed in Heart-Stealing Embrace)",
-          "line": "I hereby swear. To every living being, and every living soul. Now comes the age of our eden. A thousand year voyage guided by compassion. Beginning here, love encompasses all. No living thing will be denied, no deed censured. I am ready. To embrace the whole of it. Let us go together. Radahn, my promised consort."
-        },
-        {
-          "speaker": "Miquella the Kind (Final Cutscene — The Memory of Childhood)",
-          "line": "Lord brother. I'm going to be a god. If we honour our part of the vow, promise me you'll be my consort. I'll make the world a gentler place."
+          "speaker": "Miquella the Kind",
+          "context": "Memory after the battle",
+          "line": "Lord brother. I'm going to be a god. If we honour our part of the vow, promise me you'll be my consort. I'll make the world a gentler place.",
+          "speaker_id": "miquella",
+          "line_ids": [
+            21020000,
+            21020100,
+            21020200,
+            21020300,
+            21020400
+          ]
         }
       ],
-      "translation_and_lore_analysis": "ESTABLISHED FACT & THE 'HEART STOLEN' MICRO-ENDING: Why can the Tarnished not simply kneel and side with Miquella to unlock an 'Age of Compassion' Base Game ending? Because, as the incantation Light of Miquella explains with razor clarity: *'Miquella sought to accept all that was and would be, but found one that refused to be embraced. No wonder, as one god, and one king consort, is all the world needs.'* Miquella already *has* his King Consort in resurrected Radahn; the Tarnished, guided by Marika's Erdtree Grace, stands before him strictly as a rival Lord candidate who must either submit into mindless adoration or die. Indeed, FromSoftware ingeniously built Miquella's victory ending directly into the boss fight mechanics: if the Tarnished lets Miquella embrace them twice without breaking the first charm via Miquella's Great Rune, the Tarnished does *not* die in blood (`YOU DIED`). Instead, they drop peacefully to their knees in worshipful ecstasy beneath golden banners reading **`HEART STOLEN`**, surrendering their ambition, conflict, and agency forever as Miquella's first citizen of paradise!\n\nJAPANESE TEXTUAL DISCOVERY (THE CUT OATH & RANNI INVERSION): Inside FromSoftware's shipped `TalkMsg_dlc01.fmg.xml` (`21050000`–`21050800`, originally previewed in part in the February 2024 trailer), Miquella's complete coronation speech survives verbatim—revealing in Japanese (`これよりは楽園の世紀 / 優しき理、千年の旅 / すべてよ、愛だけを思うがよい`) an exact syllable-for-syllable mirror of Ranni's Age of the Stars speech! Where Ranni removes divine power across the stars so mortals may experience fear, doubt, and freedom from afar, Miquella commands every living soul *'to think only of love'* (`愛だけを思うがよい`), promising an Eden (`楽園の世紀`) where *'no living thing will be denied, no deed censured.'*\n\nPHILOSOPHICAL TRAGEDY OF THE EMPTY ROOM: By the time Miquella steps barefoot out of the corpse-pillars of Enir-Ilim—spectral-armed, blind-eyed, luminous, and terrible—he has repeated every sin of his mother Marika while trying to undo her. To erase Marika's tainted bloodline, he exploited and desecrated his half-brother Mohg's corpse, devastated Caelid through Malenia's bloom to harvest Radahn's reluctant or battle-bound soul, climbed the exact same mountain of slaughtered Hornsent corpses at Enir-Ilim, and threw away his own doubt, fear, and **love** (St. Trina) into an underground fissure. How can a god who cast away his own capacity for love rule an Age of Love—except through cold, benevolent mind-control?\n\nSlaying Miquella and his silent Consort fulfills both St. Trina's desperate mercy (*'Godhood would be Miquella's prison... You must kill Miquella. Grant him forgiveness'*) and Sir Ansbach's dying humanistic charge: *'Righteous Tarnished. Become our new lord. A lord not for gods, but for men.'* As the Circlet of Light begins fading into nothingness and St. Trina quietly leaves behind a single non-poisonous velvet water lily in the dark, the final memory cutscene breaks the heart rather than gloating in triumph: showing tiny, earnest Miquella alone in shadow, speaking his sincere childhood dream of making a cruel world gentler to a brother we never even see answer back.",
+      "translation_and_lore_analysis": "The battle ends with Miquella’s memory. The Tarnished can lose their heart during the fight, but this defeat does not add a seventh choice at the Erdtree. In the memory we hear only one side of a promise. Miquella asks Radahn to become his consort. Radahn’s answer, if he gave one, remains unheard.\n\nAn unused version of Miquella’s oath survives in the dialogue archive. It imagines an age in which everyone will be embraced. Compare that promise with the plea we hear as Miquella steps through the gate, asking one particular rival to yield.",
       "citations": [
         {
           "type": "dialogue",
           "source": "Miquella the Kind",
-          "quote": "Lord brother. I'm going to be a god. If we honour our part of the vow, promise me you'll be my consort. I'll make the world a gentler place."
+          "quote": "Lord brother. I'm going to be a god. If we honour our part of the vow, promise me you'll be my consort. I'll make the world a gentler place.",
+          "speaker_id": "miquella",
+          "line_ids": [
+            21020000,
+            21020100,
+            21020200,
+            21020300,
+            21020400
+          ]
         },
         {
           "type": "item",
           "source": "Light of Miquella",
-          "quote": "Miquella sought to accept all that was and would be, but found one that refused to be embraced. No wonder, as one god, and one king consort, is all the world needs."
+          "quote": "Miquella sought to accept all that was and would be, but found one that refused to be embraced. No wonder, as one god, and one king consort, is all the world needs.",
+          "item_id": "goods_2006700"
         },
         {
           "type": "item",
           "source": "Circlet of Light",
-          "quote": "This circle was to be the very foundation upon which Miquella's age of compassion would be built, should it have ever come to pass."
+          "quote": "This circle was to be the very foundation upon which Miquella's age of compassion would be built, should it have ever come to pass.",
+          "item_id": "protector_5272000"
         },
         {
           "type": "dialogue",
           "source": "St. Trina",
-          "quote": "Godhood would be Miquella's prison. A caged divinity...is beyond saving."
+          "quote": "Godhood would be Miquella's prison. A caged divinity...is beyond saving.",
+          "speaker_id": "st_trina",
+          "line_ids": [
+            1050300000,
+            1050300010
+          ]
         },
         {
           "type": "item",
           "source": "St. Trina's Blossom",
-          "quote": "St. Trina's life withered and fell, as fleeting as the seasons. At her last, she left a single water lily. Slightly boosts max FP. Despite the velvety-purple hue, the flower is in no way poisonous—it merely blooms in quietude."
+          "quote": "St. Trina's life withered and fell, as fleeting as the seasons. At her last, she left a single water lily. Slightly boosts max FP. Despite the velvety-purple hue, the flower is in no way poisonous—it merely blooms in quietude.",
+          "item_id": "protector_5300000"
         }
-      ]
+      ],
+      "kind": "expansion"
     }
   ]
 }
