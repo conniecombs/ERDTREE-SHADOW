@@ -1,0 +1,472 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Shadow — Shadow of the Erdtree Bosses",
+    "policy": "Authentic Elden Ring / Shadow of the Erdtree in-game screenshots, official FromSoftware/Bandai Namco renders/art, and canonical in-game relics/statues only. Zero AI-generated artwork or fan art."
+  },
+  "entries": {
+    "divine_beast_dancing_lion": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/divine_beast_dancing_lion.webp",
+          "alt": "Divine Beast Dancing Lion leaping through storm lightning atop Belurat, Tower Settlement",
+          "caption": "Divine Beast Dancing Lion — twin sculpted keepers invoking a furious horned lion spirit over Belurat's theatre.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Divine_Beast_Dancing_Lion",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3e/Shadow_of_the_Erdtree_promotional_screenshot_7.jpg/revision/latest?cb=20240221190114",
+          "kind": "official_art",
+          "position": "16% 30%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "rellana": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/rellana.webp",
+          "alt": "Rellana, Twin Moon Knight poised with twin swords of glintstone and Messmer's flame in Castle Ensis",
+          "caption": "Rellana, Twin Moon Knight — Carian princess and younger sister of Rennala who forsook her birthright to serve Messmer's crusade.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rellana,_Twin_Moon_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6a/Phase_1_Rellana.jpg/revision/latest?cb=20241011032143",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 549
+        }
+      ]
+    },
+    "putrescent_knight": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/putrescent_knight.webp",
+          "alt": "The skeletal Putrescent Knight astride its decaying steed wielding a curved bone cleaver",
+          "caption": "Putrescent Knight — pale agglomeration of tainted flesh granted eternal rest by St. Trina's sleep in the Stone Coffin Fissure.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Putrescent_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/23/Putrescent_Knight.jpg/revision/latest?cb=20240915112004",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "commander_gaius": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/commander_gaius.webp",
+          "alt": "Commander Gaius charging atop his armored war boar wielding his gravity sword-lance",
+          "caption": "Commander Gaius, Albinauric general of Messmer's armies and lifelong rival-brother of General Radahn.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Commander_Gaius",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/74/ER_Boss_Commander_Gaius.png/revision/latest?cb=20240820170142",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "scadutree_avatar": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/scadutree_avatar.webp",
+          "alt": "Scadutree Avatar towering as a thorny, dark-petaled shadow sunflower in the Scadutree Base",
+          "caption": "Scadutree Avatar — thrice-blooming embodiment of the splintered Scadutree guarding Miquella's Great Rune.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fextralife)",
+          "source_url": "https://eldenring.wiki.fextralife.com/Scadutree+Avatar",
+          "original_url": "https://static0.fextralifeimages.com/file/eldenring/0/03/Scadutree_avatar_bosses_elden_ring_wiki_300px.png",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 300,
+          "height": 168,
+          "label": "Scadutree Avatar"
+        },
+        {
+          "file": "assets/img/characters/royals/scadutree_avatar_remembrance.webp",
+          "alt": "Remembrance of the Shadow Sunflower depicting the wilted thorny Scadutree Avatar",
+          "caption": "Remembrance of the Shadow Sunflower hewn into the Scadutree — bearing witness to the Avatar's frail, stubborn devotion.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Scadutree_Avatar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1d/ER_Icon_Remembrance_of_the_Shadow_Sunflower.png/revision/latest?cb=20240624165619",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Remembrance"
+        }
+      ]
+    },
+    "midra": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/midra_manse.webp",
+          "alt": "Midra impaled by the golden barbed greatsword inside the darkened hall of Midra's Manse",
+          "caption": "Midra of the Manse — broken sage enduring centuries of impalement to hold back the Frenzied Flame.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Midra,_Lord_of_Frenzied_Flame",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9c/Shadow_of_the_Erdtree_promotional_screenshot_11.jpg/revision/latest?cb=20240221190128",
+          "kind": "official_art",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461,
+          "label": "Midra of the Manse"
+        },
+        {
+          "file": "assets/img/characters/royals/midra_frenzied_lord.webp",
+          "alt": "Midra transformed into the Lord of Frenzied Flame with a blazing solar sphere of yellow chaos",
+          "caption": "Midra, Lord of Frenzied Flame — unleashing the roaring yellow sun of Chaos after tearing the barbed greatsword from his skull.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Midra,_Lord_of_Frenzied_Flame",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e1/ER_Boss_Midra%2C_Lord_of_Frenzied_Flame.png/revision/latest?cb=20240822051958",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Lord of Frenzied Flame"
+        }
+      ]
+    },
+    "bayle": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/bayle_dread.webp",
+          "alt": "Bayle the Dread snarling atop the storm-wracked caldera of Jagged Peak with torn wings and severed jaws",
+          "caption": "Bayle the Dread — ancient tyrant drake and progenitor of all drakes who mutilated Dragonlord Placidusax in antiquity.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bayle_the_Dread",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a6/ER_Boss_Bayle_the_Dread.png/revision/latest?cb=20240819194218",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 461,
+          "label": "Bayle the Dread"
+        },
+        {
+          "file": "assets/img/characters/royals/bayle_ascent.webp",
+          "alt": "Bayle the Dread unleashing volcanic flame-lightning from his shattered frame",
+          "caption": "Bayle's fury atop Jagged Peak, wreathed in ruinous flame-lightning against Dragon Communion hunters.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bayle_the_Dread",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0f/ER_Character_Bayle_the_Dread.png/revision/latest?cb=20240819194306",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461,
+          "label": "Tyrant of Jagged Peak"
+        }
+      ]
+    },
+    "romina": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/romina.webp",
+          "alt": "Romina, Saint of the Bud rearing her centipede-scorpion lower body and scarlet Poleblade of the Bud",
+          "caption": "Romina, Saint of the Bud — priestess who embraced a twisted divine element after Messmer burned her church in Rauh.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Romina,_Saint_of_the_Bud",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ad/ER_Boss_Romina_Saint_of_the_Bud.png/revision/latest?cb=20240826012154",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "jori": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/jori.webp",
+          "alt": "Jori, Elder Inquisitor gripping the golden Barbed Staff-Spear in the Darklight Catacombs",
+          "caption": "Jori, Elder Inquisitor — ruthless Hornsent prelate who enforced the bloody suppression of Midra's Manse and the Abyssal Woods.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Jori,_Elder_Inquisitor",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/69/ER_Boss_Jori%2C_Elder_Inquisitor.png/revision/latest?cb=20240812233203",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 592,
+          "height": 820
+        }
+      ]
+    },
+    "senessax": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/senessax.webp",
+          "alt": "Ancient Dragon Senessax towering in a shallow mountain lake along the ascent to Jagged Peak",
+          "caption": "Ancient Dragon Senessax — ancient dragon traitor who aligned with Bayle the Dread and channels storm-red lightning.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Dragon_Senessax",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/48/ER_Boss_Ancient_Dragon_Senessax.png/revision/latest?cb=20240819194703",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "golden_hippopotamus": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/golden_hippo_p1.webp",
+          "alt": "The colossal Golden Hippopotamus lunging through the entrance hall of Shadow Keep",
+          "caption": "Golden Hippopotamus — primeval Crucible-blessed beast guarding the main gate of Messmer's Shadow Keep.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Hippopotamus",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/13/ER_Golden_Hippopotamus.png/revision/latest?cb=20240805025515",
+          "kind": "screenshot",
+          "position": "32% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Golden Hippopotamus"
+        },
+        {
+          "file": "assets/img/characters/royals/golden_hippo_p2.webp",
+          "alt": "Golden Hippopotamus sprouting a radiant mane of golden Crucible quills",
+          "caption": "Aspect of the Crucible: Thorns unleashed across the Golden Hippopotamus's hide in phase two.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Hippopotamus",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/97/ER_boss_Golden_Hippo_phase_2.png/revision/latest?cb=20240805025101",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 692,
+          "height": 820,
+          "label": "Crucible Thorns"
+        }
+      ]
+    },
+    "death_knights": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/death_knights.webp",
+          "alt": "A Death Knight in skeletal gold-filigree armor crackling with ancient dragon lightning",
+          "caption": "Death Knight — devoted personal guard of Godwyn the Golden keeping vigil over his surrogate cadavers in the Shadow Realm's catacombs.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Death_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4d/Death_Knight.webp/revision/latest?cb=20250328192728",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "black_knights_edredd_garrew": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/black_knight_edredd.webp",
+          "alt": "Official concept art of a mounted Black Knight of Messmer's vanguard in dark gilded plate",
+          "caption": "Black Knight of Messmer's crusade — armored vanguard order exemplified by Fort of Reprimand commander Edredd.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f1/Black_Knight_concept_art.jpg/revision/latest?cb=20240918143127",
+          "kind": "official_art",
+          "position": "50% 20%",
+          "width": 697,
+          "height": 820,
+          "label": "Black Knight (Edredd)"
+        },
+        {
+          "file": "assets/img/characters/royals/black_knight_garrew.webp",
+          "alt": "A Black Knight wielding the Black Steel Greathammer atop an armored dark steed",
+          "caption": "Hammer-bearing Black Knight of Messmer's host — fighting style shared by Fog Rift Fort commander Black Knight Garrew.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e5/SE_Enemy_Black_Knight_Hammer_Steed.png/revision/latest?cb=20251029020753",
+          "kind": "screenshot",
+          "position": "55% 22%",
+          "width": 647,
+          "height": 647,
+          "label": "Black Knight (Garrew)"
+        }
+      ]
+    },
+    "curseblades_labirith_meera": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/curseblade_labirith.webp",
+          "alt": "Curseblade Labirith emerging from the darkened shadows of Bonny Gaol with dual cirques",
+          "caption": "Curseblade Labirith — ascetic imprisoned in Bonny Gaol who stalks intruders in pitch darkness.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fextralife)",
+          "source_url": "https://eldenring.wiki.fextralife.com/Curseblade+Labirith",
+          "original_url": "https://static0.fextralifeimages.com/file/eldenring/2/2d/Curseblade-labirith-elden-ring-wiki-600px.png",
+          "kind": "screenshot",
+          "position": "42% 25%",
+          "width": 600,
+          "height": 338,
+          "label": "Curseblade Labirith"
+        },
+        {
+          "file": "assets/img/characters/royals/curseblade_meera.webp",
+          "alt": "A masked Curseblade ascetic crouched in jagged golden-edged cirques",
+          "caption": "Curseblade ascetic of the Hornsent — the haunted martial tradition shared by Curseblade Meera and Labirith.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Curseblade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d0/ER_-_Shadow_of_the_Erdtree_new_promotional_art3.jpg/revision/latest?cb=20240525175843",
+          "kind": "official_art",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 760,
+          "label": "Curseblade Ascetic (Meera)"
+        }
+      ]
+    },
+    "demi_human_onze": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/demi_human_onze.webp",
+          "alt": "Demi-Human Swordmaster Onze poised in a calm kendo stance with a star-lined katana",
+          "caption": "Demi-Human Swordmaster Onze — diminutive master swordsman of Belurat Gaol who attained star-lined sword mastery.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Demi-Human_Swordmaster_Onze",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e1/ER_Boss_Demi-Human_Swordmaster_Onze_profile.png/revision/latest?cb=20240823193213",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "demi_human_marigga": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/demi_human_marigga.webp",
+          "alt": "Demi-Human Queen Marigga standing atop the cliffs of the Cerulean Coast",
+          "caption": "Demi-Human Queen Marigga, towering matriarch along the Cerulean Coast wielding a Star-Lined Sword.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Demi-Human_Queen_Marigga",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bc/ER_Boss_Demi-Human_Queen_Marigga.png/revision/latest?cb=20240823195933",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "ralva": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/ralva.webp",
+          "alt": "Ralva the Great Red Bear prowling with thick crimson-brown fur and gnarled horns",
+          "caption": "Ralva the Great Red Bear — massive horned sovereign bear of Scadu Altus revered by practitioners of Bear Communion.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Great_Red_Bear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6a/SE_Enemy_Red_Bear01.png/revision/latest?cb=20251029040908",
+          "kind": "screenshot",
+          "position": "45% 30%",
+          "width": 752,
+          "height": 752
+        }
+      ]
+    },
+    "rugalea": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/rugalea.webp",
+          "alt": "Rugalea the Great Red Bear roaring furiously with horned brow and bared fangs",
+          "caption": "Rugalea the Great Red Bear — titanic primal sovereign of Rauh Base whose thunderous roar channels savage Bear Communion.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Great_Red_Bear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/69/SE_Enemy_Red_Bear_Closeup.png/revision/latest?cb=20251029040636",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 424,
+          "height": 424
+        }
+      ]
+    },
+    "lamenter": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/lamenter.webp",
+          "alt": "The Lamenter clutching its oversized weeping stone-like visage in the Lamenter's Gaol",
+          "caption": "The Lamenter — cursed ascetic sealed deep within Charo's gaol, swollen by agonizing divine lamentation.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lamenter",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/73/ER_Boss_Lamenter_profile.png/revision/latest?cb=20240822041348",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 600,
+          "height": 820
+        }
+      ]
+    },
+    "chief_bloodfiend": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/chief_bloodfiend.webp",
+          "alt": "Chief Bloodfiend towering inside Rivermouth Cave with a massive blood-caked arm",
+          "caption": "Chief Bloodfiend — hulking leader of the brutalized clan who discovered the Formless Mother amid the ashes of their kin.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Chief_Bloodfiend",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3f/ER_Boss_Chief_Bloodfiend.png/revision/latest?cb=20240823194705",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "ghostflame_dragons": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/ghostflame_dragons.webp",
+          "alt": "A decayed Ghostflame Dragon unleashing cold white-blue ghostflame across the Realm of Shadow",
+          "caption": "Ghostflame Dragon — corpse-dragon reanimated by ancient ghostflame haunting Gravesite Plain, Scadu Altus, and Cerulean Coast.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ghostflame_Dragon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/73/ER_Boss_Ghostflame_Dragon_Breath.png/revision/latest?cb=20240818200105",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "furnace_golems": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/furnace_golems.webp",
+          "alt": "A towering wicker-and-iron Furnace Golem blazing with the Fell God's visage across Gravesite Plain",
+          "caption": "Furnace Golem — colossal incendiary war-engine deployed by Messmer's crusade to burn the Realm of Shadow to ash.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Furnace_Golem",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/47/Furnace_Golem.jpg/revision/latest?cb=20240901085926",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 596,
+          "height": 820
+        }
+      ]
+    }
+  }
+}

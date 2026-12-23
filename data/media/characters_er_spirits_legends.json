@@ -1,0 +1,982 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Land of Shadow — Spirit Ash Heroes & Historical Legends",
+    "policy": "Authentic Elden Ring in-game screenshots, official FromSoftware/Bandai Namco renders/concept art, and canonical Spirit Ash / relic emblems only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "commander_niall": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/commander_niall_1.webp",
+          "alt": "Commander Niall wielding his lightning halberd and banner atop Castle Sol",
+          "caption": "Commander Niall — Veteran General of Castle Sol",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Commander_Niall",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f5/Commander_Niall.jpg/revision/latest?cb=20241231045024",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 607,
+          "height": 820,
+          "label": "Castle Sol"
+        },
+        {
+          "file": "assets/img/characters/world/commander_niall_2.webp",
+          "alt": "Official FromSoftware concept art of Commander Niall",
+          "caption": "Commander Niall — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Commander_Niall",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3f/ER_Concept_Art_Niall.jpg/revision/latest?cb=20240819025627",
+          "kind": "official_art",
+          "position": "30% 20%",
+          "width": 820,
+          "height": 540,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "commander_oneil": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/commander_oneil.webp",
+          "alt": "Commander O'Neil advancing with his weathered banner amid the Swamp of Aeonia",
+          "caption": "Commander O'Neil — Heart of Aeonia, Caelid",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Commander_O'Neil",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/45/Commander_ONiel.jpg/revision/latest?cb=20251030005620",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 737,
+          "height": 734
+        }
+      ]
+    },
+    "blind_swordsman": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/blind_swordsman.webp",
+          "alt": "In-game emblem of the Blue Dancer Charm commemorating the Blind Swordsman",
+          "caption": "Represented by Blue Dancer Charm",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Blue_Dancer_Charm",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d6/ER_Icon_Talisman_Blue_Dancer_Charm.png/revision/latest?cb=20220401035825",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "cleanrot_knight_finlay": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/cleanrot_knight_finlay_1.webp",
+          "alt": "A Cleanrot Knight wielding the golden Halo Scythe, arms of Hero Finlay",
+          "caption": "Cleanrot Knight Finlay — Wielder of the Halo Scythe",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Cleanrot_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1e/ER_Cleanrot_Knight_w_Halo_Scythe.jpg/revision/latest?cb=20230513192259",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 551,
+          "height": 820,
+          "label": "Cleanrot Knight"
+        },
+        {
+          "file": "assets/img/characters/world/cleanrot_knight_finlay_2.webp",
+          "alt": "In-game Spirit Ash icon of Cleanrot Knight Finlay",
+          "caption": "Represented by Cleanrot Knight Finlay Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Cleanrot_Knight_Finlay",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4f/ER_Icon_Ash_Cleanrot_Knight_Finlay_Ashes.png/revision/latest?cb=20220410234836",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "black_knife_tiche": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/black_knife_tiche_1.webp",
+          "alt": "In-game model render of a veiled Black Knife Assassin wielding the Black Knife",
+          "caption": "Black Knife Tiche — Numen Assassin of Destined Death",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Knife_Assassin",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/96/ER_Render_Black_Knife_Assassin.png/revision/latest?cb=20251219003421",
+          "kind": "official_art",
+          "position": "50% 20%",
+          "width": 729,
+          "height": 820,
+          "label": "Black Knife Assassin"
+        },
+        {
+          "file": "assets/img/characters/world/black_knife_tiche_2.webp",
+          "alt": "In-game Spirit Ash icon of Black Knife Tiche",
+          "caption": "Represented by Black Knife Tiche Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Knife_Tiche",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/90/ER_Icon_Ash_Black_Knife_Tiche.png/revision/latest?cb=20220410234706",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "black_knife_alecto": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/black_knife_alecto.webp",
+          "alt": "Alecto, Black Knife Ringleader advancing with the glowing red Black Knife",
+          "caption": "Alecto, Black Knife Ringleader — Ringleader's Evergaol, Moonlight Altar",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Alecto,_Black_Knife_Ringleader",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/db/ER_Alecto.jpeg/revision/latest?cb=20230320203257",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 449,
+          "height": 820
+        }
+      ]
+    },
+    "ancient_dragon_knight_kristoff": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/ancient_dragon_knight_kristoff_1.webp",
+          "alt": "A golden Leyndell Knight armed with spear and greatshield, order of Kristoff",
+          "caption": "Ancient Dragon Knight Kristoff — Golden Knight of Leyndell's Dragon Cult",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Leyndell_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cb/ER_Leyndell_Knight_w_Spear.jpg/revision/latest?cb=20230216210043",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 391,
+          "height": 820,
+          "label": "Leyndell Dragon Knight"
+        },
+        {
+          "file": "assets/img/characters/world/ancient_dragon_knight_kristoff_2.webp",
+          "alt": "In-game Spirit Ash icon of Ancient Dragon Knight Kristoff",
+          "caption": "Represented by Ancient Dragon Knight Kristoff Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Dragon_Knight_Kristoff",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c9/ER_Icon_Ash_Ancient_Dragon_Knight_Kristoff_Ashes.png/revision/latest?cb=20220410235041",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "banished_knight_oleg": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/banished_knight_oleg_1.webp",
+          "alt": "Spectral Banished Knight wielding dual greatswords like Banished Knight Oleg",
+          "caption": "Banished Knight Oleg — Spectral Wing of the Storm",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Banished_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c4/ER_Enemy_Banished_Knight_Phantom_w_Surcoat_and_Dual_Swords.png/revision/latest?cb=20240212100322",
+          "kind": "screenshot",
+          "position": "50% 8%",
+          "width": 820,
+          "height": 820,
+          "label": "Dual-Sword Phantom"
+        },
+        {
+          "file": "assets/img/characters/world/banished_knight_oleg_2.webp",
+          "alt": "In-game Spirit Ash icon of Banished Knight Oleg",
+          "caption": "Represented by Banished Knight Oleg Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Banished_Knight_Oleg",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/30/ER_Icon_Ash_Banished_Knight_Oleg_Ashes.png/revision/latest?cb=20220410235034",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "banished_knight_engvall": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/banished_knight_engvall_1.webp",
+          "alt": "Spectral Banished Knight wielding a storm halberd like Banished Knight Engvall",
+          "caption": "Banished Knight Engvall — Spectral Warden of the Fringes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Banished_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/03/ER_Enemy_Banished_Knight_Phantom_w_Surcoat_and_Halberd.png/revision/latest?cb=20240212100332",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820,
+          "label": "Halberd Phantom"
+        },
+        {
+          "file": "assets/img/characters/world/banished_knight_engvall_2.webp",
+          "alt": "In-game Spirit Ash icon of Banished Knight Engvall",
+          "caption": "Represented by Banished Knight Engvall Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Banished_Knight_Engvall",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6c/ER_Icon_Ash_Banished_Knight_Engvall_Ashes.png/revision/latest?cb=20220410235036",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "lhutel_the_headless": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/lhutel_the_headless_1.webp",
+          "alt": "Headless Mausoleum Knight bearing feathered armor and Partisan spear like Lhutel",
+          "caption": "Lhutel the Headless — Commander of the Headless Mausoleum Knights",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Mausoleum_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/19/ER_Mausoleum_Knight_w_Partisan.png/revision/latest?cb=20230719163549",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 361,
+          "height": 820,
+          "label": "Mausoleum Knight"
+        },
+        {
+          "file": "assets/img/characters/world/lhutel_the_headless_2.webp",
+          "alt": "In-game Spirit Ash icon of Lhutel the Headless",
+          "caption": "Represented by Lhutel the Headless Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Lhutel_the_Headless",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d8/ER_Icon_Ash_Lhutel_the_Headless.png/revision/latest?cb=20220410235043",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "bloodhound_knight_floh": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/bloodhound_knight_floh_1.webp",
+          "alt": "A crouched Bloodhound Knight armed with Bloodhound Claws",
+          "caption": "Bloodhound Knight Floh — The Rabid Stray of Gelmir Hero's Grave",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloodhound_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/da/ER_Bloodhound_Knight.png/revision/latest?cb=20230521195229",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 725,
+          "label": "Bloodhound Knight"
+        },
+        {
+          "file": "assets/img/characters/world/bloodhound_knight_floh_2.webp",
+          "alt": "In-game Spirit Ash icon of Bloodhound Knight Floh",
+          "caption": "Represented by Bloodhound Knight Floh Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloodhound_Knight_Floh",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/52/ER_Icon_Ash_Bloodhound_Knight_Floh.png/revision/latest?cb=20220410234703",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "bloodhound_knight_darriwil": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/bloodhound_knight_darriwil.webp",
+          "alt": "Bloodhound Knight Darriwil prowling inside the Forlorn Hound Evergaol",
+          "caption": "Bloodhound Knight Darriwil — Forlorn Hound Evergaol, Limgrave",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloodhound_Knight_Darriwil",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1b/ER_Bloodhound_Knight_Darriwil.jpg/revision/latest?cb=20230521043455",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 753,
+          "height": 820
+        }
+      ]
+    },
+    "redmane_knight_ogha": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/redmane_knight_ogha_1.webp",
+          "alt": "A Redmane Knight drawing a Greatbow in crimson-plumed armor like Ogha",
+          "caption": "Redmane Knight Ogha — Veteran Gravity Archer of Radahn's Redmanes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Redmane_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7f/ER_Redmane_Knight_w_Greatbow.png/revision/latest?cb=20230618143902",
+          "kind": "screenshot",
+          "position": "50% 8%",
+          "width": 330,
+          "height": 820,
+          "label": "Greatbow Archer"
+        },
+        {
+          "file": "assets/img/characters/world/redmane_knight_ogha_2.webp",
+          "alt": "In-game Spirit Ash icon of Redmane Knight Ogha",
+          "caption": "Represented by Redmane Knight Ogha Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Redmane_Knight_Ogha",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b5/ER_Icon_Ash_Redmane_Knight_Ogha.png/revision/latest?cb=20220410235039",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "crucible_knight_ordovis": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/crucible_knight_ordovis.webp",
+          "alt": "Crucible Knight Ordovis in red-gold Crucible Axe armor wielding Ordovis's Greatsword",
+          "caption": "Crucible Knight Ordovis — Auriza Hero's Grave, Capital Outskirts",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Crucible_Knight_Ordovis",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e3/ER_Crucible_Knight_Ordovis.jpg/revision/latest?cb=20230222134626",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 513,
+          "height": 820
+        }
+      ]
+    },
+    "crucible_knight_siluria": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/crucible_knight_siluria_1.webp",
+          "alt": "Crucible Knight Siluria standing in antlered Crucible Tree armor with Siluria's Tree",
+          "caption": "Crucible Knight Siluria — Sentinel of Deeproot Depths",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Crucible_Knight_Siluria",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d7/ER_Crucible_Knight_Siluria.jpg/revision/latest?cb=20241017055623",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 394,
+          "height": 820,
+          "label": "Deeproot Depths"
+        },
+        {
+          "file": "assets/img/characters/world/crucible_knight_siluria_2.webp",
+          "alt": "Official FromSoftware concept art of Crucible Knight Siluria's Crucible Tree armor",
+          "caption": "Crucible Knight Siluria — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Crucible_Knight_Siluria",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2d/Official_Concept_Art_for_Crucible_Knight_Siluria_%28Front_%26_Back%29.png/revision/latest?cb=20261003004317",
+          "kind": "official_art",
+          "position": "50% 15%",
+          "width": 690,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "fire_monk_amon": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/fire_monk_amon_1.webp",
+          "alt": "A Blackflame Monk clad in pale silver-trimmed robes wielding Monk's Flameblade",
+          "caption": "Blackflame Monk Amon — First Apostate of the Giants' Flame",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Blackflame_Monk",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d7/ER_Enemy_Blackflame_Monk_w_Curved_Sword.png/revision/latest?cb=20240212100354",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820,
+          "label": "Blackflame Monk"
+        },
+        {
+          "file": "assets/img/characters/world/fire_monk_amon_2.webp",
+          "alt": "In-game Spirit Ash icon of Blackflame Monk Amon",
+          "caption": "Represented by Blackflame Monk Amon Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Blackflame_Monk_Amon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/71/ER_Icon_Ash_Blackflame_Monk_Amon_Ashes.png/revision/latest?cb=20220410234859",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "omenkiller_rollo": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/omenkiller_rollo_1.webp",
+          "alt": "An Omenkiller wearing the horned Omensmirk Mask and twin Great Cleavers",
+          "caption": "Omenkiller Rollo — The First Omenkiller, Butcher of Antiquity",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Omenkiller",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4c/ER_Enemy_Omenkiller.png/revision/latest?cb=20240212101631",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820,
+          "label": "First Omenkiller"
+        },
+        {
+          "file": "assets/img/characters/world/omenkiller_rollo_2.webp",
+          "alt": "In-game Spirit Ash icon of Omenkiller Rollo",
+          "caption": "Represented by Omenkiller Rollo Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Omenkiller_Rollo",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/85/ER_Icon_Ash_Omenkiller_Rollo.png/revision/latest?cb=20220410235018",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "perfumer_tricia": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/perfumer_tricia_1.webp",
+          "alt": "Perfumer Tricia fighting alongside the Misbegotten Warrior in Unsightly Catacombs",
+          "caption": "Perfumer Tricia — Healer of the Impure in Unsightly Catacombs",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Perfumer_Tricia",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5a/ER_Misbegotten_Warrior_Perfumer_Tricia.jpeg/revision/latest?cb=20230419195434",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461,
+          "label": "Unsightly Catacombs"
+        },
+        {
+          "file": "assets/img/characters/world/perfumer_tricia_2.webp",
+          "alt": "A Leyndell Perfumer carrying the Perfumer's Shield in gilded robes",
+          "caption": "Perfumer Tricia — Bearer of Perfumer's Shield and Aromatic Sprays",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Perfumer",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/af/ER_Enemy_Perfumer_w_Shield.png/revision/latest?cb=20240212101650",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820,
+          "label": "Perfumer Physician"
+        }
+      ]
+    },
+    "depraved_perfumer_carmaan": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/depraved_perfumer_carmaan_1.webp",
+          "alt": "A crimson-cloaked Depraved Perfumer bearing alchemical flasks",
+          "caption": "Depraved Perfumer Carmaan — Heretic Alchemist of Volcano Manor",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Depraved_Perfumer",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/08/ER_Enemy_Depraved_Perfumer.png/revision/latest?cb=20240208045839",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820,
+          "label": "Depraved Perfumer"
+        },
+        {
+          "file": "assets/img/characters/world/depraved_perfumer_carmaan_2.webp",
+          "alt": "In-game Spirit Ash icon of Depraved Perfumer Carmaan",
+          "caption": "Represented by Depraved Perfumer Carmaan Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Depraved_Perfumer_Carmaan",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b5/ER_Icon_Ash_Depraved_Perfumer_Carmaan_Ashes.png/revision/latest?cb=20220410234801",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "finger_maiden_therolina": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/finger_maiden_therolina.webp",
+          "alt": "Finger Maiden Therolina standing silently at the Radahn Festival",
+          "caption": "Finger Maiden Therolina — Redmane Castle Festival Plaza",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Finger_Maiden_Therolina",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/04/ER_NPC_Therolina_%289.16%29.png/revision/latest?cb=20230713022858",
+          "kind": "screenshot",
+          "position": "50% 2%",
+          "width": 461,
+          "height": 820
+        }
+      ]
+    },
+    "dolores_the_sleeping_arrow": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/dolores_the_sleeping_arrow_1.webp",
+          "alt": "Dolores the Sleeping Arrow puppet preserved inside Preceptor Seluvis's hidden cellar",
+          "caption": "Dolores the Sleeping Arrow — Preserved in Seluvis's Hidden Puppet Cellar",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Dolores_the_Sleeping_Arrow",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/db/Eldenringdolorespuppet2.jpg/revision/latest?cb=20220504230611",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 779,
+          "label": "Seluvis's Puppet Cellar"
+        },
+        {
+          "file": "assets/img/characters/world/dolores_the_sleeping_arrow_2.webp",
+          "alt": "In-game Puppet icon of Dolores the Sleeping Arrow",
+          "caption": "Represented by Dolores the Sleeping Arrow Puppet",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Dolores_the_Sleeping_Arrow_Puppet",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5f/ER_Icon_Ash_Dolores_the_Sleeping_Arrow_Puppet.png/revision/latest?cb=20220410235106",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Puppet Relic"
+        }
+      ]
+    },
+    "jarwight": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/jarwight.webp",
+          "alt": "In-game Puppet icon of Jarwight wearing the Jar helm",
+          "caption": "Represented by Jarwight Puppet",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Jarwight_Puppet",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/dc/ER_Icon_Ash_Jarwight_Puppet.png/revision/latest?cb=20220410235108",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "stormhawk_deenh": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/stormhawk_deenh_1.webp",
+          "alt": "A white-plumed Stormhawk poised in flight",
+          "caption": "Stormhawk Deenh — White-Plumed Warhawk of Pre-Erdtree Stormveil",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Warhawk",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/91/ER_Enemy_Warhawk_White.png/revision/latest?cb=20240208063029",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 644,
+          "height": 644,
+          "label": "Stormhawk Raptor"
+        },
+        {
+          "file": "assets/img/characters/world/stormhawk_deenh_2.webp",
+          "alt": "In-game Spirit Ash icon of Stormhawk Deenh",
+          "caption": "Represented by Stormhawk Deenh Spirit Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Stormhawk_Deenh",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/79/ER_Icon_Ash_Stormhawk_Deenh.png/revision/latest?cb=20220410235031",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Spirit Ash Relic"
+        }
+      ]
+    },
+    "nightmaiden_and_swordstress": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/nightmaiden_and_swordstress_1.webp",
+          "alt": "A veiled Nox Nightmaiden of the Eternal City in twin-horned crown",
+          "caption": "Nox Nightmaiden — Eternal City Cleric of Nokstella",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Nox_Nightmaiden",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/68/ER_Nox_Nightmaiden.png/revision/latest?cb=20230521170037",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 389,
+          "height": 820,
+          "label": "Nox Nightmaiden"
+        },
+        {
+          "file": "assets/img/characters/world/nightmaiden_and_swordstress_2.webp",
+          "alt": "A Nox Swordstress wielding the Nox Flowing Sword",
+          "caption": "Nox Swordstress — Silk-Blindfolded Blade of Nokstella",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Nox_Swordstress",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f2/ER_Nox_Swordstress.png/revision/latest?cb=20230521163022",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 437,
+          "height": 820,
+          "label": "Nox Swordstress"
+        }
+      ]
+    },
+    "oracle_envoys": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/oracle_envoys_1.webp",
+          "alt": "In-game model render of an Oracle Envoy sounding golden bubbles from its horn",
+          "caption": "The Oracle Envoys — Blowing Sacred Bubbles from Their Golden Horns",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Oracle_Envoy",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/86/ER_Render_Oracle_Envoy.png/revision/latest?cb=20260118012947",
+          "kind": "official_art",
+          "position": "28% 45%",
+          "width": 820,
+          "height": 461,
+          "label": "Golden Horn Herald"
+        },
+        {
+          "file": "assets/img/characters/world/oracle_envoys_2.webp",
+          "alt": "Official FromSoftware concept art of the Oracle Envoys with their sacred horns",
+          "caption": "The Oracle Envoys — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Oracle_Envoy",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a5/ER_Concept_Art_Oracle_Envoy.jpg/revision/latest?cb=20240819025632",
+          "kind": "official_art",
+          "position": "50% 12%",
+          "width": 820,
+          "height": 656,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "alabaster_and_onyx_lords": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/alabaster_and_onyx_lords_1.webp",
+          "alt": "An Alabaster Lord wielding the Alabaster Lord's Sword",
+          "caption": "Alabaster Lord — Stone-Skinned Master of Gravitational Pull",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Alabaster_Lord",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/11/ER_Alabaster_Lord.png/revision/latest?cb=20240213054000",
+          "kind": "screenshot",
+          "position": "50% 4%",
+          "width": 416,
+          "height": 820,
+          "label": "Alabaster Lord"
+        },
+        {
+          "file": "assets/img/characters/world/alabaster_and_onyx_lords_2.webp",
+          "alt": "An Onyx Lord wielding the Onyx Lord's Greatsword inside the Sealed Tunnel",
+          "caption": "Onyx Lord — Sealed Tunnel, Altus Plateau",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Onyx_Lord",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/24/ER_Onyx_Lord_Sealed_Tunnel.png/revision/latest?cb=20230508172815",
+          "kind": "screenshot",
+          "position": "52% 20%",
+          "width": 806,
+          "height": 820,
+          "label": "Onyx Lord"
+        }
+      ]
+    },
+    "spirit_jellyfish_aurelia": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/spirit_jellyfish_aurelia_1.webp",
+          "alt": "The glowing Spirit Jellyfish Aureliette floating outside Stargazers' Ruins",
+          "caption": "Aureliette Waiting at Stargazers' Ruins — Mountaintops of the Giants",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Aureliette",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4e/ER_NPC_Aureliette_%281.1%29.png/revision/latest?cb=20230710221742",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 650,
+          "height": 650,
+          "label": "Aureliette (Stargazers' Ruins)"
+        },
+        {
+          "file": "assets/img/characters/world/spirit_jellyfish_aurelia_2.webp",
+          "alt": "A luminous blue Spirit Jellyfish drifting in the Lands Between",
+          "caption": "Aurelia — The Spirit Jellyfish Entrusted by Roderika",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Spirit_Jellyfish",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c2/ER_Spirit_Jellyfish_Blue.png/revision/latest?cb=20230702213930",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 531,
+          "height": 820,
+          "label": "Aurelia (Spirit Jellyfish)"
+        }
+      ]
+    },
+    "stormhawk_king": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/stormhawk_king.webp",
+          "alt": "In-game emblem of The Stormhawk King ashes enshrined in the Chapel of Anticipation",
+          "caption": "Represented by The Stormhawk King Ashes",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/The_Stormhawk_King",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0c/ER_Icon_Key_Item_The_Stormhawk_King.png/revision/latest?cb=20220411012006",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "rosus_usher_of_death": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/rosus_usher_of_death_1.webp",
+          "alt": "Weathered stone statue of Rosus, Usher of Death pointing toward a catacomb",
+          "caption": "Rosus, Usher of Death — Stone Guidepost Pointing to Hidden Catacombs",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Usher_of_Death,_Rosus",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/62/Rosus_statue.png/revision/latest?cb=20230410073253",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 820,
+          "height": 820,
+          "label": "Catacomb Guide Statue"
+        },
+        {
+          "file": "assets/img/characters/world/rosus_usher_of_death_2.webp",
+          "alt": "Official FromSoftware concept art of the hooded stone statue of Rosus",
+          "caption": "Statue of Rosus, Usher of Death — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Usher_of_Death,_Rosus",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fd/ER_Concept_Art_Statue_Rosus.png/revision/latest?cb=20260103073328",
+          "kind": "official_art",
+          "position": "50% 10%",
+          "width": 820,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "helphen_lampwood": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/helphen_lampwood.webp",
+          "alt": "In-game emblem of Helphen's Steeple, greatsword modeled on the Lampwood of the Spirit World",
+          "caption": "Represented by Helphen's Steeple",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Helphen's_Steeple",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9a/ER_Icon_weapon_Helphen%27s_Steeple.png/revision/latest?cb=20220411004122",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "milos_the_undersized_giant": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/milos_the_undersized_giant.webp",
+          "alt": "In-game emblem of the Sword of Milos forged from the undersized giant's spine",
+          "caption": "Represented by Sword of Milos",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Sword_of_Milos",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8b/ER_Icon_weapon_Sword_of_Milos.png/revision/latest?cb=20220411004134",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "chief_guardian_arghanthy": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/chief_guardian_arghanthy.webp",
+          "alt": "Chief Guardian Arghanthy bearing the One-Eyed Shield atop Guardians' Garrison",
+          "caption": "Chief Guardian Arghanthy — Guardians' Garrison, Mountaintops of the Giants",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Chief_Guardian_Arghanthy",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5a/ER_Chief_Guardian_Arganthy.png/revision/latest?cb=20230514234727",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 577,
+          "height": 820
+        }
+      ]
+    },
+    "prelate_birac": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/prelate_birac.webp",
+          "alt": "In-game emblem of the Cranial Vessel Candlestand bearing Fire Prelate Birac's own head",
+          "caption": "Represented by Cranial Vessel Candlestand",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Cranial_Vessel_Candlestand",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4c/ER_Icon_weapon_Cranial_Vessel_Candlestand.png/revision/latest?cb=20220411004744",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "fevor_devotee_of_st_trina": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/fevor_devotee_of_st_trina.webp",
+          "alt": "In-game emblem of Fevor's Cookbook preserving St. Trina's sleep crafts",
+          "caption": "Represented by Fevor's Cookbook",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Fevor's_Cookbook_1",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/54/ER_Icon_Book_fevor%27s_cookbook.png/revision/latest?cb=20220411001543",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "ancient_hero_of_zamor": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/ancient_hero_of_zamor_1.webp",
+          "alt": "Ancient Hero of Zamor clad in frostbitten wrappings wielding the Zamor Curved Sword",
+          "caption": "Ancient Hero of Zamor — Weeping Evergaol, Weeping Peninsula",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Hero_of_Zamor",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/18/ER_Zamor_Weeping_Evergaol.jpeg/revision/latest?cb=20230321220212",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 585,
+          "height": 820,
+          "label": "Weeping Evergaol"
+        },
+        {
+          "file": "assets/img/characters/world/ancient_hero_of_zamor_2.webp",
+          "alt": "Official FromSoftware concept art of the Ancient Hero of Zamor",
+          "caption": "Ancient Hero of Zamor — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Hero_of_Zamor",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/90/ER_Concept_Art_Zamor.png/revision/latest?cb=20251230052143",
+          "kind": "official_art",
+          "position": "50% 8%",
+          "width": 555,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "miranda_the_blighted_bloom": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/miranda_the_blighted_bloom.webp",
+          "alt": "Miranda the Blighted Bloom, towering elder carnivorous flower",
+          "caption": "Miranda the Blighted Bloom — Elder Carnivorous Blossom",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Miranda_the_Blighted_Bloom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bc/ER_Enemy_Miranda_Blossom_Blight.png/revision/latest?cb=20240911215615",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "tibia_mariners": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/tibia_mariners_1.webp",
+          "alt": "A Tibia Mariner paddling its spectral skiff across flooded ruins",
+          "caption": "The Tibia Mariners — Skeletal Boatmen of Those Who Live in Death",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Tibia_Mariner",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7c/ER_Boss_Tibia_Mariner_%281.1%29.png/revision/latest?cb=20250726054112",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 476,
+          "height": 476,
+          "label": "Spectral Skiff"
+        },
+        {
+          "file": "assets/img/characters/world/tibia_mariners_2.webp",
+          "alt": "Official FromSoftware concept art of a Tibia Mariner sounding its horn",
+          "caption": "Tibia Mariner — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Tibia_Mariner",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_Concept_Art_TibiaMariner.jpg/revision/latest?cb=20240819025708",
+          "kind": "official_art",
+          "position": "50% 24%",
+          "width": 820,
+          "height": 552,
+          "label": "Official Concept Art"
+        }
+      ]
+    }
+  }
+}

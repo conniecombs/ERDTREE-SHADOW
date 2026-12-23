@@ -1,0 +1,1512 @@
+{
+  "meta": {
+    "title": "Elden Ring & Shadow of the Erdtree — Key Items, Whetblades, Scrolls, Prayerbooks & Regalia",
+    "policy": "Authentic in-game item icons only (Elden Ring & Shadow of the Erdtree). Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "goods_8000": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_stonesword_key.webp",
+          "alt": "Stonesword Key — Elden Ring in-game item icon",
+          "caption": "Stonesword Key (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Stonesword_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bc/ER_Icon_Key_Item_stonesword_key.png/revision/latest?cb=20220411010527",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8010": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_rusty_key.webp",
+          "alt": "Rusty Key — Elden Ring in-game item icon",
+          "caption": "Rusty Key (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rusty_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/66/ER_Icon_Key_Item_Rusty_Key.png/revision/latest?cb=20220411010529",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8105": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_dectus_medallion_left.webp",
+          "alt": "Dectus Medallion (Left) — Elden Ring in-game item icon",
+          "caption": "Dectus Medallion (Left) (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dectus_Medallion_(Left)",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/92/ER_Icon_Key_Item_Dectus_Medallion_%28Left%29.png/revision/latest?cb=20220411010643",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8106": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_dectus_medallion_right.webp",
+          "alt": "Dectus Medallion (Right) — Elden Ring in-game item icon",
+          "caption": "Dectus Medallion (Right) (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dectus_Medallion_(Right)",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c0/ER_Icon_Key_Item_Dectus_Medallion_%28Right%29.png/revision/latest?cb=20220411010648",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8107": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_rold_medallion.webp",
+          "alt": "Rold Medallion — Elden Ring in-game item icon",
+          "caption": "Rold Medallion (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rold_Medallion",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/55/ER_Icon_Key_Item_Rold_Medallion.png/revision/latest?cb=20220411010653",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8109": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_academy_glintstone_key.webp",
+          "alt": "Academy Glintstone Key — Elden Ring in-game item icon",
+          "caption": "Academy Glintstone Key (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Academy_Glintstone_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3c/ER_Icon_Key_Item_Academy_Glintstone_Key.png/revision/latest?cb=20220411010707",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8111": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_carian_inverted_statue.webp",
+          "alt": "Carian Inverted Statue — Elden Ring in-game item icon",
+          "caption": "Carian Inverted Statue (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Carian_Inverted_Statue",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c8/ER_Icon_Key_Item_Carian_Inverted_Statue.png/revision/latest?cb=20220411011110",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8121": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_dark_moon_ring.webp",
+          "alt": "Dark Moon Ring — Elden Ring in-game item icon",
+          "caption": "Dark Moon Ring (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dark_Moon_Ring",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e3/ER_Icon_Key_Item_Dark_Moon_Ring.png/revision/latest?cb=20220411011032",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8126": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_fingerprint_grape.webp",
+          "alt": "Fingerprint Grape — Elden Ring in-game item icon",
+          "caption": "Fingerprint Grape (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fingerprint_Grape",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f4/ER_Icon_Key_Item_Fingerprint_Grape.png/revision/latest?cb=20220411011041",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8128": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_tonic_of_forgetfulness.webp",
+          "alt": "Tonic of Forgetfulness — Elden Ring in-game item icon",
+          "caption": "Tonic of Forgetfulness (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Tonic_of_Forgetfulness",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1d/ER_Icon_Key_Item_Tonic_of_Forgetfulness.png/revision/latest?cb=20220411011051",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8129": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_serpents_amnion.webp",
+          "alt": "Serpent's Amnion — Elden Ring in-game item icon",
+          "caption": "Serpent's Amnion (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Serpent%27s_Amnion",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c6/ER_Icon_Key_Item_Serpent%27s_Amnion.png/revision/latest?cb=20220411011056",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8131": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_irinas_letter.webp",
+          "alt": "Irina's Letter — Elden Ring in-game item icon",
+          "caption": "Irina's Letter (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Irina%27s_Letter",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d7/ER_Icon_Key_Item_Irina%27s_Letter.png/revision/latest?cb=20220411011106",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8134": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_drawing_room_key.webp",
+          "alt": "Drawing-Room Key — Elden Ring in-game item icon",
+          "caption": "Drawing-Room Key (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Drawing-Room_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a9/ER_Icon_Key_Item_Drawing-Room_Key.png/revision/latest?cb=20220411011119",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8136": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_ryas_necklace.webp",
+          "alt": "Rya's Necklace — Elden Ring in-game item icon",
+          "caption": "Rya's Necklace (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rya%27s_Necklace",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/dd/ER_Icon_Key_Item_Rya%27s_Necklace.png/revision/latest?cb=20220411011124",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8137": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/letter_volcano_manor.webp",
+          "alt": "Volcano Manor Invitation — Elden Ring in-game item icon",
+          "caption": "Volcano Manor Invitation (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Volcano_Manor_Invitation",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3d/ER_Icon_Key_Item_3055.png/revision/latest?cb=20220411011046",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8142": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_amber_starlight.webp",
+          "alt": "Amber Starlight — Elden Ring in-game item icon",
+          "caption": "Amber Starlight (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Amber_Starlight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/33/ER_Icon_Key_Item_Amber_Starlight.png/revision/latest?cb=20220411012018",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8143": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_seluviss_introduction.webp",
+          "alt": "Seluvis's Introduction — Elden Ring in-game item icon",
+          "caption": "Seluvis's Introduction (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Seluvis%27s_Introduction",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/90/ER_Icon_Key_Item_Seluvis%27s_Introduction.png/revision/latest?cb=20220411011150",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8144": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_sellens_primal_glintstone.webp",
+          "alt": "Sellen's Primal Glintstone — Elden Ring in-game item icon",
+          "caption": "Sellen's Primal Glintstone (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sellen%27s_Primal_Glintstone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/89/ER_Icon_Key_Item_Sellen%27s_Primal_Glintstone.png/revision/latest?cb=20220411011155",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8146": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_miniature_ranni.webp",
+          "alt": "Miniature Ranni — Elden Ring in-game item icon",
+          "caption": "Miniature Ranni (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Miniature_Ranni",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a2/ER_Icon_Key_Item_Miniature_Ranni.png/revision/latest?cb=20220411011200",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8154": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_lord_of_bloods_favor_clean.webp",
+          "alt": "Lord of Blood's Favor (Unstained Oath-Cloth) — Elden Ring in-game item icon",
+          "caption": "Lord of Blood's Favor — Unstained Oath-Cloth (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lord_of_Blood%27s_Favor",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d7/ER_Icon_Key_Item_Lord_of_Blood%27s_Favor_%28Clean%29.png/revision/latest?cb=20220411011448",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8155": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_lord_of_bloods_favor_soaked.webp",
+          "alt": "Lord of Blood's Favor (Blood-Soaked Oath-Cloth) — Elden Ring in-game item icon",
+          "caption": "Lord of Blood's Favor — Blood-Soaked Oath-Cloth (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lord_of_Blood%27s_Favor",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/ba/ER_Icon_Key_Item_Lord_of_Blood%27s_Favor_%28Soaked%29.png/revision/latest?cb=20220411011453",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8158": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_spirit_calling_bell.webp",
+          "alt": "Spirit Calling Bell — Elden Ring in-game item icon",
+          "caption": "Spirit Calling Bell (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Spirit_Calling_Bell",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/82/ER_Icon_Key_Item_Spirit_Calling_Bell.png/revision/latest?cb=20220411011503",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8159": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_fingerslayer_blade.webp",
+          "alt": "Fingerslayer Blade — Elden Ring in-game item icon",
+          "caption": "Fingerslayer Blade (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fingerslayer_Blade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/48/ER_Icon_Key_Item_Fingerslayer_Blade.png/revision/latest?cb=20220411011507",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8161": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_sewing_needle.webp",
+          "alt": "Sewing Needle — Elden Ring in-game item icon",
+          "caption": "Sewing Needle (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sewing_Needle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/60/ER_Icon_Key_Item_Sewing_Needle.png/revision/latest?cb=20220411011511",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8162": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_gold_sewing_needle.webp",
+          "alt": "Gold Sewing Needle — Elden Ring in-game item icon",
+          "caption": "Gold Sewing Needle (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gold_Sewing_Needle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/23/ER_Icon_Key_Item_Gold_Sewing_Needle.png/revision/latest?cb=20220411011516",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8163": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_tailoring_tools.webp",
+          "alt": "Tailoring Tools — Elden Ring in-game item icon",
+          "caption": "Tailoring Tools (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Tailoring_Tools",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/10/ER_Icon_Key_Item_Tailoring_Tools.png/revision/latest?cb=20220411011521",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8164": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_seluviss_potion.webp",
+          "alt": "Seluvis's Potion — Elden Ring in-game item icon",
+          "caption": "Seluvis's Potion (Crafting Container)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Seluvis%27s_Potion",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/80/ER_Icon_Key_Item_Seluvis%27s_Potion.png/revision/latest?cb=20220411011526",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8166": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_amber_draught.webp",
+          "alt": "Amber Draught — Elden Ring in-game item icon",
+          "caption": "Amber Draught (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Amber_Draught",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/36/ER_Icon_Key_Item_Amber_Draught.png/revision/latest?cb=20220411011535",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8168": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_dancers_castanets.webp",
+          "alt": "Dancer's Castanets — Elden Ring in-game item icon",
+          "caption": "Dancer's Castanets (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dancer%27s_Castanets",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b2/ER_Icon_Key_Item_Dancer%27s_Castanets.png/revision/latest?cb=20220411011546",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8169": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_sellian_sealbreaker.webp",
+          "alt": "Sellian Sealbreaker — Elden Ring in-game item icon",
+          "caption": "Sellian Sealbreaker (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sellian_Sealbreaker",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/08/ER_Icon_Key_Item_Sellian_Sealbreaker.png/revision/latest?cb=20220411011549",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8171": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_chrysalids_memento.webp",
+          "alt": "Chrysalids' Memento — Elden Ring in-game item icon",
+          "caption": "Chrysalids' Memento (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Chrysalids%27_Memento",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9d/ER_Icon_Key_Item_Chrysalids%27_Memento.png/revision/latest?cb=20220411011558",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8172": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_black_knifeprint.webp",
+          "alt": "Black Knifeprint — Elden Ring in-game item icon",
+          "caption": "Black Knifeprint (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Knifeprint",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c5/ER_Icon_Key_Item_Black_Knifeprint.png/revision/latest?cb=20220411011603",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8174": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_academy_glintstone_key.webp",
+          "alt": "Academy Glintstone Key — Elden Ring in-game item icon",
+          "caption": "Academy Glintstone Key (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Academy_Glintstone_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3c/ER_Icon_Key_Item_Academy_Glintstone_Key.png/revision/latest?cb=20220411010707",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8175": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_haligtree_secret_medallion_left.webp",
+          "alt": "Haligtree Secret Medallion (Left) — Elden Ring in-game item icon",
+          "caption": "Haligtree Secret Medallion (Left) (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Haligtree_Secret_Medallion_(Left)",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c8/ER_Icon_Key_Item_Haligtree_Secret_Medallion_%28Left%29.png/revision/latest?cb=20220411011950",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8176": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_haligtree_secret_medallion_right.webp",
+          "alt": "Haligtree Secret Medallion (Right) — Elden Ring in-game item icon",
+          "caption": "Haligtree Secret Medallion (Right) (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Haligtree_Secret_Medallion_(Right)",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/57/ER_Icon_Key_Item_Haligtree_Secret_Medallion_%28Right%29.png/revision/latest?cb=20220411011955",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8185": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_larval_tear.webp",
+          "alt": "Larval Tear — Elden Ring in-game item icon",
+          "caption": "Larval Tear (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Larval_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ed/ER_Icon_Key_Item_Larval_Tear.png/revision/latest?cb=20240904022444",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8186": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_imbued_sword_key.webp",
+          "alt": "Imbued Sword Key — Elden Ring in-game item icon",
+          "caption": "Imbued Sword Key (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Imbued_Sword_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/55/ER_Icon_Key_Item_Imbued_Sword_Key.png/revision/latest?cb=20220411011657",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8187": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_miniature_ranni_abandoned.webp",
+          "alt": "Miniature Ranni (Empty Husk) — Elden Ring in-game item icon",
+          "caption": "Miniature Ranni — Empty Husk (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Miniature_Ranni",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c7/ER_Icon_Key_Item_Miniature_Ranni_%28Abandoned%29.png/revision/latest?cb=20230713153829",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8188": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_golden_tailoring_tools.webp",
+          "alt": "Golden Tailoring Tools — Elden Ring in-game item icon",
+          "caption": "Golden Tailoring Tools (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Tailoring_Tools",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/29/ER_Icon_Key_Item_Golden_Tailoring_Tools.png/revision/latest?cb=20220411011914",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8191": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_cursemark_of_death.webp",
+          "alt": "Cursemark of Death — Elden Ring in-game item icon",
+          "caption": "Cursemark of Death (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cursemark_of_Death",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/93/ER_Icon_Key_Item_Cursemark_of_Death.png/revision/latest?cb=20220411011920",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8193": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_seedbed_curse.webp",
+          "alt": "Seedbed Curse — Elden Ring in-game item icon",
+          "caption": "Seedbed Curse (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Seedbed_Curse",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3a/ER_Icon_Key_Item_Seedbed_Curse.png/revision/latest?cb=20220411012000",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8194": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_the_stormhawk_king.webp",
+          "alt": "The Stormhawk King — Elden Ring in-game item icon",
+          "caption": "The Stormhawk King (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/The_Stormhawk_King",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0c/ER_Icon_Key_Item_The_Stormhawk_King.png/revision/latest?cb=20220411012006",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8196": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_unalloyed_gold_needle_restored.webp",
+          "alt": "Unalloyed Gold Needle (Returned by Millicent) — Elden Ring in-game item icon",
+          "caption": "Unalloyed Gold Needle — Returned by Millicent (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Unalloyed_Gold_Needle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fa/ER_Icon_Key_Item_Unalloyed_Gold_Needle_%28Restored%29.png/revision/latest?cb=20230713145042",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8197": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_sewer_gaol_key.webp",
+          "alt": "Sewer-Gaol Key — Elden Ring in-game item icon",
+          "caption": "Sewer-Gaol Key (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sewer-Gaol_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9f/ER_Icon_Key_Item_Sewer-Gaol_Key.png/revision/latest?cb=20220411011918",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8199": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_discarded_palace_key.webp",
+          "alt": "Discarded Palace Key — Elden Ring in-game item icon",
+          "caption": "Discarded Palace Key (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Discarded_Palace_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/55/ER_Icon_Key_Item_Discarded_Palace_Key.png/revision/latest?cb=20220411012014",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8222": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_alexanders_innards.webp",
+          "alt": "Alexander's Innards — Elden Ring in-game item icon",
+          "caption": "Alexander's Innards (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Alexander%27s_Innards",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8f/ER_Icon_Key_Item_Alexander%27s_innards.png/revision/latest?cb=20220411012021",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8500": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_crafting_kit.webp",
+          "alt": "Crafting Kit — Elden Ring in-game item icon",
+          "caption": "Crafting Kit (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crafting_Kit",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9b/ER_Icon_Key_Item_crafting_kit.png/revision/latest?cb=20220411010533",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8590": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_whetstone_knife.webp",
+          "alt": "Whetstone Knife — Elden Ring in-game item icon",
+          "caption": "Whetstone Knife (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Whetstone_Knife",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b4/ER_Icon_Key_Item_Whetstone_Knife.png/revision/latest?cb=20220411011458",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8850": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/scroll_academy.webp",
+          "alt": "Conspectus Scroll — Elden Ring in-game item icon",
+          "caption": "Conspectus Scroll (Scroll & Prayerbook)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Conspectus_Scroll",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/72/ER_Icon_Scroll_Academy.png/revision/latest?cb=20220411001716",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8851": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/scroll_royal_house.webp",
+          "alt": "Royal House Scroll — Elden Ring in-game item icon",
+          "caption": "Royal House Scroll (Scroll & Prayerbook)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Royal_House_Scroll",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f6/ER_Icon_Scroll_Royal_House.png/revision/latest?cb=20220411001719",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8855": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/book_fire_monks_prayerbook.webp",
+          "alt": "Fire Monks' Prayerbook — Elden Ring in-game item icon",
+          "caption": "Fire Monks' Prayerbook (Scroll & Prayerbook)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fire_Monks%27_Prayerbook",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c5/ER_Icon_Book_Fire_Monks%27_Prayerbook.png/revision/latest?cb=20220411001444",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8856": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/book_giants_prayerbook.webp",
+          "alt": "Giant's Prayerbook — Elden Ring in-game item icon",
+          "caption": "Giant's Prayerbook (Scroll & Prayerbook)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Giant%27s_Prayerbook",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/67/ER_Icon_Book_Giant%27s_Prayerbook.png/revision/latest?cb=20220411001450",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8857": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/book_godskin_prayerbook.webp",
+          "alt": "Godskin Prayerbook — Elden Ring in-game item icon",
+          "caption": "Godskin Prayerbook (Scroll & Prayerbook)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godskin_Prayerbook",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/db/ER_Icon_Book_Godskin_Prayerbook.png/revision/latest?cb=20220411001453",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8858": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/book_two_fingers_prayerbook.webp",
+          "alt": "Two Fingers' Prayerbook — Elden Ring in-game item icon",
+          "caption": "Two Fingers' Prayerbook (Scroll & Prayerbook)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Two_Fingers%27_Prayerbook",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/38/ER_Icon_Book_Two_Fingers%27_Prayerbook.png/revision/latest?cb=20220411001455",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8859": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/book_assassins_prayerbook.webp",
+          "alt": "Assassin's Prayerbook — Elden Ring in-game item icon",
+          "caption": "Assassin's Prayerbook (Scroll & Prayerbook)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Assassin%27s_Prayerbook",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/09/ER_Icon_Book_Assassin%27s_Prayerbook.png/revision/latest?cb=20220411001458",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8860": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/book_erdtree_prayerbook.webp",
+          "alt": "Erdtree Prayerbook — Elden Ring in-game item icon",
+          "caption": "Erdtree Prayerbook (Scroll & Prayerbook)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Erdtree_Prayerbook",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6a/ER_Icon_Book_00320.png/revision/latest?cb=20220411001501",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8861": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/book_erdtree_codex.webp",
+          "alt": "Erdtree Codex — Elden Ring in-game item icon",
+          "caption": "Erdtree Codex (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Erdtree_Codex",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4a/ER_Icon_Book_00321.png/revision/latest?cb=20220411001504",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8862": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/book_golden_order_principia.webp",
+          "alt": "Golden Order Principia — Elden Ring in-game item icon",
+          "caption": "Golden Order Principia (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Order_Principia",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/07/ER_Icon_Book_Golden_Order_Principia.png/revision/latest?cb=20220411001506",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8864": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/book_dragon_cult_prayerbook.webp",
+          "alt": "Dragon Cult Prayerbook — Elden Ring in-game item icon",
+          "caption": "Dragon Cult Prayerbook (Scroll & Prayerbook)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dragon_Cult_Prayerbook",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/af/ER_Icon_Book_Dragon_Cult_Prayerbook.png/revision/latest?cb=20220411001511",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8865": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/book_ancient_dragon_prayerbook.webp",
+          "alt": "Ancient Dragon Prayerbook — Elden Ring in-game item icon",
+          "caption": "Ancient Dragon Prayerbook (Scroll & Prayerbook)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Dragon_Prayerbook",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ac/ER_Icon_Book_Ancient_Dragon_Prayerbook.png/revision/latest?cb=20220411001514",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8866": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/scroll_academy.webp",
+          "alt": "Academy Scroll — Elden Ring in-game item icon",
+          "caption": "Academy Scroll (Scroll & Prayerbook)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Academy_Scroll",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/72/ER_Icon_Scroll_Academy.png/revision/latest?cb=20220411001716",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8970": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_whetblade_iron.webp",
+          "alt": "Iron Whetblade — Elden Ring in-game item icon",
+          "caption": "Iron Whetblade (Whetblade)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Iron_Whetblade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_Icon_Key_Item_Whetblade_Iron.png/revision/latest?cb=20220411010721",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8971": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_whetblade_red_hot.webp",
+          "alt": "Red-Hot Whetblade — Elden Ring in-game item icon",
+          "caption": "Red-Hot Whetblade (Whetblade)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Red-Hot_Whetblade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f5/ER_Icon_Key_Item_Whetblade_Red-Hot.png/revision/latest?cb=20220411010726",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8972": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_whetblade_sanctified.webp",
+          "alt": "Sanctified Whetblade — Elden Ring in-game item icon",
+          "caption": "Sanctified Whetblade (Whetblade)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sanctified_Whetblade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ee/ER_Icon_Key_Item_Whetblade_Sanctified.png/revision/latest?cb=20220411011027",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8973": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_whetblade_glintstone.webp",
+          "alt": "Glintstone Whetblade — Elden Ring in-game item icon",
+          "caption": "Glintstone Whetblade (Whetblade)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Whetblade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/79/ER_Icon_Key_Item_Whetblade_Glintstone.png/revision/latest?cb=20220411011010",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8974": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_whetblade_black.webp",
+          "alt": "Black Whetblade — Elden Ring in-game item icon",
+          "caption": "Black Whetblade (Whetblade)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Whetblade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/43/ER_Icon_Key_Item_Whetblade_Black.png/revision/latest?cb=20220411011030",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8975": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_unalloyed_gold_needle_broken.webp",
+          "alt": "Unalloyed Gold Needle (Broken) — Elden Ring in-game item icon",
+          "caption": "Unalloyed Gold Needle — Broken (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Unalloyed_Gold_Needle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d1/ER_Icon_Key_Item_Unalloyed_Gold_Needle_%28Broken%29.png/revision/latest?cb=20220411011932",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8976": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_unalloyed_gold_needle_repaired.webp",
+          "alt": "Unalloyed Gold Needle (Repaired by Sage Gowry) — Elden Ring in-game item icon",
+          "caption": "Unalloyed Gold Needle — Repaired by Sage Gowry (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Unalloyed_Gold_Needle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5f/ER_Icon_Key_Item_Unalloyed_Gold_Needle_%28Repaired%29.png/revision/latest?cb=20230713145025",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8977": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_valkyries_prosthesis.webp",
+          "alt": "Valkyrie's Prosthesis — Elden Ring in-game item icon",
+          "caption": "Valkyrie's Prosthesis (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Valkyrie%27s_Prosthesis",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c6/ER_Icon_Key_Item_Valkyrie%27s_Prosthesis.png/revision/latest?cb=20220411011941",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8979": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_beast_eye.webp",
+          "alt": "Beast Eye — Elden Ring in-game item icon",
+          "caption": "Beast Eye (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Beast_Eye",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/da/ER_Icon_Key_Item_Beast_Eye.png/revision/latest?cb=20220412034424",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8980": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_weathered_dagger.webp",
+          "alt": "Weathered Dagger — Elden Ring in-game item icon",
+          "caption": "Weathered Dagger (Key Item)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Weathered_Dagger",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a1/ER_Icon_Key_Item_Weathered_Dagger.png/revision/latest?cb=20220411011901",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9500": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_cracked_pot.webp",
+          "alt": "Cracked Pot — Elden Ring in-game item icon",
+          "caption": "Cracked Pot (Crafting Container)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cracked_Pot",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d0/ER_Icon_Key_Item_cracked_pot.png/revision/latest?cb=20220411000540",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9501": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_ritual_pot.webp",
+          "alt": "Ritual Pot — Elden Ring in-game item icon",
+          "caption": "Ritual Pot (Crafting Container)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ritual_Pot",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5a/ER_Icon_Key_Item_ritual_pot.png/revision/latest?cb=20220411010711",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9510": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_perfume_bottle.webp",
+          "alt": "Perfume Bottle — Elden Ring in-game item icon",
+          "caption": "Perfume Bottle (Crafting Container)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Perfume_Bottle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/94/ER_Icon_Key_Item_perfume_bottle.png/revision/latest?cb=20220411002125",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_10010": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/bolstering_golden_seed.webp",
+          "alt": "Golden Seed — Elden Ring in-game item icon",
+          "caption": "Golden Seed (Flask Upgrade)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Seed",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/39/ER_Icon_bolstering_golden_seed.png/revision/latest?cb=20220411013435",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_10020": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/bolstering_sacred_tear.webp",
+          "alt": "Sacred Tear — Elden Ring in-game item icon",
+          "caption": "Sacred Tear (Flask Upgrade)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sacred_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/15/ER_Icon_bolstering_sacred_tear.png/revision/latest?cb=20220411013437",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2009600": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/regalia_tree_sentinel.webp",
+          "alt": "Spectral Steed Regalia: Tree Sentinel — Elden Ring in-game item icon",
+          "caption": "Spectral Steed Regalia: Tree Sentinel (Spectral Steed Regalia)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Torrent",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/ff/MENU_Knowledge_03900.png/revision/latest?cb=20260830102104",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2009610": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/regalia_carian_silver.webp",
+          "alt": "Spectral Steed Regalia: Carian Silver — Elden Ring in-game item icon",
+          "caption": "Spectral Steed Regalia: Carian Silver (Spectral Steed Regalia)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Torrent",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/80/MENU_Knowledge_03901.png/revision/latest?cb=20260830102332",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2009620": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/regalia_funereal_night.webp",
+          "alt": "Spectral Steed Regalia: Funereal Night — Elden Ring in-game item icon",
+          "caption": "Spectral Steed Regalia: Funereal Night (Spectral Steed Regalia)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Torrent",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/07/MENU_Knowledge_03902.png/revision/latest?cb=20260830102413",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008003": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_igons_furled_finger.webp",
+          "alt": "Igon's Furled Finger — Shadow of the Erdtree in-game item icon",
+          "caption": "Igon's Furled Finger (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Igon%27s_Furled_Finger",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/96/ER_Icon_Key_Item_Igon%27s_Furled_Finger.png/revision/latest?cb=20240804192536",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008004": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_well_depths_key.webp",
+          "alt": "Well Depths Key — Shadow of the Erdtree in-game item icon",
+          "caption": "Well Depths Key (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Well_Depths_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1f/ER_Icon_Key_Item_Well_Depths_Key.png/revision/latest?cb=20240804193225",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008005": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_gaol_upper_level_key.webp",
+          "alt": "Gaol Upper Level Key — Shadow of the Erdtree in-game item icon",
+          "caption": "Gaol Upper Level Key (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gaol_Upper_Level_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6c/ER_Icon_Key_Item_Gaol_Upper_Level_Key.png/revision/latest?cb=20240804192533",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008006": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_gaol_lower_level_key.webp",
+          "alt": "Gaol Lower Level Key — Shadow of the Erdtree in-game item icon",
+          "caption": "Gaol Lower Level Key (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gaol_Lower_Level_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cc/ER_Icon_Key_Item_Gaol_Lower_Level_Key.png/revision/latest?cb=20240804192532",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008008": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_hole_laden_necklace.webp",
+          "alt": "Hole-Laden Necklace — Shadow of the Erdtree in-game item icon",
+          "caption": "Hole-Laden Necklace (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Hole-Laden_Necklace",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e8/ER_Icon_Key_Item_Hole-Laden_Necklace.png/revision/latest?cb=20240804192534",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008011": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_heart_of_bayle.webp",
+          "alt": "Heart of Bayle — Shadow of the Erdtree in-game item icon",
+          "caption": "Heart of Bayle (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Heart_of_Bayle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d8/ER_Icon_Key_Item_Heart_of_Bayle.png/revision/latest?cb=20240804192534",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008013": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_storeroom_key.webp",
+          "alt": "Storeroom Key — Shadow of the Erdtree in-game item icon",
+          "caption": "Storeroom Key (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Storeroom_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4b/ER_Icon_Key_Item_Storeroom_Key.png/revision/latest?cb=20240804193224",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008014": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_secret_rite_scroll.webp",
+          "alt": "Secret Rite Scroll — Shadow of the Erdtree in-game item icon",
+          "caption": "Secret Rite Scroll (Scroll & Prayerbook)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Secret_Rite_Scroll",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c3/ER_Icon_Key_Item_Secret_Rite_Scroll.png/revision/latest?cb=20240804193223",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008015": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_letter_for_freyja.webp",
+          "alt": "Letter for Freyja — Shadow of the Erdtree in-game item icon",
+          "caption": "Letter for Freyja (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Letter_for_Freyja",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7c/ER_Icon_Key_Item_Letter_for_Freyja.png/revision/latest?cb=20240804192537",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008019": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_black_syrup.webp",
+          "alt": "Black Syrup — Shadow of the Erdtree in-game item icon",
+          "caption": "Black Syrup (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Syrup",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0f/ER_Icon_Key_Item_Black_Syrup.png/revision/latest?cb=20240804193627",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008021": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_messmers_kindling.webp",
+          "alt": "Messmer's Kindling — Shadow of the Erdtree in-game item icon",
+          "caption": "Messmer's Kindling (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Messmer%27s_Kindling",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f4/ER_Icon_Key_Item_Messmer%27s_Kindling.png/revision/latest?cb=20240624171543",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008023": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_keep_wall_key.webp",
+          "alt": "Keep Wall Key — Shadow of the Erdtree in-game item icon",
+          "caption": "Keep Wall Key (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Keep_Wall_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4c/ER_Icon_Key_Item_Keep_Wall_Key.png/revision/latest?cb=20240804192536",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008033": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_larval_tear_sote.webp",
+          "alt": "Larval Tear (Land of Shadow Spiritgrave Variant) — Shadow of the Erdtree in-game item icon",
+          "caption": "Larval Tear — Land of Shadow Spiritgrave Variant (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Larval_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fe/ER_Icon_Key_Item_Larval_Tear_%28SotE%29.png/revision/latest?cb=20240624170914",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008036": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_prayer_room_key.webp",
+          "alt": "Prayer Room Key — Shadow of the Erdtree in-game item icon",
+          "caption": "Prayer Room Key (Key Item)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Prayer_Room_Key",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ec/ER_Icon_Key_Item_Prayer_Room_Key.png/revision/latest?cb=20240804192529",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2009500": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/key_item_hefty_cracked_pot.webp",
+          "alt": "Hefty Cracked Pot — Shadow of the Erdtree in-game item icon",
+          "caption": "Hefty Cracked Pot (Crafting Container)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Hefty_Cracked_Pot",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6b/ER_Icon_Key_Item_Hefty_Cracked_Pot.png/revision/latest?cb=20240624172225",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    }
+  }
+}

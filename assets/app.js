@@ -30,12 +30,14 @@
     char_to_mysteries: {},
     char_to_endings: {}
   };
+  const MEDIA = window.ER_MEDIA || { places: {}, characters: {}, items: {} };
 
   // Fast O(1) Lookup Maps
   const CHAR_BY_ID = new Map();
   const CHAR_BY_NAME_FOLD = new Map();
   const ITEM_BY_ID = new Map();
   const ITEM_BY_NAME_FOLD = new Map();
+  const ITEMS_BY_NAME_FOLD = new Map();
   const SPEAKER_BY_ID = new Map();
   const SPEAKER_BY_NAME_FOLD = new Map();
   const GOD_BY_ID = new Map();
@@ -282,6 +284,434 @@
   }
 
   // ==========================================================================
+  // EDITORIAL CODEX MEDIA HELPERS, NATIVE LIGHTBOX & IN-PLACE SWITCHERS
+  // ==========================================================================
+
+  const MEDIA_KIND_LABELS = {
+    screenshot: 'In-Game Screenshot',
+    official_art: 'Official Artwork',
+    icon: 'In-Game Icon',
+    emblem: 'Emblematic Relic'
+  };
+
+  function getMedia(section, id) {
+    if (!section || !id) return [];
+    const store = window.ER_MEDIA || MEDIA;
+    const bucket = store && store[section];
+    if (!bucket || !Object.prototype.hasOwnProperty.call(bucket, id)) return [];
+    const list = bucket[id];
+    if (!Array.isArray(list)) return [];
+    return list.filter((img) => img && typeof img.file === 'string' && img.file.trim().length > 0);
+  }
+
+  function getMediaKindLabel(kind) {
+    return MEDIA_KIND_LABELS[kind] || 'Archival Image';
+  }
+
+  function renderMediaGameBadge(game) {
+    const g = String(game || '').trim();
+    if (!g) return '';
+    const low = g.toLowerCase();
+    if (low === 'both' || (low.includes('elden ring') && (low.includes('shadow') || low.includes('sote')))) {
+      return '<span class="badge badge-both">Elden Ring &amp; Shadow of the Erdtree</span>';
+    }
+    if (low.includes('shadow') || low === 'sote' || low === 'dlc') {
+      return `<span class="badge badge-sote">${esc(g)}</span>`;
+    }
+    return `<span class="badge badge-base">${esc(g)}</span>`;
+  }
+
+  function safeObjectPosition(pos, fallback = '50% 20%') {
+    const s = typeof pos === 'string' ? pos.trim() : '';
+    return /^[0-9a-zA-Z%.\s-]+$/.test(s) ? s : fallback;
+  }
+
+  function safeExternalUrl(url) {
+    const s = typeof url === 'string' ? url.trim() : '';
+    return /^https?:\/\//i.test(s) ? s : '';
+  }
+
+  function mediaDimsAttrs(img) {
+    const w = Number(img && img.width);
+    const h = Number(img && img.height);
+    return Number.isFinite(w) && w > 0 && Number.isFinite(h) && h > 0
+      ? ` width="${Math.round(w)}" height="${Math.round(h)}"`
+      : '';
+  }
+
+  function getPortraitCaptionParts(img) {
+    const label = (img && img.label ? String(img.label) : '').trim();
+    const rawCap = (img && img.caption ? String(img.caption) : '').trim();
+    const cap =
+      rawCap && rawCap.toLowerCase() !== label.toLowerCase()
+        ? rawCap
+        : !label
+          ? (img && img.alt ? String(img.alt) : '').trim()
+          : '';
+    return { label, cap };
+  }
+
+  function getMediaEntityTitle(section, id) {
+    if (section === 'characters') return CHAR_BY_ID.get(id)?.name || '';
+    if (section === 'places') return REGION_BY_ID.get(id)?.name || '';
+    if (section === 'items') {
+      return ITEM_BY_ID.get(id)?.name || loadingById.get(id)?.title || '';
+    }
+    return '';
+  }
+
+  const lightboxState = {
+    section: '',
+    id: '',
+    images: [],
+    index: 0,
+    opener: null
+  };
+
+  let mediaLightboxEl = null;
+
+  function ensureMediaLightbox() {
+    let dlg = document.getElementById('media-lightbox');
+    if (dlg) {
+      mediaLightboxEl = dlg;
+      return dlg;
+    }
+    dlg = document.createElement('dialog');
+    dlg.id = 'media-lightbox';
+    dlg.className = 'media-lightbox';
+    dlg.setAttribute('aria-labelledby', 'media-lightbox-title');
+    dlg.innerHTML = `
+      <div class="media-lightbox-shell">
+        <div class="media-lightbox-header">
+          <div class="media-lightbox-heading">
+            <h2 id="media-lightbox-title" class="media-lightbox-title"></h2>
+            <div id="media-lightbox-badges" class="card-badges"></div>
+          </div>
+          <button type="button" class="media-lightbox-close" data-lightbox-close aria-label="Close image viewer (Esc)">
+            <svg width="18" height="18" aria-hidden="true"><use href="#icon-close"></use></svg>
+          </button>
+        </div>
+        <div id="media-lightbox-stage" class="media-lightbox-stage">
+          <button type="button" class="media-lightbox-nav media-lightbox-prev" data-lightbox-prev aria-label="Previous image" hidden>&#8249;</button>
+          <figure id="media-lightbox-figure" class="media-lightbox-figure">
+            <img id="media-lightbox-img" class="media-lightbox-img" loading="eager" decoding="async" alt="" />
+          </figure>
+          <button type="button" class="media-lightbox-nav media-lightbox-next" data-lightbox-next aria-label="Next image" hidden>&#8250;</button>
+        </div>
+        <div class="media-lightbox-footer">
+          <p id="media-lightbox-caption" class="media-lightbox-caption"></p>
+          <div class="media-lightbox-meta">
+            <a id="media-lightbox-source" class="media-lightbox-source" target="_blank" rel="noopener noreferrer" hidden></a>
+            <div id="media-lightbox-thumbs" class="media-lightbox-thumbs" role="group" aria-label="Select image" hidden></div>
+          </div>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(dlg);
+
+    dlg.addEventListener('click', (e) => {
+      if (e.target === dlg) {
+        dlg.close();
+        return;
+      }
+      if (!e.target || typeof e.target.closest !== 'function') return;
+      if (e.target.closest('[data-lightbox-close]')) {
+        dlg.close();
+        return;
+      }
+      if (e.target.closest('[data-lightbox-prev]')) {
+        stepMediaLightbox(-1);
+        return;
+      }
+      if (e.target.closest('[data-lightbox-next]')) {
+        stepMediaLightbox(1);
+        return;
+      }
+      const jumpBtn = e.target.closest('[data-lightbox-jump]');
+      if (jumpBtn) {
+        const jumpIdx = Number(jumpBtn.dataset.lightboxJump);
+        if (Number.isInteger(jumpIdx)) {
+          lightboxState.index = jumpIdx;
+          renderMediaLightboxSlide();
+        }
+      }
+    });
+
+    dlg.addEventListener('keydown', (e) => {
+      if (lightboxState.images.length > 1) {
+        if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          e.stopPropagation();
+          stepMediaLightbox(-1);
+          return;
+        }
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          e.stopPropagation();
+          stepMediaLightbox(1);
+          return;
+        }
+      }
+      if (
+        e.key === 'Escape' ||
+        e.key === '/' ||
+        e.key === 'Tab' ||
+        ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')
+      ) {
+        e.stopPropagation();
+      }
+    });
+
+    dlg.addEventListener('close', () => {
+      const imgEl = dlg.querySelector('#media-lightbox-img');
+      if (imgEl) imgEl.removeAttribute('src');
+      const prevOpener = lightboxState.opener;
+      lightboxState.opener = null;
+      if (prevOpener && prevOpener.isConnected && typeof prevOpener.focus === 'function') {
+        prevOpener.focus({ preventScroll: true });
+      }
+    });
+
+    mediaLightboxEl = dlg;
+    return dlg;
+  }
+
+  function renderMediaLightboxSlide() {
+    const dlg = ensureMediaLightbox();
+    const imgs = lightboxState.images;
+    if (!imgs.length) return;
+    const total = imgs.length;
+    const curIdx = ((lightboxState.index % total) + total) % total;
+    lightboxState.index = curIdx;
+    const img = imgs[curIdx];
+
+    const entityTitle = getMediaEntityTitle(lightboxState.section, lightboxState.id);
+    const titleEl = dlg.querySelector('#media-lightbox-title');
+    const badgesEl = dlg.querySelector('#media-lightbox-badges');
+    const stageEl = dlg.querySelector('#media-lightbox-stage');
+    const figEl = dlg.querySelector('#media-lightbox-figure');
+    const imgEl = dlg.querySelector('#media-lightbox-img');
+    const capEl = dlg.querySelector('#media-lightbox-caption');
+    const srcEl = dlg.querySelector('#media-lightbox-source');
+    const prevBtn = dlg.querySelector('[data-lightbox-prev]');
+    const nextBtn = dlg.querySelector('[data-lightbox-next]');
+    const thumbsEl = dlg.querySelector('#media-lightbox-thumbs');
+
+    const titleText = entityTitle
+      ? img.label && img.label.toLowerCase() !== entityTitle.toLowerCase()
+        ? `${entityTitle} — ${img.label}`
+        : entityTitle
+      : img.label || img.alt || 'Archival Plate';
+    if (titleEl) titleEl.textContent = titleText;
+
+    if (badgesEl) {
+      const badgeParts = [];
+      if (img.game) badgeParts.push(renderMediaGameBadge(img.game));
+      badgeParts.push(`<span class="badge badge-media-kind">${esc(getMediaKindLabel(img.kind))}</span>`);
+      if (total > 1) {
+        badgeParts.push(`<span class="badge-fmg">${curIdx + 1} / ${total}</span>`);
+      }
+      badgesEl.innerHTML = badgeParts.join('');
+    }
+
+    if (stageEl) stageEl.classList.toggle('is-single', total <= 1);
+    const isCompactSpecimen =
+      img.kind === 'icon' ||
+      (img.kind === 'emblem' &&
+        Number(img.width) > 0 &&
+        Number(img.height) > 0 &&
+        Number(img.width) <= 260 &&
+        Number(img.height) <= 260);
+    if (figEl) figEl.classList.toggle('is-icon', Boolean(isCompactSpecimen));
+    if (imgEl) {
+      imgEl.src = img.file;
+      imgEl.alt = img.alt || titleText;
+      const w = Number(img.width);
+      const h = Number(img.height);
+      if (Number.isFinite(w) && w > 0 && Number.isFinite(h) && h > 0) {
+        imgEl.width = Math.round(w);
+        imgEl.height = Math.round(h);
+      } else {
+        imgEl.removeAttribute('width');
+        imgEl.removeAttribute('height');
+      }
+    }
+
+    const capText = (img.caption || img.alt || '').trim();
+    if (capEl) {
+      capEl.textContent = capText;
+      capEl.hidden = !capText;
+    }
+
+    const href = safeExternalUrl(img.source_url);
+    if (srcEl) {
+      if (href) {
+        srcEl.href = href;
+        srcEl.textContent = `Source: ${img.source_name || 'External Archive'} \u2197`;
+        srcEl.hidden = false;
+      } else {
+        srcEl.removeAttribute('href');
+        srcEl.textContent = '';
+        srcEl.hidden = true;
+      }
+    }
+
+    if (prevBtn) prevBtn.hidden = total <= 1;
+    if (nextBtn) nextBtn.hidden = total <= 1;
+
+    if (thumbsEl) {
+      if (total > 1) {
+        thumbsEl.hidden = false;
+        thumbsEl.innerHTML = imgs
+          .map(
+            (im, i) => `
+            <button type="button" class="media-lightbox-thumb${i === curIdx ? ' is-active' : ''}" data-lightbox-jump="${i}" aria-pressed="${i === curIdx ? 'true' : 'false'}">${esc(im.label || im.game || `View ${i + 1}`)}</button>
+          `
+          )
+          .join('');
+      } else {
+        thumbsEl.hidden = true;
+        thumbsEl.replaceChildren();
+      }
+    }
+  }
+
+  function stepMediaLightbox(delta) {
+    if (lightboxState.images.length <= 1) return;
+    lightboxState.index = (lightboxState.index + delta + lightboxState.images.length) % lightboxState.images.length;
+    renderMediaLightboxSlide();
+  }
+
+  function openMediaLightbox(section, id, startIndex = 0, triggerOpener = document.activeElement) {
+    const imgs = getMedia(section, id);
+    if (!imgs.length) return;
+    const dlg = ensureMediaLightbox();
+    lightboxState.section = section;
+    lightboxState.id = id;
+    lightboxState.images = imgs;
+    lightboxState.index = Math.max(0, Math.min(imgs.length - 1, Number(startIndex) || 0));
+    lightboxState.opener = triggerOpener || null;
+    renderMediaLightboxSlide();
+    if (!dlg.open) dlg.showModal();
+    dlg.querySelector('[data-lightbox-close]')?.focus({ preventScroll: true });
+  }
+
+  function switchMediaInPlace(switcherEl, targetIdx) {
+    const section = switcherEl.dataset.mediaSwitcher;
+    const id = switcherEl.dataset.entityId;
+    const imgs = getMedia(section, id);
+    if (!imgs.length || targetIdx < 0 || targetIdx >= imgs.length) return;
+    const img = imgs[targetIdx];
+
+    if (section === 'characters') {
+      const trigger = switcherEl.querySelector('.dossier-portrait-trigger');
+      const imgEl = switcherEl.querySelector('.dossier-portrait-img');
+      const emblemPill = switcherEl.querySelector('.media-emblem-pill');
+      const labelEl = switcherEl.querySelector('.dossier-portrait-label');
+      const capEl = switcherEl.querySelector('.dossier-portrait-captext');
+      const entityName = getMediaEntityTitle('characters', id);
+      if (imgEl) {
+        imgEl.src = img.file;
+        imgEl.alt = img.alt || entityName;
+        imgEl.style.objectPosition = safeObjectPosition(img.position, '50% 20%');
+        const w = Number(img.width);
+        const h = Number(img.height);
+        if (Number.isFinite(w) && w > 0 && Number.isFinite(h) && h > 0) {
+          imgEl.width = Math.round(w);
+          imgEl.height = Math.round(h);
+        } else {
+          imgEl.removeAttribute('width');
+          imgEl.removeAttribute('height');
+        }
+      }
+      if (trigger) {
+        trigger.dataset.lightboxIndex = String(targetIdx);
+        trigger.classList.toggle('is-emblem', img.kind === 'emblem');
+        trigger.setAttribute('aria-label', `Inspect full image: ${img.alt || entityName}`);
+      }
+      if (emblemPill) emblemPill.hidden = img.kind !== 'emblem';
+      const { label, cap } = getPortraitCaptionParts(img);
+      if (labelEl) {
+        labelEl.textContent = label;
+        labelEl.hidden = !label;
+      }
+      if (capEl) {
+        capEl.textContent = cap;
+        capEl.hidden = !cap;
+      }
+      switcherEl.querySelectorAll('.dossier-thumb-btn').forEach((btn) => {
+        const isActive = Number(btn.dataset.switchMediaIndex) === targetIdx;
+        btn.classList.toggle('is-active', isActive);
+        btn.setAttribute('aria-pressed', String(isActive));
+      });
+    } else if (section === 'places') {
+      const trigger = switcherEl.querySelector('.region-vista-trigger');
+      const imgEl = switcherEl.querySelector('.region-vista-img');
+      const capEl = switcherEl.querySelector('.region-vista-caption');
+      const entityName = getMediaEntityTitle('places', id);
+      if (imgEl) {
+        imgEl.src = img.file;
+        imgEl.alt = img.alt || entityName;
+        imgEl.style.objectPosition = safeObjectPosition(img.position, '50% 45%');
+        const w = Number(img.width);
+        const h = Number(img.height);
+        if (Number.isFinite(w) && w > 0 && Number.isFinite(h) && h > 0) {
+          imgEl.width = Math.round(w);
+          imgEl.height = Math.round(h);
+        } else {
+          imgEl.removeAttribute('width');
+          imgEl.removeAttribute('height');
+        }
+      }
+      if (trigger) {
+        trigger.dataset.lightboxIndex = String(targetIdx);
+        trigger.setAttribute('aria-label', `Inspect full vista: ${img.alt || entityName}`);
+      }
+      if (capEl) {
+        capEl.textContent = img.label || img.caption || entityName;
+      }
+      switcherEl.querySelectorAll('.region-vista-pill').forEach((btn) => {
+        const isActive = Number(btn.dataset.switchMediaIndex) === targetIdx;
+        btn.classList.toggle('is-active', isActive);
+        btn.setAttribute('aria-pressed', String(isActive));
+      });
+    }
+  }
+
+  function renderItemCardHtml(it, opts = {}) {
+    const query = opts.query || '';
+    const qFold = fold(query.trim());
+    const icon = getMedia('items', it.id)[0] || null;
+    const footerRight = opts.footerRight || 'Inspect →';
+    const headMeta = `
+      <div class="card-badges">
+        ${dlcBadge(it.dlc)}
+        <span class="badge badge-cat">${esc(it.category)}</span>
+        <span class="badge-fmg">#${esc(it.fmg_id)}</span>
+      </div>
+      <h3 class="card-title">${qFold ? highlightText(it.name, query) : esc(it.name)}</h3>
+      ${it.info ? `<div class="card-subtitle">${esc(it.info)}</div>` : ''}
+    `;
+    return `
+      <article class="codex-card${icon ? ' has-item-icon' : ''}" data-open-item="${esc(it.id)}">
+        ${
+          icon
+            ? `<div class="item-card-head">
+                 <img class="item-card-icon" src="${esc(icon.file)}" alt="${esc(icon.alt || it.name)}" loading="lazy" decoding="async"${mediaDimsAttrs(icon)} />
+                 <div class="item-card-head-text">${headMeta}</div>
+               </div>`
+            : headMeta
+        }
+        <p class="card-excerpt">${qFold ? extractSnippet(it.caption, query, 210) : esc(it.caption || it.info)}</p>
+        <div class="card-footer">
+          <span>${esc(it.subcategory || it.category)}</span>
+          <span>${footerRight}</span>
+        </div>
+      </article>
+    `;
+  }
+
+  // ==========================================================================
   // INDEXING & SEARCH ENGINE INITIALIZATION
   // ==========================================================================
 
@@ -329,6 +759,8 @@
       const nf = fold(it.name);
       if (ITEM_BY_NAME_FOLD.has(nf)) duplicateItems.add(nf);
       else ITEM_BY_NAME_FOLD.set(nf, it);
+      if (!ITEMS_BY_NAME_FOLD.has(nf)) ITEMS_BY_NAME_FOLD.set(nf, []);
+      ITEMS_BY_NAME_FOLD.get(nf).push(it);
       const rawBody = [it.info, it.caption].filter(Boolean).join('\n\n');
       const sub = `${it.category}${it.subcategory && it.subcategory !== it.category ? ' • ' + it.subcategory : ''}`;
       const fmgStr = String(it.fmg_id || '');
@@ -835,6 +1267,7 @@
   function openItemDrawer(itemId, highlightQuote) {
     const it = ITEM_BY_ID.get(itemId);
     if (!it) return;
+    const siblings = ITEMS_BY_NAME_FOLD.get(fold(it.name)) || [it];
     const linkedChars = (XREF.item_to_chars && XREF.item_to_chars[it.id]) || [];
     const charChips = linkedChars
       .map((cid) => CHAR_BY_ID.get(cid))
@@ -848,17 +1281,84 @@
     const citationString = `Elden Ring · ${it.name} (${it.category}, ${it.dlc}) [FMG #${it.fmg_id}] ${(it.caption || it.info).replace(/\s+/g, ' ')}\n${copyLink(itemLink(itemId))}`;
     const captionHtml = highlightQuote ? highlightText(it.caption || it.info, highlightQuote) : esc(it.caption || 'No extended lore caption.');
 
+    const primaryItemIcon = getMedia('items', it.id)[0] || null;
+    const itemHeaderHtml = `
+      <div class="card-badges">
+        ${dlcBadge(it.dlc)}
+        <span class="badge badge-cat">${esc(it.category)}</span>
+        ${it.subcategory && it.subcategory !== it.category ? `<span class="badge badge-cat">${esc(it.subcategory)}</span>` : ''}
+        <span class="badge-fmg">FMG #${esc(it.fmg_id)}</span>
+      </div>
+      <header data-archive-item="${esc(it.id)}"><h2 class="drawer-title" id="drawer-title">${esc(it.name)}</h2></header>
+      ${it.info ? `<p class="drawer-info-line">${esc(it.info)}</p>` : ''}
+    `;
+
+    let siblingSwitcherHtml = '';
+    if (siblings.length > 1) {
+      const anySibIcon = siblings.some((sib) => getMedia('items', sib.id).length > 0);
+      const sibTag = (sib, idx) => {
+        const distinctCat = siblings.some((s) => s.category !== sib.category);
+        if (distinctCat) return `#${idx + 1}: ${sib.category}`;
+        return `#${idx + 1}: FMG #${sib.fmg_id}`;
+      };
+      siblingSwitcherHtml = `
+        <div class="variant-switcher">
+          <div class="variant-switcher-label">Distinct FMG Records Named “${esc(it.name)}” (${siblings.length})</div>
+          ${
+            anySibIcon
+              ? `<div class="variant-sibling-grid">
+                   ${siblings
+                     .map((sib, i) => {
+                       const sibIcon = getMedia('items', sib.id)[0] || null;
+                       return `
+                         <div class="variant-sibling-card${sib.id === it.id ? ' is-active' : ''}">
+                           ${
+                             sibIcon
+                               ? `<button type="button" class="compare-item-icon" data-lightbox-section="items" data-lightbox-id="${esc(sib.id)}" data-lightbox-index="0" aria-label="Inspect icon for ${esc(sib.name)} (#${i + 1})">
+                                    <img src="${esc(sibIcon.file)}" alt="${esc(sibIcon.alt || sib.name)}" loading="lazy" decoding="async"${mediaDimsAttrs(sibIcon)} />
+                                    <span class="media-expand-hint" aria-hidden="true">&#10530;</span>
+                                  </button>`
+                               : ''
+                           }
+                           <button type="button" class="filter-pill variant-sibling-btn${sib.id === it.id ? ' active' : ''}" data-drawer-sibling-id="${esc(sib.id)}" aria-pressed="${sib.id === it.id ? 'true' : 'false'}">
+                             ${esc(sibTag(sib, i))}
+                           </button>
+                         </div>`;
+                     })
+                     .join('')}
+                 </div>`
+              : `<div class="filter-pills">
+                   ${siblings
+                     .map(
+                       (sib, i) => `
+                       <button type="button" class="filter-pill${sib.id === it.id ? ' active' : ''}" data-drawer-sibling-id="${esc(sib.id)}" aria-pressed="${sib.id === it.id ? 'true' : 'false'}">
+                         ${esc(sibTag(sib, i))}
+                       </button>`
+                     )
+                     .join('')}
+                 </div>`
+          }
+        </div>
+      `;
+    }
+
     openDrawer(
       `Verbatim Item Record • ${it.category}`,
       `
-        <div class="card-badges">
-          ${dlcBadge(it.dlc)}
-          <span class="badge badge-cat">${esc(it.category)}</span>
-          ${it.subcategory && it.subcategory !== it.category ? `<span class="badge badge-cat">${esc(it.subcategory)}</span>` : ''}
-          <span class="badge-fmg">FMG #${esc(it.fmg_id)}</span>
-        </div>
-        <header data-archive-item="${esc(it.id)}"><h2 class="drawer-title" id="drawer-title">${esc(it.name)}</h2></header>
-        ${it.info ? `<p style="color:var(--gold-bright);font-size:0.92rem;margin:0 0 12px;">${esc(it.info)}</p>` : ''}
+        ${
+          primaryItemIcon
+            ? `<div class="drawer-item-head">
+                 <button type="button" class="drawer-item-specimen" data-lightbox-section="items" data-lightbox-id="${esc(it.id)}" data-lightbox-index="0" aria-label="Inspect full icon: ${esc(primaryItemIcon.alt || it.name)}">
+                   <img src="${esc(primaryItemIcon.file)}" alt="${esc(primaryItemIcon.alt || it.name)}" loading="eager" decoding="async"${mediaDimsAttrs(primaryItemIcon)} />
+                   <span class="media-expand-hint" aria-hidden="true">&#10530;</span>
+                 </button>
+                 <div class="drawer-item-head-info">
+                   ${itemHeaderHtml}
+                 </div>
+               </div>`
+            : itemHeaderHtml
+        }
+        ${siblingSwitcherHtml}
         <div class="verbatim-caption-box">${captionHtml}</div>
         <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
           <button type="button" class="btn-outline" id="drawer-copy-citation">
@@ -881,17 +1381,49 @@
     if (copyBtn) {
       copyBtn.addEventListener('click', () => copyText(citationString));
     }
+    const bodyEl = document.getElementById('drawer-body');
+    if (bodyEl) {
+      bodyEl.querySelectorAll('[data-drawer-sibling-id]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const nextId = btn.dataset.drawerSiblingId;
+          if (!nextId || nextId === it.id) return;
+          const nextHash = itemLink(nextId);
+          history.replaceState(history.state, '', nextHash);
+          if (underlay) underlay.dest = nextHash;
+          else if (state.route === 'items') state.params = [nextId];
+          const nextItem = ITEM_BY_ID.get(nextId);
+          if (nextItem) document.title = nextItem.name + ' — ' + baseTitle;
+          openItemDrawer(nextId, highlightQuote);
+        });
+      });
+    }
   }
 
   function openLoadingScreenDrawer(ls) {
+    const ldIcon = getMedia('items', ls.id)[0] || null;
+    const ldHeaderHtml = `
+      <div class="card-badges">
+        ${dlcBadge(ls.dlc)}
+        <span class="badge badge-cat">Loading Screen</span>
+      </div>
+      <header data-archive-item="${esc(ls.id)}"><h2 class="drawer-title" id="drawer-title">${esc(ls.title)}</h2></header>
+    `;
     openDrawer(
       'Loading Screen Lore Entry',
       `
-        <div class="card-badges">
-          ${dlcBadge(ls.dlc)}
-          <span class="badge badge-cat">Loading Screen</span>
-        </div>
-        <header data-archive-item="${esc(ls.id)}"><h2 class="drawer-title" id="drawer-title">${esc(ls.title)}</h2></header>
+        ${
+          ldIcon
+            ? `<div class="drawer-item-head">
+                 <button type="button" class="drawer-item-specimen" data-lightbox-section="items" data-lightbox-id="${esc(ls.id)}" data-lightbox-index="0" aria-label="Inspect full image: ${esc(ldIcon.alt || ls.title)}">
+                   <img src="${esc(ldIcon.file)}" alt="${esc(ldIcon.alt || ls.title)}" loading="eager" decoding="async"${mediaDimsAttrs(ldIcon)} />
+                   <span class="media-expand-hint" aria-hidden="true">&#10530;</span>
+                 </button>
+                 <div class="drawer-item-head-info">
+                   ${ldHeaderHtml}
+                 </div>
+               </div>`
+            : ldHeaderHtml
+        }
         <div class="verbatim-caption-box">${esc(ls.text)}</div>
       `
     );
@@ -1854,24 +2386,7 @@
         tabBodyHtml = `
           <div class="cards-grid">
             ${linkedItems
-              .map(
-                (it) => `
-                <article class="codex-card" data-open-item="${esc(it.id)}">
-                  <div class="card-badges">
-                    ${dlcBadge(it.dlc)}
-                    <span class="badge badge-cat">${esc(it.category)}</span>
-                    <span class="badge-fmg">#${esc(it.fmg_id)}</span>
-                  </div>
-                  <h3 class="card-title">${esc(it.name)}</h3>
-                  ${it.info ? `<div class="card-subtitle">${esc(it.info)}</div>` : ''}
-                  <p class="card-excerpt">${esc(it.caption)}</p>
-                  <div class="card-footer">
-                    <span>${esc(it.subcategory || it.category)}</span>
-                    <span>Read Verbatim Caption →</span>
-                  </div>
-                </article>
-              `
-              )
+              .map((it) => renderItemCardHtml(it, { footerRight: 'Read Verbatim Caption →' }))
               .join('')}
           </div>
         `;
@@ -1936,6 +2451,63 @@
     // Check if character exists in lineage graph
     const inLineage = ((WORLD.lineage_graph || {}).nodes || []).find((n) => n.char_id === ch.id || n.id === ch.id);
 
+    const charMedia = getMedia('characters', ch.id);
+    const primaryCharImg = charMedia[0] || null;
+    const dossierHeaderInfoHtml = `
+      <div class="dossier-title-row">
+        <div>
+          <div class="card-badges" style="margin-bottom:6px;">
+            ${dlcBadge(ch.dlc)}
+            <span class="badge badge-cat">${esc(ch.category)}</span>
+          </div>
+          <h1 class="dossier-name">${esc(ch.name)}</h1>
+          ${
+            (ch.aliases || []).length
+              ? `<div class="dossier-aliases">Also known as: ${esc(ch.aliases.join(' • '))}</div>`
+              : ''
+          }
+        </div>
+      </div>
+      <p style="color:var(--text-secondary);font-size:0.98rem;line-height:1.68;margin:10px 0 0;max-width:90ch;">${escMd(ch.summary)}</p>
+    `;
+    let dossierTopHtml = dossierHeaderInfoHtml;
+    if (primaryCharImg) {
+      const { label: pLabel, cap: pCap } = getPortraitCaptionParts(primaryCharImg);
+      dossierTopHtml = `
+        <div class="dossier-header-grid">
+          <div class="dossier-header-info">
+            ${dossierHeaderInfoHtml}
+          </div>
+          <figure class="dossier-portrait-card" data-media-switcher="characters" data-entity-id="${esc(ch.id)}">
+            <button type="button" class="dossier-portrait-trigger${primaryCharImg.kind === 'emblem' ? ' is-emblem' : ''}" data-lightbox-section="characters" data-lightbox-id="${esc(ch.id)}" data-lightbox-index="0" aria-label="Inspect full image: ${esc(primaryCharImg.alt || ch.name)}">
+              <img class="dossier-portrait-img" src="${esc(primaryCharImg.file)}" alt="${esc(primaryCharImg.alt || ch.name)}" loading="lazy" decoding="async" style="object-position:${safeObjectPosition(primaryCharImg.position, '50% 20%')}"${mediaDimsAttrs(primaryCharImg)} />
+              <span class="media-emblem-pill"${primaryCharImg.kind === 'emblem' ? '' : ' hidden'}>EMBLEMATIC RELIC</span>
+              <span class="media-expand-hint" aria-hidden="true">&#10530;</span>
+            </button>
+            <figcaption class="dossier-portrait-caption">
+              <span class="dossier-portrait-label"${pLabel ? '' : ' hidden'}>${esc(pLabel)}</span>
+              <span class="dossier-portrait-captext"${pCap ? '' : ' hidden'}>${esc(pCap)}</span>
+            </figcaption>
+            ${
+              charMedia.length > 1
+                ? `<div class="dossier-thumb-strip" role="group" aria-label="Switch character portrait">
+                     ${charMedia
+                       .map(
+                         (im, i) => `
+                         <button type="button" class="dossier-thumb-btn${i === 0 ? ' is-active' : ''}" data-switch-media-index="${i}" aria-pressed="${i === 0 ? 'true' : 'false'}" title="${esc(im.label || im.game || `View ${i + 1}`)}">
+                           <img src="${esc(im.file)}" alt="${esc(im.label || im.alt || `View ${i + 1}`)}" loading="lazy" decoding="async" style="object-position:${safeObjectPosition(im.position, '50% 20%')}" />
+                           ${im.label ? `<span class="dossier-thumb-tag">${esc(im.label)}</span>` : ''}
+                         </button>`
+                       )
+                       .join('')}
+                   </div>`
+                : ''
+            }
+          </figure>
+        </div>
+      `;
+    }
+
     return `
       <div style="margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
         <button type="button" class="btn-outline" data-nav-hash="#characters">← All Characters</button>
@@ -1950,21 +2522,7 @@
       </div>
 
       <header class="dossier-header">
-        <div class="dossier-title-row">
-          <div>
-            <div class="card-badges" style="margin-bottom:6px;">
-              ${dlcBadge(ch.dlc)}
-              <span class="badge badge-cat">${esc(ch.category)}</span>
-            </div>
-            <h1 class="dossier-name">${esc(ch.name)}</h1>
-            ${
-              (ch.aliases || []).length
-                ? `<div class="dossier-aliases">Also known as: ${esc(ch.aliases.join(' • '))}</div>`
-                : ''
-            }
-          </div>
-        </div>
-        <p style="color:var(--text-secondary);font-size:0.98rem;line-height:1.68;margin:10px 0 0;max-width:90ch;">${escMd(ch.summary)}</p>
+        ${dossierTopHtml}
 
         <div class="dossier-meta-grid">
           ${
@@ -2810,6 +3368,15 @@
       `;
     } else if (activeSpeaker) {
       const linkedChars = (XREF.speaker_to_chars && XREF.speaker_to_chars[activeSpeaker.speaker_id]) || [];
+      const linkedCharId = linkedChars[0] || activeSpeaker.character_id || '';
+      const spMedia = linkedCharId ? getMedia('characters', linkedCharId) : [];
+      let spMediaIdx = 0;
+      if (spMedia.length > 1 && activeSpeaker.dlc === 'Shadow of the Erdtree') {
+        const soteIdx = spMedia.findIndex((im) => /shadow|sote/i.test(im.game || ''));
+        if (soteIdx >= 0) spMediaIdx = soteIdx;
+      }
+      const spAvatar = spMedia[spMediaIdx] || null;
+
       const dossierBtns = linkedChars
         .map((cid) => CHAR_BY_ID.get(cid))
         .filter(Boolean)
@@ -2823,18 +3390,31 @@
 
       rightPaneHtml = `
         <div class="dialogue-transcript-panel">
-          <header style="border-bottom:1px solid var(--gold-border);padding-bottom:18px;margin-bottom:20px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:14px;">
-            <div>
-              <div class="card-badges" style="margin-bottom:8px;">
+          <header class="dialogue-transcript-header">
+            <div class="dialogue-transcript-identity">
+              <div class="card-badges" style="margin-bottom:10px;">
                 ${dlcBadge(activeSpeaker.dlc)}
                 <span class="badge badge-cat">${fmtNum(activeSpeaker.line_count)} Text records</span>
                 <span class="badge badge-cat">${(activeSpeaker.sections || []).length} Sections</span>
               </div>
-              <h2 class="dossier-name" style="margin:0;">${esc(activeSpeaker.name)}</h2>
-              ${activeSpeaker.title ? `<div style="color:var(--gold-primary);margin-top:4px;">${esc(activeSpeaker.title)}</div>` : ''}
-              ${activeSpeaker.region ? `<div style="color:var(--text-muted);font-size:0.84rem;margin-top:3px;">Regions: ${esc(activeSpeaker.region)}</div>` : ''}
+              ${
+                spAvatar
+                  ? `<div class="dialogue-speaker-head">
+                       <button type="button" class="dialogue-speaker-avatar" data-lightbox-section="characters" data-lightbox-id="${esc(linkedCharId)}" data-lightbox-index="${spMediaIdx}" aria-label="Inspect portrait of ${esc(activeSpeaker.name)}">
+                         <img src="${esc(spAvatar.file)}" alt="${esc(spAvatar.alt || activeSpeaker.name)}" loading="lazy" decoding="async" style="object-position:${safeObjectPosition(spAvatar.position, '50% 20%')}"${mediaDimsAttrs(spAvatar)} />
+                       </button>
+                       <div class="dialogue-speaker-meta">
+                         <h2 class="dossier-name" style="margin:0;">${esc(activeSpeaker.name)}</h2>
+                         ${activeSpeaker.title ? `<div class="dialogue-speaker-role">${esc(activeSpeaker.title)}</div>` : ''}
+                         ${activeSpeaker.region ? `<div class="dialogue-speaker-region">Regions: ${esc(activeSpeaker.region)}</div>` : ''}
+                       </div>
+                     </div>`
+                  : `<h2 class="dossier-name" style="margin:0;">${esc(activeSpeaker.name)}</h2>
+                     ${activeSpeaker.title ? `<div class="dialogue-speaker-role">${esc(activeSpeaker.title)}</div>` : ''}
+                     ${activeSpeaker.region ? `<div class="dialogue-speaker-region">Regions: ${esc(activeSpeaker.region)}</div>` : ''}`
+              }
             </div>
-            <div style="display:flex;flex-wrap:wrap;gap:8px;">${dossierBtns}</div>
+            ${dossierBtns ? `<div class="dialogue-transcript-actions">${dossierBtns}</div>` : ''}
           </header>
 
           ${(activeSpeaker.sections || [])
@@ -3059,38 +3639,37 @@
 
     const cardsHtml = isLoadingView
       ? visible
-          .map(
-            (ls) => `
-            <article class="codex-card" data-open-loading="${esc(ls.id)}">
+          .map((ls) => {
+            const ldIcon = getMedia('items', ls.id)[0] || null;
+            const ldHead = `
               <div class="card-badges">
                 ${dlcBadge(ls.dlc)}
                 <span class="badge badge-cat">Loading Screen</span>
               </div>
               <h3 class="card-title">${qFold ? highlightText(ls.title, state.itemFilter.q) : esc(ls.title)}</h3>
+            `;
+            return `
+            <article class="codex-card${ldIcon ? ' has-item-icon' : ''}" data-open-loading="${esc(ls.id)}">
+              ${
+                ldIcon
+                  ? `<div class="item-card-head">
+                       <img class="item-card-icon" src="${esc(ldIcon.file)}" alt="${esc(ldIcon.alt || ls.title)}" loading="lazy" decoding="async"${mediaDimsAttrs(ldIcon)} />
+                       <div class="item-card-head-text">${ldHead}</div>
+                     </div>`
+                  : ldHead
+              }
               <p class="card-excerpt">${qFold ? highlightText(ls.text, state.itemFilter.q) : esc(ls.text)}</p>
             </article>
-          `
-          )
+          `;
+          })
           .join('')
       : visible
           .map((it) => {
             const linkedCount = ((XREF.item_to_chars && XREF.item_to_chars[it.id]) || []).length;
-            return `
-              <article class="codex-card" data-open-item="${esc(it.id)}">
-                <div class="card-badges">
-                  ${dlcBadge(it.dlc)}
-                  <span class="badge badge-cat">${esc(it.category)}</span>
-                  <span class="badge-fmg">#${esc(it.fmg_id)}</span>
-                </div>
-                <h3 class="card-title">${qFold ? highlightText(it.name, state.itemFilter.q) : esc(it.name)}</h3>
-                ${it.info ? `<div class="card-subtitle">${esc(it.info)}</div>` : ''}
-                <p class="card-excerpt">${qFold ? extractSnippet(it.caption, state.itemFilter.q, 210) : esc(it.caption || it.info)}</p>
-                <div class="card-footer">
-                  <span>${esc(it.subcategory || it.category)}</span>
-                  <span>${linkedCount ? `${linkedCount} Figures • ` : ''}Inspect →</span>
-                </div>
-              </article>
-            `;
+            return renderItemCardHtml(it, {
+              query: state.itemFilter.q,
+              footerRight: `${linkedCount ? `${linkedCount} Figures • ` : ''}Inspect →`
+            });
           })
           .join('');
 
@@ -3313,9 +3892,37 @@
           (!qFold || fold(`${r.name} ${r.overview} ${(r.subregions || []).map((s) => s.name + ' ' + s.lore).join(' ')}`).includes(qFold))
       );
       contentHtml = list
-        .map(
-          (r) => `
-          <article class="ending-card" id="world-${esc(r.id)}">
+        .map((r) => {
+          const regMedia = getMedia('places', r.id);
+          const firstVista = regMedia[0] || null;
+          const vistaHtml = firstVista
+            ? `
+            <div class="region-vista-wrap" data-media-switcher="places" data-entity-id="${esc(r.id)}">
+              <button type="button" class="region-vista-trigger" data-lightbox-section="places" data-lightbox-id="${esc(r.id)}" data-lightbox-index="0" aria-label="Inspect full vista: ${esc(firstVista.alt || r.name)}">
+                <img class="region-vista-img" src="${esc(firstVista.file)}" alt="${esc(firstVista.alt || r.name)}" loading="lazy" decoding="async" style="object-position:${safeObjectPosition(firstVista.position, '50% 45%')}"${mediaDimsAttrs(firstVista)} />
+                <span class="region-vista-vignette" aria-hidden="true"></span>
+                <span class="region-vista-badge">
+                  <span class="region-vista-caption">${esc(firstVista.label || firstVista.caption || r.name)}</span>
+                  <span class="region-vista-expand" aria-hidden="true">&#10530;</span>
+                </span>
+              </button>
+              ${
+                regMedia.length > 1
+                  ? `<div class="region-vista-pills" role="group" aria-label="Switch region vista">
+                       ${regMedia
+                         .map(
+                           (im, i) => `
+                           <button type="button" class="region-vista-pill${i === 0 ? ' is-active' : ''}" data-switch-media-index="${i}" aria-pressed="${i === 0 ? 'true' : 'false'}">${esc(im.label || `View ${i + 1}`)}</button>`
+                         )
+                         .join('')}
+                     </div>`
+                  : ''
+              }
+            </div>`
+            : '';
+          return `
+          <article class="ending-card${firstVista ? ' has-vista' : ''}" id="world-${esc(r.id)}">
+            ${vistaHtml}
             <div class="card-badges" style="margin-bottom:8px;">
               ${dlcBadge(r.dlc)}
               <span class="badge badge-cat">${(r.subregions || []).length} Subregions</span>
@@ -3340,8 +3947,8 @@
             }
             ${renderCitationsBlock(r.citations, r.key_bosses_and_npcs)}
           </article>
-        `
-        )
+        `;
+        })
         .join('');
     }
 
@@ -3862,6 +4469,10 @@
   }
 
   function handleRouteChange() {
+    if (mediaLightboxEl && mediaLightboxEl.open) {
+      lightboxState.opener = null;
+      mediaLightboxEl.close();
+    }
     const {route, params, query} = parseHash();
     const previous = underlay;
     const current = pendingItem;
@@ -3963,6 +4574,7 @@
     // Keyboard shortcuts: Ctrl+K, /, Esc
     window.addEventListener('keydown', (ev) => {
       if (ev.defaultPrevented) return;
+      if (document.querySelector('dialog[open]')) return;
       const drawer = document.getElementById('detail-drawer');
       if (!drawer.matches('.hidden,.ar-hidden')) {
         if (ev.key === 'Escape') { ev.preventDefault(); dismissDrawer(); }
@@ -4008,8 +4620,31 @@
       }
     });
 
-    // Delegated click handler for cards, citations, entity pills, items, copy buttons, and TOC targets
+    // Delegated click handler for media switchers, lightbox, cards, citations, entity pills, items, copy buttons, and TOC targets
     document.addEventListener('click', (ev) => {
+      if (!ev.defaultPrevented && !ev.ctrlKey && !ev.metaKey && !ev.shiftKey && !ev.altKey && ev.target && typeof ev.target.closest === 'function') {
+        const switchMediaBtn = ev.target.closest('[data-switch-media-index]');
+        if (switchMediaBtn) {
+          const switcher = switchMediaBtn.closest('[data-media-switcher]');
+          if (switcher) {
+            ev.preventDefault();
+            ev.stopPropagation();
+            switchMediaInPlace(switcher, Number(switchMediaBtn.dataset.switchMediaIndex));
+          }
+          return;
+        }
+        const lbTrigger = ev.target.closest('[data-lightbox-section][data-lightbox-id]');
+        if (lbTrigger) {
+          ev.preventDefault();
+          ev.stopPropagation();
+          const section = lbTrigger.dataset.lightboxSection;
+          const id = lbTrigger.dataset.lightboxId;
+          const index = parseInt(lbTrigger.dataset.lightboxIndex, 10) || 0;
+          openMediaLightbox(section, id, index, lbTrigger);
+          return;
+        }
+      }
+
       const linkCopy = ev.target.closest('[data-copy-link]');
       if (linkCopy) {
         copyText(copyLink(linkCopy.id === 'copy-search-link' ? location.hash : linkCopy.dataset.copyLink), 'Link copied');
@@ -4090,6 +4725,7 @@
   // ==========================================================================
 
   function init() {
+    ensureMediaLightbox();
     buildIndexes();
     populateSidebarBadges();
     bindGlobalEvents();

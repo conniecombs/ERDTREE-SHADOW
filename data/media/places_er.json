@@ -1,0 +1,648 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Land of Shadow — Elden Ring Regions Media Catalog",
+    "policy": "Authentic in-game screenshots and official promotional vistas from Elden Ring and Shadow of the Erdtree only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "limgrave": {
+      "images": [
+        {
+          "file": "assets/img/places/er_limgrave_erdtree.webp",
+          "alt": "Official in-game panoramic vista of Limgrave's emerald cliffs and ruined arches overlooking the luminous golden Erdtree in Elden Ring",
+          "caption": "The wind-swept emerald cliffs and shattered stone arches of Limgrave opening toward the blazing golden canopy of the Erdtree.",
+          "game": "Elden Ring",
+          "source_name": "Steam Store (Bandai Namco / FromSoftware)",
+          "source_url": "https://store.steampowered.com/app/1245620/",
+          "original_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg?t=1790290043",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Limgrave & The Erdtree",
+          "position": "50% 44%"
+        },
+        {
+          "file": "assets/img/places/er_stormveil_castle.webp",
+          "alt": "In-game vista of Stormveil Castle's scarred battlements and multi-tiered gothic keeps shrouded in coastal storm mist in Elden Ring",
+          "caption": "The siege-pocked battlements and wind-carved towers of Stormveil Castle brooding over Stormhill beneath gathering storm clouds.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Stormveil_Castle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/05/Stormveil_Castle_-_MENU_Load_00017_PS5-_compressed.png/revision/latest?cb=20230503060008",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Stormveil Castle",
+          "position": "50% 24%"
+        }
+      ]
+    },
+    "weeping_peninsula": {
+      "images": [
+        {
+          "file": "assets/img/places/er_weeping_church_of_pilgrimage.webp",
+          "alt": "In-game vista of the ruined Church of Pilgrimage silhouette on the misty Weeping Peninsula cliffs beneath the radiant Erdtree in Elden Ring",
+          "caption": "The rain-veiled silhouette of the Church of Pilgrimage crowning the northern bluffs of the Weeping Peninsula beneath distant Erdtree rays.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Weeping_Peninsula",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/44/Eldenringchurchofpilgrimage.jpeg/revision/latest?cb=20230309211542",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Church of Pilgrimage",
+          "position": "50% 34%"
+        },
+        {
+          "file": "assets/img/places/er_castle_morne.webp",
+          "alt": "In-game vista of Castle Morne's weathered stone bridge, sea-battered ramparts, and burning braziers at the southern tip of Weeping Peninsula in Elden Ring",
+          "caption": "Castle Morne's storm-battered stone bridge, tattered banners, and smoldering ramparts holding the southernmost headland of the Lands Between.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Castle_Morne",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/37/Eldenringcastlemorne.jpeg/revision/latest?cb=20230309213908",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Castle Morne",
+          "position": "50% 46%"
+        }
+      ]
+    },
+    "liurnia_of_the_lakes": {
+      "images": [
+        {
+          "file": "assets/img/places/er_liurnia_raya_lucaria.webp",
+          "alt": "In-game panoramic vista from the Lake-Facing Cliffs overlooking the mist-filled basin of Liurnia of the Lakes and the distant spires of Raya Lucaria in Elden Ring",
+          "caption": "The mist-veiled silver wetlands of Liurnia of the Lakes stretching north toward the towering island spires of the Academy of Raya Lucaria.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Liurnia_of_the_Lakes",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5d/ER_Site_of_Grace_Lake-Facing_Cliffs.png/revision/latest?cb=20230710194928",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Liurnia & Raya Lucaria",
+          "position": "50% 26%"
+        },
+        {
+          "file": "assets/img/places/er_caria_manor.webp",
+          "alt": "In-game vista of Caria Manor's blue-misted gothic battlements and ancestral Carian towers rising above northern Liurnia in Elden Ring",
+          "caption": "The moon-tinted gothic turrets and fortified ramparts of Caria Manor rising from the cold silver mists of northwestern Liurnia.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Caria_Manor",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/64/Caria_Manor_2.png/revision/latest?cb=20230410051038",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Caria Manor",
+          "position": "50% 52%"
+        }
+      ]
+    },
+    "caelid_and_dragonbarrow": {
+      "images": [
+        {
+          "file": "assets/img/places/er_swamp_of_aeonia.webp",
+          "alt": "In-game panoramic vista of the crimson Swamp of Aeonia choked with giant fungal growths under a blood-red Caelid sky in Elden Ring",
+          "caption": "The festering crimson basin and towering fungal stalks of the Swamp of Aeonia, scarred by Malenia's first Scarlet Aeonia bloom.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Swamp_of_Aeonia",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/53/ER_Scarlet_Rot_Swamp_Aeonia.png/revision/latest?cb=20230501052949",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Swamp of Aeonia",
+          "position": "50% 46%"
+        },
+        {
+          "file": "assets/img/places/er_redmane_castle.webp",
+          "alt": "In-game aerial vista of Redmane Castle perched atop jagged coastal cliffs overlooking the eastern sea in Caelid in Elden Ring",
+          "caption": "Redmane Castle crowning Caelid's sheer southeastern cliffs above the Wailing Dunes, bastion of Starscourge Radahn's surviving knights.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Redmane_Castle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bd/ER_Redmane_Castle.png/revision/latest?cb=20230709182529",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Redmane Castle",
+          "position": "50% 52%"
+        }
+      ]
+    },
+    "altus_plateau": {
+      "images": [
+        {
+          "file": "assets/img/places/er_altus_plateau.webp",
+          "alt": "In-game panoramic vista of the autumn-gold forests and sunlit plains of Altus Plateau stretching toward the towering golden Erdtree in Elden Ring",
+          "caption": "The amber-leafed highlands and golden avenues of Altus Plateau sweeping directly toward the luminous trunk of the Erdtree.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Altus_Plateau",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/30/ER_Altus_Plateau_Panorama.png/revision/latest?cb=20230514131855",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 641,
+          "label": "Altus Plateau",
+          "position": "50% 52%"
+        },
+        {
+          "file": "assets/img/places/er_dominula_windmill_village.webp",
+          "alt": "In-game vista of Dominula, Windmill Village perched on a sunlit golden crag in northern Altus Plateau with wooden windmills along the ridge in Elden Ring",
+          "caption": "The creaking wooden windmills and cliffside cottages of Dominula, Windmill Village overlooking the northern bluffs of Altus Plateau.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dominula,_Windmill_Village",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bd/ER_Dominula%2C_Windmill_Village.png/revision/latest?cb=20230714140817",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Dominula, Windmill Village",
+          "position": "50% 24%"
+        }
+      ]
+    },
+    "mt_gelmir": {
+      "images": [
+        {
+          "file": "assets/img/places/er_mt_gelmir_volcano_manor.webp",
+          "alt": "In-game panoramic vista of the dark gothic spires of Volcano Manor perched high on the jagged basalt crags of Mt. Gelmir in Elden Ring",
+          "caption": "Volcano Manor's brooding black spires crowning the jagged volcanic basalt crags of Mt. Gelmir beneath storm-lit skies.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mt._Gelmir",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b7/ER_Volcano_Manor_Panorama.png/revision/latest?cb=20231114052914",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Mt. Gelmir & Volcano Manor",
+          "position": "50% 28%"
+        },
+        {
+          "file": "assets/img/places/er_volcano_manor_caldera.webp",
+          "alt": "In-game panoramic vista of glowing molten lava waterfalls cascading past the sunken gothic streets and spires of Volcano Manor's Prison Town in Elden Ring",
+          "caption": "Molten magma cascading through the sunken gothic rooftops and torture streets of Volcano Manor's Prison Town caldera.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Volcano_Manor",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2f/ER_Volcano_Manor_Guest_Hall_Roof_Panorama.png/revision/latest?cb=20231114052942",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Prison Town Caldera",
+          "position": "50% 52%"
+        }
+      ]
+    },
+    "leyndell_royal_capital": {
+      "images": [
+        {
+          "file": "assets/img/places/er_leyndell_royal_capital.webp",
+          "alt": "In-game panoramic vista of Leyndell, Royal Capital's golden roofs, the petrified stone corpse of Ancient Dragon Gransax, and the base of the Erdtree in Elden Ring",
+          "caption": "The gilded avenues of Leyndell, Royal Capital lying beneath the colossal petrified wings of Ancient Dragon Gransax at the foot of the Erdtree.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Leyndell,_Royal_Capital",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/08/ER_Leyndell%2C_Royal_Capital.png/revision/latest?cb=20230718144034",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Leyndell, Royal Capital",
+          "position": "50% 46%"
+        },
+        {
+          "file": "assets/img/places/er_leyndell_shunning_grounds.webp",
+          "alt": "In-game vista of pale shafts of light piercing into the cavernous, flooded depths of the Subterranean Shunning-Grounds beneath Leyndell in Elden Ring",
+          "caption": "Cold shafts of light cutting through the cavernous, sunken sewer vaults of the Subterranean Shunning-Grounds beneath Marika's golden capital.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Subterranean_Shunning-Grounds",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/00/ER_Subterranean_Shunning-Grounds.png/revision/latest?cb=20230727173626",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Subterranean Shunning-Grounds",
+          "position": "50% 58%"
+        }
+      ]
+    },
+    "mountaintops_and_snowfield": {
+      "images": [
+        {
+          "file": "assets/img/places/er_forge_of_the_giants.webp",
+          "alt": "In-game panoramic vista of the colossal stone cauldron of the Forge of the Giants towering atop snowbound cliffs in the Mountaintops of the Giants in Elden Ring",
+          "caption": "The colossal Rauh-masonry cauldron of the Forge of the Giants brooding atop the snow-scoured summit of Flame Peak.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Forge_of_the_Giants",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/07/ER_Forge_of_the_Giants.png/revision/latest?cb=20230723165525",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 721,
+          "label": "Forge of the Giants",
+          "position": "50% 48%"
+        },
+        {
+          "file": "assets/img/places/er_ordina_liturgical_town.webp",
+          "alt": "In-game vista of snowbound Ordina, Liturgical Town bathed in eerie pale teal light in the northern Consecrated Snowfield in Elden Ring",
+          "caption": "Ghostly teal illumination bathing the snow-choked towers of Ordina, Liturgical Town, sealed gateway of the Consecrated Snowfield.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ordina,_Liturgical_Town",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/da/Ordina_Liturgical_Town.png/revision/latest?cb=20230410051530",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Ordina, Liturgical Town",
+          "position": "50% 52%"
+        }
+      ]
+    },
+    "miquellas_haligtree": {
+      "images": [
+        {
+          "file": "assets/img/places/er_haligtree_town.webp",
+          "alt": "In-game vista of lantern-lit stone plazas and timber sanctuary buildings nestled high among the colossal boughs of Miquella's Haligtree in Elden Ring",
+          "caption": "Lantern-lit sanctuary terraces and timber halls nestled high within the soaring arctic boughs of Miquella's Haligtree.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Miquella%27s_Haligtree",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/42/ER_Site_of_Grace_Haligtree_Town_Plaza.png/revision/latest?cb=20230710190219",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Haligtree Town",
+          "position": "50% 54%"
+        },
+        {
+          "file": "assets/img/places/er_elphael_brace.webp",
+          "alt": "In-game panoramic vista of Elphael, Brace of the Haligtree's golden flying buttresses, arched walkways, and sunlit cathedral spires in Elden Ring",
+          "caption": "The soaring flying buttresses, golden arches, and terraced cloisters of Elphael bracing the fractured trunk of the Haligtree.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Elphael,_Brace_of_the_Haligtree",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fb/Eldenringelphael1.jpg/revision/latest?cb=20220513195931",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 623,
+          "label": "Elphael, Brace of the Haligtree",
+          "position": "50% 48%"
+        }
+      ]
+    },
+    "crumbling_farum_azula": {
+      "images": [
+        {
+          "file": "assets/img/places/er_crumbling_farum_azula.webp",
+          "alt": "In-game panoramic vista of Crumbling Farum Azula's shattered stone temples and airborne debris suspended around a massive swirling cyclone in Elden Ring",
+          "caption": "The shattered dragon mausoleums and floating bridges of Crumbling Farum Azula orbiting an eternal aerial tempest.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crumbling_Farum_Azula",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/55/ER_Crumbling_Farum_Azula.png/revision/latest?cb=20230718160006",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Crumbling Farum Azula",
+          "position": "50% 62%"
+        },
+        {
+          "file": "assets/img/places/er_farum_heart_of_the_storm.webp",
+          "alt": "In-game vista of the vast ruined stone colosseum suspended inside the luminous eye of the storm beyond time in Crumbling Farum Azula in Elden Ring",
+          "caption": "The vast, time-suspended stone colosseum at the calm eye of Farum Azula's tempest, ancient seat of Dragonlord Placidusax.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crumbling_Farum_Azula",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/71/ER_Site_of_Grace_Dragonlord_Placidusax.png/revision/latest?cb=20230713001835",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Heart of the Storm",
+          "position": "50% 52%"
+        }
+      ]
+    },
+    "siofra_and_nokron": {
+      "images": [
+        {
+          "file": "assets/img/places/er_nokron_eternal_city.webp",
+          "alt": "In-game vista of the silver subterranean towers, ruined aqueducts, and counterfeit starry night sky over Nokron, Eternal City in Elden Ring",
+          "caption": "The silver Nox towers and sunken stone bridges of Nokron, Eternal City gleaming beneath Siofra's counterfeit starry firmament.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Nokron,_Eternal_City",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/33/ER_Nokron%2C_Eternal_City.png/revision/latest?cb=20230726130621",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Nokron, Eternal City",
+          "position": "50% 32%"
+        },
+        {
+          "file": "assets/img/places/er_mohgwyn_palace.webp",
+          "alt": "In-game vista of the blood-red illuminated colonnades of Mohgwyn Dynasty Mausoleum towering atop dark subterranean cliffs beneath a starry cavern ceiling in Elden Ring",
+          "caption": "The crimson-lit colonnades of Mohgwyn Dynasty Mausoleum rising above the blood-soaked crags of Mohg's subterranean domain.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mohgwyn_Palace",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/78/ER_Mohgwyn_Dynasty_Mausoleum.png/revision/latest?cb=20230725212810",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Mohgwyn Palace",
+          "position": "50% 22%"
+        }
+      ]
+    },
+    "ainsel_nokstella_lake_of_rot": {
+      "images": [
+        {
+          "file": "assets/img/places/er_nokstella_eternal_city.webp",
+          "alt": "In-game widescreen vista of Nokstella, Eternal City's terraced silver towers, illuminated arches, and subterranean waterways beneath a starry cavern ceiling in Elden Ring",
+          "caption": "The terraced silver waterways and moonless spires of Nokstella, Eternal City winding through Ainsel's starlit subterranean chasm.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Nokstella,_Eternal_City",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/59/Eldenringnokstellaloc.jpg/revision/latest?cb=20220511220305",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 628,
+          "label": "Nokstella, Eternal City",
+          "position": "50% 46%"
+        },
+        {
+          "file": "assets/img/places/er_lake_of_rot.webp",
+          "alt": "In-game widescreen vista of sunken Nox stone columns rising from the glowing crimson expanse of the subterranean Lake of Rot in Elden Ring",
+          "caption": "Sunken stone colonnades standing over the stagnant, glowing scarlet expanse of the Lake of Rot above a sealed Outer God.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lake_of_Rot",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3f/Eldenringlakeofrotloc.jpg/revision/latest?cb=20220511221931",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 620,
+          "label": "Lake of Rot",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "deeproot_depths": {
+      "images": [
+        {
+          "file": "assets/img/places/er_deeproot_nameless_city.webp",
+          "alt": "In-game panoramic vista of colossal subterranean Erdtree Greatroots arching over the buried white ruins of the Nameless Eternal City in Deeproot Depths in Elden Ring",
+          "caption": "Colossal Greatroots of the Erdtree overarching the skyless white stone ruins of the buried Nameless Eternal City in Deeproot Depths.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Deeproot_Depths",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/48/ER_Deeproot_Depths.png/revision/latest?cb=20230726175757",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Nameless Eternal City",
+          "position": "50% 50%"
+        },
+        {
+          "file": "assets/img/places/er_prince_of_deaths_throne.webp",
+          "alt": "In-game vista of the cavernous root-choked altar of the Prince of Death's Throne dominated by Godwyn's colossal mutated visage in Deeproot Depths in Elden Ring",
+          "caption": "The root-choked cavern of the Prince of Death's Throne, where Godwyn the Golden's monstrous living cadaver spreads Deathroot through the Greatroots.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Deeproot_Depths",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/61/ER_Site_of_Grace_Prince_of_Death%27s_Throne.png/revision/latest?cb=20230726205209",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Prince of Death's Throne",
+          "position": "50% 46%"
+        }
+      ]
+    },
+    "gravesite_plain": {
+      "images": [
+        {
+          "file": "assets/img/places/sote_gravesite_plain.webp",
+          "alt": "Official Shadow of the Erdtree vista of Gravesite Plain's glowing spectral gravestones, ruined castle silhouette, and the towering veiled Scadutree",
+          "caption": "Fields of glowing spectral gravestones across Gravesite Plain looking toward the looming, gold-bleeding silhouette of the veiled Scadutree.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gravesite_Plain",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fb/Shadow_of_the_Erdtree_promotional_screenshot_1.jpg/revision/latest?cb=20240221190054",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Gravesite Plain",
+          "position": "50% 48%"
+        },
+        {
+          "file": "assets/img/places/sote_belurat_main_gate.webp",
+          "alt": "In-game vista of Miquella's golden Cross standing before the monumental stone stairway and spiral-horned entrance gate of Belurat, Tower Settlement in Shadow of the Erdtree",
+          "caption": "Miquella's golden Cross gleaming before the towering stairway and horn-carved gateway of Belurat, Tower Settlement.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Belurat,_Tower_Settlement",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4f/SE_Location_Main_Gate_Cross.png/revision/latest?cb=20251229090152",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Belurat, Tower Settlement",
+          "position": "50% 26%"
+        }
+      ]
+    },
+    "cerulean_coast_and_fissure": {
+      "images": [
+        {
+          "file": "assets/img/places/sote_cerulean_coast.webp",
+          "alt": "In-game vista of glowing sapphire-blue spirit blossoms carpeting the coastal meadows and towering cliff shadows of the Cerulean Coast in Shadow of the Erdtree",
+          "caption": "Luminous sapphire spirit-blossoms carpeting the southern shores of the Cerulean Coast beneath dark cliffs and beached prehistoric coffins.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cerulean_Coast",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9b/ER_Location_Cerulean_Coast.png/revision/latest?cb=20240701161545",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Cerulean Coast",
+          "position": "50% 62%"
+        },
+        {
+          "file": "assets/img/places/sote_stone_coffin_fissure.webp",
+          "alt": "In-game vista of the cavernous violet-misted abyss, hanging stalactites, and megalithic stone coffins of Stone Coffin Fissure and the Garden of Deep Purple in Shadow of the Erdtree",
+          "caption": "The deep-purple subterranean chasm of Stone Coffin Fissure, where megalithic coffins rest beneath stalactite vaults guarding St. Trina.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Stone_Coffin_Fissure",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b5/ER_Location_Garden_of_Deep_Purple.png/revision/latest?cb=20250110025202",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Garden of Deep Purple",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "jagged_peak": {
+      "images": [
+        {
+          "file": "assets/img/places/sote_jagged_peak.webp",
+          "alt": "In-game vista of the razor-sharp volcanic summit of Jagged Peak piercing storm clouds lit by crimson sunset fire in Shadow of the Erdtree",
+          "caption": "The razor-sharp volcanic spire of Jagged Peak piercing storm-heavy clouds above the southeastern Realm of Shadow, lair of Bayle the Dread.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Jagged_Peak",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f2/ER_Jagged_Peak.png/revision/latest?cb=20240812163354",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Jagged Peak",
+          "position": "50% 30%"
+        },
+        {
+          "file": "assets/img/places/sote_grand_altar_dragon_communion.webp",
+          "alt": "In-game vista of the gigantic petrified dragon carcass draped across crimson-lit cliffs at the Grand Altar of Dragon Communion in Shadow of the Erdtree",
+          "caption": "The colossal petrified dragon carcass brooding beneath blood-orange skies at the Grand Altar of Dragon Communion.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Grand_Altar_of_Dragon_Communion",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6a/ER_Location_Grand_Altar_of_Dragon_Communion.png/revision/latest?cb=20240701161624",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Grand Altar of Dragon Communion",
+          "position": "50% 46%"
+        }
+      ]
+    },
+    "scadu_altus_and_shadow_keep": {
+      "images": [
+        {
+          "file": "assets/img/places/sote_scadu_altus_shadow_keep.webp",
+          "alt": "In-game panoramic vista across Scadu Altus showing the towering black spires of Shadow Keep framed directly beneath the glowing, bleeding Scadutree in Shadow of the Erdtree",
+          "caption": "The black fortress spires of Messmer's Shadow Keep rising across misty Scadu Altus directly beneath the sap-bleeding Scadutree.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Scadu_Altus",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/23/ER_Scadu_Altus.png/revision/latest?cb=20240812170043",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Scadu Altus & Shadow Keep",
+          "position": "50% 14%"
+        },
+        {
+          "file": "assets/img/places/sote_shaman_village.webp",
+          "alt": "In-game vista of empty stone cottages and golden flower meadows surrounding Queen Marika's glowing Minor Erdtree in the Hinterland's Shaman Village in Shadow of the Erdtree",
+          "caption": "Golden blossoms and silent stone cottages bathed in the gentle radiance of Marika's Minor Erdtree in ancestral Shaman Village.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Shaman_Village",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/41/ER_Location_Shaman_Village.png/revision/latest?cb=20240701161653",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Shaman Village",
+          "position": "50% 46%"
+        }
+      ]
+    },
+    "abyssal_woods": {
+      "images": [
+        {
+          "file": "assets/img/places/sote_abyssal_woods.webp",
+          "alt": "In-game vista of the mist-shrouded dark trunks and glowing golden-yellow frenzy blossoms illuminating the quarantined Abyssal Woods in Shadow of the Erdtree",
+          "caption": "Luminous yellow frenzy flora and brooding mist permeating the quarantined, Torrent-forsaken hollows of the Abyssal Woods.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Abyssal_Woods",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4d/SE_Location_Abyssal_Woods.png/revision/latest?cb=20251111030642",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Abyssal Woods",
+          "position": "50% 72%"
+        },
+        {
+          "file": "assets/img/places/sote_midras_manse.webp",
+          "alt": "In-game vista of the decaying gothic estate facade and steep mist-wrapped roofs of Midra's Manse hidden deep within the Abyssal Woods in Shadow of the Erdtree",
+          "caption": "The decaying gothic facade and shuttered gables of Midra's Manse emerging from the haunted mists of the Abyssal Woods.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Midra%27s_Manse",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f8/ER_Location_Midra%27s_Manse_Exterior.png/revision/latest?cb=20240701161643",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Midra's Manse",
+          "position": "50% 46%"
+        }
+      ]
+    },
+    "ancient_ruins_of_rauh": {
+      "images": [
+        {
+          "file": "assets/img/places/sote_ancient_ruins_of_rauh.webp",
+          "alt": "In-game vista of moss-draped cyclopean stone viaducts, waterfalls, and lush highland cliffs in the Ancient Ruins of Rauh in Shadow of the Erdtree",
+          "caption": "Verdant, moss-draped cyclopean aqueducts and towering cliffside stonework crowning the Ancient Ruins of Rauh.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Ruins_of_Rauh",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/de/SOTE_Location_Ancient_Ruins_of_Rauh.jpg/revision/latest?cb=20240708051553",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Ancient Ruins of Rauh",
+          "position": "50% 36%"
+        },
+        {
+          "file": "assets/img/places/sote_rauh_base.webp",
+          "alt": "In-game vista of the misty canyon floor and colossal weathered octagonal pillars towering above Rauh Base beneath golden light in Shadow of the Erdtree",
+          "caption": "Colossal weathered stone piers rising from the shadowed canyon floor of Rauh Base toward sunlit mist above.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rauh_Base",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/04/ER_Location_Ancient_Ruins_Base.png/revision/latest?cb=20240701161520",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Rauh Base",
+          "position": "50% 36%"
+        }
+      ]
+    },
+    "enir_ilim": {
+      "images": [
+        {
+          "file": "assets/img/places/sote_enir_ilim.webp",
+          "alt": "In-game panoramic vista of the gleaming white marble colonnades and spiral tower rooftops of Enir-Ilim rising above sunlit clouds in Shadow of the Erdtree",
+          "caption": "The gleaming sunlit marble towers and ascending spiral colonnades of Enir-Ilim unveiled above the clouds.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Enir-Ilim",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e0/ER_location_Enir-Ilim.png/revision/latest?cb=20240809011830",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Enir-Ilim",
+          "position": "50% 18%"
+        },
+        {
+          "file": "assets/img/places/sote_gate_of_divinity.webp",
+          "alt": "In-game vista of the twin colossal monoliths of entwined petrified figures forming the Gate of Divinity against a churning golden firmament in Shadow of the Erdtree",
+          "caption": "The twin sky-scraping monoliths of the Gate of Divinity crowning Enir-Ilim, threshold of Marika's ancient ascension and Miquella's godhood.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gate_of_Divinity",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d5/Gate_of_Divinity_Shadow_of_the_Erdtree.png/revision/latest?cb=20240708034516",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Gate of Divinity",
+          "position": "50% 34%"
+        }
+      ]
+    }
+  }
+}

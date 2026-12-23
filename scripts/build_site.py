@@ -1271,11 +1271,13 @@ def main() -> int:
     parser.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR, help="Input directory containing items/, dialogue/, lore/")
     parser.add_argument("--out-dir", type=Path, default=DEFAULT_OUT_DIR, help="Output directory for assets/data/*.js bundles")
     parser.add_argument("--strict", action="store_true", help="Exit non-zero if any required source JSON file is missing")
+    parser.add_argument("--dry-run", action="store_true", help="Validate without writing output JS bundles")
     args = parser.parse_args()
 
     data_dir: Path = args.data_dir.resolve()
     out_dir: Path = args.out_dir.resolve()
-    out_dir.mkdir(parents=True, exist_ok=True)
+    if not args.dry_run:
+        out_dir.mkdir(parents=True, exist_ok=True)
 
     warnings: list[str] = []
     items_raw = load_json_optional(data_dir / "items" / "items_master.json", warnings)
@@ -1301,7 +1303,96 @@ def main() -> int:
     xref = build_xref(story, characters, endings, world, items, dialogue)
     validate(story, characters, world, endings, items, dialogue, xref)
 
+    repo_root = data_dir.parent
+    media_dir = data_dir / "media"
+    media_valid_ids = {
+        "places": {r["id"] for r in world["regions"]},
+        "characters": {c["id"] for c in characters["characters"]},
+        "items": {i["id"] for i in items["items"]} | {l["id"] for l in items.get("loading_screens", [])},
+    }
+    media_bundle = {
+        "places": {},
+        "characters": {},
+        "items": {},
+        "meta": {"places": 0, "characters": 0, "items": 0, "total_images": 0},
+    }
+    media_errors: list[str] = []
+    for section, valid_set in media_valid_ids.items():
+        manifest_paths = sorted(media_dir.glob(f"{section}*.json")) if media_dir.exists() else []
+        compiled_section = {}
+        for manifest_path in manifest_paths:
+            raw_manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            entries = raw_manifest.get("entries", {})
+            if not isinstance(entries, dict):
+                media_errors.append(f"media/{manifest_path.name}: 'entries' must be an object")
+                continue
+            for entity_id, rec in entries.items():
+                if entity_id not in valid_set:
+                    media_errors.append(f"media/{manifest_path.name}: unknown entity id '{entity_id}'")
+                    continue
+                raw_imgs = rec.get("images", []) if isinstance(rec, dict) else rec
+                if not isinstance(raw_imgs, list) or not raw_imgs:
+                    continue
+                norm_imgs = []
+                for idx_img, img in enumerate(raw_imgs):
+                    rel_file = str(img.get("file", "")).replace("\\", "/").strip()
+                    alt = str(img.get("alt", "")).strip()
+                    source_url = str(img.get("source_url", "")).strip()
+                    if not rel_file:
+                        media_errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing 'file'")
+                        continue
+                    disk_path = repo_root / rel_file
+                    if not disk_path.exists() or disk_path.stat().st_size == 0:
+                        media_errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing/empty file '{rel_file}'")
+                        continue
+                    if not alt:
+                        media_errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing 'alt'")
+                    if not source_url:
+                        media_errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing 'source_url'")
+                    entry_obj = {
+                        "file": rel_file,
+                        "alt": alt,
+                        "caption": str(img.get("caption", "")).strip(),
+                        "game": str(img.get("game", "Elden Ring")).strip(),
+                        "source_name": str(img.get("source_name", "")).strip(),
+                        "source_url": source_url,
+                        "kind": str(img.get("kind", "screenshot")).strip(),
+                    }
+                    if img.get("label"):
+                        entry_obj["label"] = str(img["label"]).strip()
+                    if img.get("position"):
+                        entry_obj["position"] = str(img["position"]).strip()
+                    if img.get("width") and img.get("height"):
+                        entry_obj["width"] = int(img["width"])
+                        entry_obj["height"] = int(img["height"])
+                    norm_imgs.append(entry_obj)
+                if norm_imgs:
+                    if entity_id in compiled_section:
+                        media_errors.append(f"media/{manifest_path.name}: duplicate entity id '{entity_id}'")
+                        continue
+                    compiled_section[entity_id] = norm_imgs
+                    media_bundle["meta"]["total_images"] += len(norm_imgs)
+        media_bundle[section] = compiled_section
+        media_bundle["meta"][section] = len(compiled_section)
+
+    if media_errors and args.strict:
+        for err in media_errors:
+            print(f"[MEDIA ERROR] {err}", file=sys.stderr)
+        return 1
+    elif media_errors:
+        for err in media_errors:
+            print(f"[MEDIA WARN] {err}", file=sys.stderr)
+
+    if args.dry_run:
+        print(
+            f"[DRY-RUN OK] {len(characters['characters'])} Characters | "
+            f"{len(items['items'])} Items | {len(world['regions'])} Regions | "
+            f"Media: {media_bundle['meta']}"
+        )
+        return 0
+
     bundles = [
+        ("er_media.js", "ER_MEDIA", media_bundle),
         ("er_story.js", "ER_STORY", story),
         ("er_characters.js", "ER_CHARACTERS", characters),
         ("er_endings.js", "ER_ENDINGS", endings),

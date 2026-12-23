@@ -1,0 +1,3416 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Shadow — Sorceries & Incantations Icons",
+    "policy": "Authentic Elden Ring & Shadow of the Erdtree in-game menu icons only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "goods_4000": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_glintstone_pebble.webp",
+          "alt": "Glintstone Pebble — authentic Elden Ring in-game icon",
+          "caption": "Glintstone Pebble — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Pebble",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2e/ER_Icon_Spell_Glintstone_Pebble.png/revision/latest?cb=20220410220806",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4001": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_great_glintstone_shard.webp",
+          "alt": "Great Glintstone Shard — authentic Elden Ring in-game icon",
+          "caption": "Great Glintstone Shard — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Great_Glintstone_Shard",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9e/ER_Icon_Spell_Great_Glintstone_Shard.png/revision/latest?cb=20220410220839",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4010": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_swift_glintstone_shard.webp",
+          "alt": "Swift Glintstone Shard — authentic Elden Ring in-game icon",
+          "caption": "Swift Glintstone Shard — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Swift_Glintstone_Shard",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/48/ER_Icon_Spell_Swift_Glintstone_Shard.png/revision/latest?cb=20220410220808",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4020": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_glintstone_cometshard.webp",
+          "alt": "Glintstone Cometshard — authentic Elden Ring in-game icon",
+          "caption": "Glintstone Cometshard — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Cometshard",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/55/ER_Icon_Spell_Glintstone_Cometshard.png/revision/latest?cb=20220410220810",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4021": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_comet.webp",
+          "alt": "Comet — authentic Elden Ring in-game icon",
+          "caption": "Comet — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Comet",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0b/ER_Icon_Spell_Comet.png/revision/latest?cb=20220410220813",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4030": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_shard_spiral.webp",
+          "alt": "Shard Spiral — authentic Elden Ring in-game icon",
+          "caption": "Shard Spiral — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Shard_Spiral",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/ba/ER_Icon_Spell_Shard_Spiral.png/revision/latest?cb=20220410220815",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4040": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_glintstone_stars.webp",
+          "alt": "Glintstone Stars — authentic Elden Ring in-game icon",
+          "caption": "Glintstone Stars — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Stars",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/36/ER_Icon_Spell_Glintstone_Stars.png/revision/latest?cb=20220410220827",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4050": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_star_shower.webp",
+          "alt": "Star Shower — authentic Elden Ring in-game icon",
+          "caption": "Star Shower — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Star_Shower",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c6/ER_Icon_Spell_Star_Shower.png/revision/latest?cb=20220410220842",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4060": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_crystal_barrage.webp",
+          "alt": "Crystal Barrage — authentic Elden Ring in-game icon",
+          "caption": "Crystal Barrage — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crystal_Barrage",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cb/ER_Icon_Spell_Crystal_Barrage.png/revision/latest?cb=20220410220824",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4070": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_glintstone_arc.webp",
+          "alt": "Glintstone Arc — authentic Elden Ring in-game icon",
+          "caption": "Glintstone Arc — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Arc",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/14/ER_Icon_Spell_Glintstone_Arc.png/revision/latest?cb=20220410220837",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4080": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_cannon_of_haima.webp",
+          "alt": "Cannon of Haima — authentic Elden Ring in-game icon",
+          "caption": "Cannon of Haima — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cannon_of_Haima",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6a/ER_Icon_Spell_Cannon_of_Haima.png/revision/latest?cb=20220410220844",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4090": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_crystal_burst.webp",
+          "alt": "Crystal Burst — authentic Elden Ring in-game icon",
+          "caption": "Crystal Burst — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crystal_Burst",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/03/ER_Icon_Spell_Crystal_Burst.png/revision/latest?cb=20220410220820",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4100": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_shatter_earth.webp",
+          "alt": "Shatter Earth — authentic Elden Ring in-game icon",
+          "caption": "Shatter Earth — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Shatter_Earth",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1e/ER_Icon_Spell_Shatter_Earth.png/revision/latest?cb=20220410220846",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4110": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_rock_blaster.webp",
+          "alt": "Rock Blaster — authentic Elden Ring in-game icon",
+          "caption": "Rock Blaster — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rock_Blaster",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6d/ER_Icon_Spell_Rock_Blaster.png/revision/latest?cb=20220410220849",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4120": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_gavel_of_haima.webp",
+          "alt": "Gavel of Haima — authentic Elden Ring in-game icon",
+          "caption": "Gavel of Haima — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gavel_of_Haima",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7d/ER_Icon_Spell_Gavel_of_Haima.png/revision/latest?cb=20220410220851",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4130": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_terra_magica.webp",
+          "alt": "Terra Magica — authentic Elden Ring in-game icon",
+          "caption": "Terra Magica — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Terra_Magica",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1a/ER_Icon_Spell_Terra_Magica.png/revision/latest?cb=20220410221533",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4140": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_starlight.webp",
+          "alt": "Starlight — authentic Elden Ring in-game icon",
+          "caption": "Starlight — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Starlight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/58/ER_Icon_Spell_Starlight.png/revision/latest?cb=20220410221527",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4200": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_comet_azur.webp",
+          "alt": "Comet Azur — authentic Elden Ring in-game icon",
+          "caption": "Comet Azur — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Comet_Azur",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/08/ER_Icon_Spell_Comet_Azur.png/revision/latest?cb=20220410220832",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4210": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_founding_rain_of_stars.webp",
+          "alt": "Founding Rain of Stars — authentic Elden Ring in-game icon",
+          "caption": "Founding Rain of Stars — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Founding_Rain_of_Stars",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/de/ER_Icon_Spell_Founding_Rain_of_Stars.png/revision/latest?cb=20220410220854",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4220": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_stars_of_ruin.webp",
+          "alt": "Stars of Ruin — authentic Elden Ring in-game icon",
+          "caption": "Stars of Ruin — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Stars_of_Ruin",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0e/ER_Icon_Spell_Stars_of_Ruin.png/revision/latest?cb=20220410220857",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4300": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_glintblade_phalanx.webp",
+          "alt": "Glintblade Phalanx — authentic Elden Ring in-game icon",
+          "caption": "Glintblade Phalanx — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintblade_Phalanx",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/71/ER_Icon_Spell_Glintblade_Phalanx.png/revision/latest?cb=20220410220817",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4301": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_carian_phalanx.webp",
+          "alt": "Carian Phalanx — authentic Elden Ring in-game icon",
+          "caption": "Carian Phalanx — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Carian_Phalanx",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ab/ER_Icon_Spell_Carian_Phalanx.png/revision/latest?cb=20220410220859",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4302": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_greatblade_phalanx.webp",
+          "alt": "Greatblade Phalanx — authentic Elden Ring in-game icon",
+          "caption": "Greatblade Phalanx — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Greatblade_Phalanx",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a0/ER_Icon_Spell_Greatblade_Phalanx.png/revision/latest?cb=20220410220901",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4360": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_rennala_s_full_moon.webp",
+          "alt": "Rennala's Full Moon — authentic Elden Ring in-game icon",
+          "caption": "Rennala's Full Moon — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rennala%27s_Full_Moon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/47/ER_Icon_Spell_Rennala%27s_Full_Moon.png/revision/latest?cb=20220410220822",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4361": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_ranni_s_dark_moon.webp",
+          "alt": "Ranni's Dark Moon — authentic Elden Ring in-game icon",
+          "caption": "Ranni's Dark Moon — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ranni%27s_Dark_Moon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a9/ER_Icon_Spell_Ranni%27s_Dark_Moon.png/revision/latest?cb=20220410220907",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4370": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_magic_downpour.webp",
+          "alt": "Magic Downpour — authentic Elden Ring in-game icon",
+          "caption": "Magic Downpour — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Magic_Downpour",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/29/ER_Icon_Spell_Magic_Downpour.png/revision/latest?cb=20220410220830",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4380": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_loretta_s_greatbow.webp",
+          "alt": "Loretta's Greatbow — authentic Elden Ring in-game icon",
+          "caption": "Loretta's Greatbow — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Loretta%27s_Greatbow",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cf/ER_Icon_Spell_Loretta%27s_Greatbow.png/revision/latest?cb=20220410220835",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4381": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_loretta_s_mastery.webp",
+          "alt": "Loretta's Mastery — authentic Elden Ring in-game icon",
+          "caption": "Loretta's Mastery — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Loretta%27s_Mastery",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f5/ER_Icon_Spell_Loretta%27s_Mastery.png/revision/latest?cb=20220410220913",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4390": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_magic_glintblade.webp",
+          "alt": "Magic Glintblade — authentic Elden Ring in-game icon",
+          "caption": "Magic Glintblade — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Magic_Glintblade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ab/ER_Icon_Spell_Magic_Glintblade.png/revision/latest?cb=20220410220918",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4400": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_glintstone_icecrag.webp",
+          "alt": "Glintstone Icecrag — authentic Elden Ring in-game icon",
+          "caption": "Glintstone Icecrag — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Icecrag",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/47/ER_Icon_Spell_Glintstone_Icecrag.png/revision/latest?cb=20220410220923",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4410": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_zamor_ice_storm.webp",
+          "alt": "Zamor Ice Storm — authentic Elden Ring in-game icon",
+          "caption": "Zamor Ice Storm — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Zamor_Ice_Storm",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_Icon_Spell_Zamor_Ice_Storm.png/revision/latest?cb=20220410220929",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4420": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_freezing_mist.webp",
+          "alt": "Freezing Mist — authentic Elden Ring in-game icon",
+          "caption": "Freezing Mist — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Freezing_Mist",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/51/ER_Icon_Spell_Freezing_Mist.png/revision/latest?cb=20220410220934",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4430": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_carian_greatsword.webp",
+          "alt": "Carian Greatsword — authentic Elden Ring in-game icon",
+          "caption": "Carian Greatsword — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Carian_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b2/ER_Icon_Spell_Carian_Greatsword.png/revision/latest?cb=20220410221115",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4431": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_adula_s_moonblade.webp",
+          "alt": "Adula's Moonblade — authentic Elden Ring in-game icon",
+          "caption": "Adula's Moonblade — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Adula%27s_Moonblade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/47/ER_Icon_Spell_Adula%27s_Moonblade.png/revision/latest?cb=20220410220939",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4440": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_carian_slicer.webp",
+          "alt": "Carian Slicer — authentic Elden Ring in-game icon",
+          "caption": "Carian Slicer — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Carian_Slicer",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8e/ER_Icon_Spell_Carian_Slicer.png/revision/latest?cb=20220410221119",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4450": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_carian_piercer.webp",
+          "alt": "Carian Piercer — authentic Elden Ring in-game icon",
+          "caption": "Carian Piercer — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Carian_Piercer",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/61/ER_Icon_Spell_Carian_Piercer.png/revision/latest?cb=20220410221125",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4460": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_scholar_s_armament.webp",
+          "alt": "Scholar's Armament — authentic Elden Ring in-game icon",
+          "caption": "Scholar's Armament — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Scholar%27s_Armament",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/00/ER_Icon_Spell_Scholar%27s_Armament.png/revision/latest?cb=20220410221517",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4470": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_scholar_s_shield.webp",
+          "alt": "Scholar's Shield — authentic Elden Ring in-game icon",
+          "caption": "Scholar's Shield — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Scholar%27s_Shield",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bd/ER_Icon_Spell_Scholar%27s_Shield.png/revision/latest?cb=20220410221522",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4480": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_lucidity.webp",
+          "alt": "Lucidity — authentic Elden Ring in-game icon",
+          "caption": "Lucidity — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lucidity",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/32/ER_Icon_Spell_Lucidity.png/revision/latest?cb=20220410220945",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4490": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_frozen_armament.webp",
+          "alt": "Frozen Armament — authentic Elden Ring in-game icon",
+          "caption": "Frozen Armament — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Frozen_Armament",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/61/ER_Icon_Spell_Frozen_Armament.png/revision/latest?cb=20220410221956",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4500": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_shattering_crystal.webp",
+          "alt": "Shattering Crystal — authentic Elden Ring in-game icon",
+          "caption": "Shattering Crystal — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Shattering_Crystal",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6c/ER_Icon_Spell_Shattering_Crystal.png/revision/latest?cb=20220410220950",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4510": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_crystal_release.webp",
+          "alt": "Crystal Release — authentic Elden Ring in-game icon",
+          "caption": "Crystal Release — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crystal_Release",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/55/ER_Icon_Spell_Crystal_Release.png/revision/latest?cb=20220410220955",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4520": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_crystal_torrent.webp",
+          "alt": "Crystal Torrent — authentic Elden Ring in-game icon",
+          "caption": "Crystal Torrent — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crystal_Torrent",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/49/ER_Icon_Spell_Crystal_Torrent.png/revision/latest?cb=20220410221000",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4600": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_ambush_shard.webp",
+          "alt": "Ambush Shard — authentic Elden Ring in-game icon",
+          "caption": "Ambush Shard — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ambush_Shard",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a3/ER_Icon_Spell_Ambush_Shard.png/revision/latest?cb=20220410221005",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4610": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_night_shard.webp",
+          "alt": "Night Shard — authentic Elden Ring in-game icon",
+          "caption": "Night Shard — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Night_Shard",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/47/ER_Icon_Spell_Night_Shard.png/revision/latest?cb=20220410221010",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4620": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_night_comet.webp",
+          "alt": "Night Comet — authentic Elden Ring in-game icon",
+          "caption": "Night Comet — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Night_Comet",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/29/ER_Icon_Spell_Night_Comet.png/revision/latest?cb=20220410221015",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4630": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_thops_s_barrier.webp",
+          "alt": "Thops's Barrier — authentic Elden Ring in-game icon",
+          "caption": "Thops's Barrier — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Thops%27s_Barrier",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e2/ER_Icon_Spell_Thops%27s_Barrier.png/revision/latest?cb=20220410221021",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4640": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_carian_retaliation.webp",
+          "alt": "Carian Retaliation — authentic Elden Ring in-game icon",
+          "caption": "Carian Retaliation — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Carian_Retaliation",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/61/ER_Icon_Spell_Carian_Retaliation.png/revision/latest?cb=20220410221026",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4650": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_eternal_darkness.webp",
+          "alt": "Eternal Darkness — authentic Elden Ring in-game icon",
+          "caption": "Eternal Darkness — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Eternal_Darkness",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0e/ER_Icon_Spell_Eternal_Darkness.png/revision/latest?cb=20220410221031",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4660": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_unseen_blade.webp",
+          "alt": "Unseen Blade — authentic Elden Ring in-game icon",
+          "caption": "Unseen Blade — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Unseen_Blade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d9/ER_Icon_Spell_Unseen_Blade.png/revision/latest?cb=20220410222048",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4670": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_unseen_form.webp",
+          "alt": "Unseen Form — authentic Elden Ring in-game icon",
+          "caption": "Unseen Form — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Unseen_Form",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/27/ER_Icon_Spell_Unseen_Form.png/revision/latest?cb=20220410222054",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4700": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_meteorite.webp",
+          "alt": "Meteorite — authentic Elden Ring in-game icon",
+          "caption": "Meteorite — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Meteorite",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cc/ER_Icon_Spell_Meteorite.png/revision/latest?cb=20220410221250",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4701": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_meteorite_of_astel.webp",
+          "alt": "Meteorite of Astel — authentic Elden Ring in-game icon",
+          "caption": "Meteorite of Astel — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Meteorite_of_Astel",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/67/ER_Icon_Spell_Meteorite_of_Astel.png/revision/latest?cb=20220410221036",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4710": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_rock_sling.webp",
+          "alt": "Rock Sling — authentic Elden Ring in-game icon",
+          "caption": "Rock Sling — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rock_Sling",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/10/ER_Icon_Spell_Rock_Sling.png/revision/latest?cb=20220410221255",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4720": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_gravity_well.webp",
+          "alt": "Gravity Well — authentic Elden Ring in-game icon",
+          "caption": "Gravity Well — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gravity_Well",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d9/ER_Icon_Spell_Gravity_Well.png/revision/latest?cb=20220410221042",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4721": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_collapsing_stars.webp",
+          "alt": "Collapsing Stars — authentic Elden Ring in-game icon",
+          "caption": "Collapsing Stars — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Collapsing_Stars",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9e/ER_Icon_Spell_Collapsing_Stars.png/revision/latest?cb=20220410221047",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4800": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_magma_shot.webp",
+          "alt": "Magma Shot — authentic Elden Ring in-game icon",
+          "caption": "Magma Shot — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Magma_Shot",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/da/ER_Icon_Spell_Magma_Shot.png/revision/latest?cb=20220410221614",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4810": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_gelmir_s_fury.webp",
+          "alt": "Gelmir's Fury — authentic Elden Ring in-game icon",
+          "caption": "Gelmir's Fury — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gelmir%27s_Fury",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/21/ER_Icon_Spell_Gelmir%27s_Fury.png/revision/latest?cb=20220410221651",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4820": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_roiling_magma.webp",
+          "alt": "Roiling Magma — authentic Elden Ring in-game icon",
+          "caption": "Roiling Magma — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Roiling_Magma",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ee/ER_Icon_Spell_Roiling_Magma.png/revision/latest?cb=20220410221656",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4830": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_rykard_s_rancor.webp",
+          "alt": "Rykard's Rancor — authentic Elden Ring in-game icon",
+          "caption": "Rykard's Rancor — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rykard%27s_Rancor",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/10/ER_Icon_Spell_Rykard%27s_Rancor.png/revision/latest?cb=20220410221052",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4900": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_briars_of_sin.webp",
+          "alt": "Briars of Sin — authentic Elden Ring in-game icon",
+          "caption": "Briars of Sin — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Briars_of_Sin",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/16/ER_Icon_Spell_Briars_of_Sin.png/revision/latest?cb=20220410221057",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4910": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_briars_of_punishment.webp",
+          "alt": "Briars of Punishment — authentic Elden Ring in-game icon",
+          "caption": "Briars of Punishment — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Briars_of_Punishment",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e9/ER_Icon_Spell_Briars_of_Punishment.png/revision/latest?cb=20220410221102",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_5000": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_rancorcall.webp",
+          "alt": "Rancorcall — authentic Elden Ring in-game icon",
+          "caption": "Rancorcall — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rancorcall",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/72/ER_Icon_Spell_Rancorcall.png/revision/latest?cb=20220410221108",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_5001": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_ancient_death_rancor.webp",
+          "alt": "Ancient Death Rancor — authentic Elden Ring in-game icon",
+          "caption": "Ancient Death Rancor — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Death_Rancor",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/66/ER_Icon_Spell_Ancient_Death_Rancor.png/revision/latest?cb=20220410221113",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_5010": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_explosive_ghostflame.webp",
+          "alt": "Explosive Ghostflame — authentic Elden Ring in-game icon",
+          "caption": "Explosive Ghostflame — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Explosive_Ghostflame",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_Icon_Spell_Explosive_Ghostflame.png/revision/latest?cb=20220410221130",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_5020": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_fia_s_mist.webp",
+          "alt": "Fia's Mist — authentic Elden Ring in-game icon",
+          "caption": "Fia's Mist — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fia%27s_Mist",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1a/ER_Icon_Spell_Fia%27s_Mist.png/revision/latest?cb=20220410221135",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_5030": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_tibia_s_summons.webp",
+          "alt": "Tibia's Summons — authentic Elden Ring in-game icon",
+          "caption": "Tibia's Summons — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Tibia%27s_Summons",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/ce/ER_Icon_Spell_Tibia%27s_Summons.png/revision/latest?cb=20220410221511",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_5040": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_death_lightning.webp",
+          "alt": "Death Lightning — authentic Elden Ring in-game icon",
+          "caption": "Death Lightning — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Death_Lightning",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1c/ER_Icon_Spell_Death_Lightning.png/revision/latest?cb=20220410221538",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_5100": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_oracle_bubbles.webp",
+          "alt": "Oracle Bubbles — authentic Elden Ring in-game icon",
+          "caption": "Oracle Bubbles — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Oracle_Bubbles",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/ca/ER_Icon_Spell_Oracle_Bubbles.png/revision/latest?cb=20220410222001",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_5110": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_great_oracular_bubble.webp",
+          "alt": "Great Oracular Bubble — authentic Elden Ring in-game icon",
+          "caption": "Great Oracular Bubble — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Great_Oracular_Bubble",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fe/ER_Icon_Spell_Great_Oracular_Bubble.png/revision/latest?cb=20220410222006",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6000": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_catch_flame.webp",
+          "alt": "Catch Flame — authentic Elden Ring in-game icon",
+          "caption": "Catch Flame — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Catch_Flame",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_Icon_Spell_Catch_Flame.png/revision/latest?cb=20220410221549",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6001": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_o_flame.webp",
+          "alt": "O, Flame! — authentic Elden Ring in-game icon",
+          "caption": "O, Flame! — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/O,_Flame!",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b8/ER_Icon_Spell_O%2C_Flame%21.png/revision/latest?cb=20220410221554",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6010": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_flame_sling.webp",
+          "alt": "Flame Sling — authentic Elden Ring in-game icon",
+          "caption": "Flame Sling — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Flame_Sling",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b6/ER_Icon_Spell_Flame_Sling.png/revision/latest?cb=20220410221558",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6020": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_flame_fall_upon_them.webp",
+          "alt": "Flame, Fall Upon Them — authentic Elden Ring in-game icon",
+          "caption": "Flame, Fall Upon Them — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Flame,_Fall_Upon_Them",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c3/ER_Icon_Spell_Flame%2C_Fall_Upon_Them.png/revision/latest?cb=20220410221620",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6030": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_whirl_o_flame.webp",
+          "alt": "Whirl, O Flame! — authentic Elden Ring in-game icon",
+          "caption": "Whirl, O Flame! — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Whirl,_O_Flame!",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8d/ER_Icon_Spell_Whirl%2C_O_Flame%21.png/revision/latest?cb=20220410221636",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6040": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_flame_cleanse_me.webp",
+          "alt": "Flame, Cleanse Me — authentic Elden Ring in-game icon",
+          "caption": "Flame, Cleanse Me — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Flame,_Cleanse_Me",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/82/ER_Icon_Spell_Flame%2C_Cleanse_Me.png/revision/latest?cb=20220410221757",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6050": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_flame_grant_me_strength.webp",
+          "alt": "Flame, Grant Me Strength — authentic Elden Ring in-game icon",
+          "caption": "Flame, Grant Me Strength — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Flame,_Grant_Me_Strength",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/75/ER_Icon_Spell_Flame%2C_Grant_Me_Strength.png/revision/latest?cb=20220410221824",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6060": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_flame_protect_me.webp",
+          "alt": "Flame, Protect Me — authentic Elden Ring in-game icon",
+          "caption": "Flame, Protect Me — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Flame,_Protect_Me",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cf/ER_Icon_Spell_Flame%2C_Protect_Me.png/revision/latest?cb=20220410221830",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6100": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_giantsflame_take_thee.webp",
+          "alt": "Giantsflame Take Thee — authentic Elden Ring in-game icon",
+          "caption": "Giantsflame Take Thee — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Giantsflame_Take_Thee",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a3/ER_Icon_Spell_Giantsflame_Take_Thee.png/revision/latest?cb=20220410221609",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6110": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_flame_of_the_fell_god.webp",
+          "alt": "Flame of the Fell God — authentic Elden Ring in-game icon",
+          "caption": "Flame of the Fell God — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Flame_of_the_Fell_God",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5f/ER_Icon_Spell_Flame_of_the_Fell_God.png/revision/latest?cb=20220410221625",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6120": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_burn_o_flame.webp",
+          "alt": "Burn, O Flame! — authentic Elden Ring in-game icon",
+          "caption": "Burn, O Flame! — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Burn,_O_Flame!",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5d/ER_Icon_Spell_Burn%2C_O_Flame%21.png/revision/latest?cb=20220410221646",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6210": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_black_flame.webp",
+          "alt": "Black Flame — authentic Elden Ring in-game icon",
+          "caption": "Black Flame — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Flame",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9d/ER_Icon_Spell_Black_Flame.png/revision/latest?cb=20220410221604",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6220": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_surge_o_flame.webp",
+          "alt": "Surge, O Flame! — authentic Elden Ring in-game icon",
+          "caption": "Surge, O Flame! — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Surge,_O_Flame!",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/90/ER_Icon_Spell_Surge%2C_O_Flame%21.png/revision/latest?cb=20220410221630",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6230": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_scouring_black_flame.webp",
+          "alt": "Scouring Black Flame — authentic Elden Ring in-game icon",
+          "caption": "Scouring Black Flame — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Scouring_Black_Flame",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9b/ER_Icon_Spell_Scouring_Black_Flame.png/revision/latest?cb=20220410221641",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6240": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_black_flame_ritual.webp",
+          "alt": "Black Flame Ritual — authentic Elden Ring in-game icon",
+          "caption": "Black Flame Ritual — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Flame_Ritual",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/64/ER_Icon_Spell_Black_Flame_Ritual.png/revision/latest?cb=20220410221701",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6250": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_black_flame_blade.webp",
+          "alt": "Black Flame Blade — authentic Elden Ring in-game icon",
+          "caption": "Black Flame Blade — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Flame_Blade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ad/ER_Icon_Spell_Black_Flame_Blade.png/revision/latest?cb=20220410221813",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6260": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_black_flame_s_protection.webp",
+          "alt": "Black Flame's Protection — authentic Elden Ring in-game icon",
+          "caption": "Black Flame's Protection — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Flame%27s_Protection",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c2/ER_Icon_Spell_Black_Flame%27s_Protection.png/revision/latest?cb=20220410221834",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6270": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_noble_presence.webp",
+          "alt": "Noble Presence — authentic Elden Ring in-game icon",
+          "caption": "Noble Presence — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Noble_Presence",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8e/ER_Icon_Spell_Noble_Presence.png/revision/latest?cb=20220410221140",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6300": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_bloodflame_talons.webp",
+          "alt": "Bloodflame Talons — authentic Elden Ring in-game icon",
+          "caption": "Bloodflame Talons — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloodflame_Talons",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f4/ER_Icon_Spell_Bloodflame_Talons.png/revision/latest?cb=20220410221146",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6310": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_bloodboon.webp",
+          "alt": "Bloodboon — authentic Elden Ring in-game icon",
+          "caption": "Bloodboon — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloodboon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ab/ER_Icon_Spell_Bloodboon.png/revision/latest?cb=20220410221726",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6320": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_bloodflame_blade.webp",
+          "alt": "Bloodflame Blade — authentic Elden Ring in-game icon",
+          "caption": "Bloodflame Blade — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloodflame_Blade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/67/ER_Icon_Spell_Bloodflame_Blade.png/revision/latest?cb=20220410221819",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6330": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_barrier_of_gold.webp",
+          "alt": "Barrier of Gold — authentic Elden Ring in-game icon",
+          "caption": "Barrier of Gold — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Barrier_of_Gold",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d0/ER_Icon_Spell_Barrier_of_Gold.png/revision/latest?cb=20220410221841",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6340": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_protection_of_the_erdtree.webp",
+          "alt": "Protection of the Erdtree — authentic Elden Ring in-game icon",
+          "caption": "Protection of the Erdtree — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Protection_of_the_Erdtree",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f6/ER_Icon_Spell_Protection_of_the_Erdtree.png/revision/latest?cb=20220410221732",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6400": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_rejection.webp",
+          "alt": "Rejection — authentic Elden Ring in-game icon",
+          "caption": "Rejection — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rejection",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a7/ER_Icon_Spell_Rejection.png/revision/latest?cb=20220410221706",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6410": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_wrath_of_gold.webp",
+          "alt": "Wrath of Gold — authentic Elden Ring in-game icon",
+          "caption": "Wrath of Gold — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Wrath_of_Gold",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9d/ER_Icon_Spell_Wrath_of_Gold.png/revision/latest?cb=20220410221712",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6420": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_urgent_heal.webp",
+          "alt": "Urgent Heal — authentic Elden Ring in-game icon",
+          "caption": "Urgent Heal — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Urgent_Heal",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1b/ER_Icon_Spell_Urgent_Heal.png/revision/latest?cb=20220410221742",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6421": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_heal.webp",
+          "alt": "Heal — authentic Elden Ring in-game icon",
+          "caption": "Heal — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Heal",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6c/ER_Icon_Spell_Heal.png/revision/latest?cb=20220410221747",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6422": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_great_heal.webp",
+          "alt": "Great Heal — authentic Elden Ring in-game icon",
+          "caption": "Great Heal — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Great_Heal",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/46/ER_Icon_Spell_Great_Heal.png/revision/latest?cb=20220410221945",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6423": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_lord_s_heal.webp",
+          "alt": "Lord's Heal — authentic Elden Ring in-game icon",
+          "caption": "Lord's Heal — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lord%27s_Heal",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/81/ER_Icon_Spell_Lord%27s_Heal.png/revision/latest?cb=20220410221951",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6424": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_erdtree_heal.webp",
+          "alt": "Erdtree Heal — authentic Elden Ring in-game icon",
+          "caption": "Erdtree Heal — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Erdtree_Heal",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/56/ER_Icon_Spell_Erdtree_Heal.png/revision/latest?cb=20220410221753",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6430": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_blessing_s_boon.webp",
+          "alt": "Blessing's Boon — authentic Elden Ring in-game icon",
+          "caption": "Blessing's Boon — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Blessing%27s_Boon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/66/ER_Icon_Spell_Blessing%27s_Boon.png/revision/latest?cb=20220410221803",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6431": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_blessing_of_the_erdtree.webp",
+          "alt": "Blessing of the Erdtree — authentic Elden Ring in-game icon",
+          "caption": "Blessing of the Erdtree — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Blessing_of_the_Erdtree",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/80/ER_Icon_Spell_Blessing_of_the_Erdtree.png/revision/latest?cb=20220410221808",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6440": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_cure_poison.webp",
+          "alt": "Cure Poison — authentic Elden Ring in-game icon",
+          "caption": "Cure Poison — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cure_Poison",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/54/ER_Icon_Spell_Cure_Poison.png/revision/latest?cb=20220410221151",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6441": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_lord_s_aid.webp",
+          "alt": "Lord's Aid — authentic Elden Ring in-game icon",
+          "caption": "Lord's Aid — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lord%27s_Aid",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2a/ER_Icon_Spell_Lord%27s_Aid.png/revision/latest?cb=20220410221157",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6450": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_flame_fortification.webp",
+          "alt": "Flame Fortification — authentic Elden Ring in-game icon",
+          "caption": "Flame Fortification — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Flame_Fortification",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/ba/ER_Icon_Spell_Flame_Fortification.png/revision/latest?cb=20220410222104",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6460": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_magic_fortification.webp",
+          "alt": "Magic Fortification — authentic Elden Ring in-game icon",
+          "caption": "Magic Fortification — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Magic_Fortification",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/51/ER_Icon_Spell_Magic_Fortification.png/revision/latest?cb=20220410222109",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6470": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_lightning_fortification.webp",
+          "alt": "Lightning Fortification — authentic Elden Ring in-game icon",
+          "caption": "Lightning Fortification — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lightning_Fortification",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e1/ER_Icon_Spell_Lightning_Fortification.png/revision/latest?cb=20220410222115",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6480": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_divine_fortification.webp",
+          "alt": "Divine Fortification — authentic Elden Ring in-game icon",
+          "caption": "Divine Fortification — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Divine_Fortification",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d9/ER_Icon_Spell_Divine_Fortification.png/revision/latest?cb=20220410222120",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6490": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_lord_s_divine_fortification.webp",
+          "alt": "Lord's Divine Fortification — authentic Elden Ring in-game icon",
+          "caption": "Lord's Divine Fortification — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lord%27s_Divine_Fortification",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c8/ER_Icon_Spell_Lord%27s_Divine_Fortification.png/revision/latest?cb=20220410222126",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6500": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_night_maiden_s_mist.webp",
+          "alt": "Night Maiden's Mist — authentic Elden Ring in-game icon",
+          "caption": "Night Maiden's Mist — Sorcery",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Night_Maiden%27s_Mist",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b4/ER_Icon_Spell_Night_Maiden%27s_Mist.png/revision/latest?cb=20220410221721",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6510": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_assassin_s_approach.webp",
+          "alt": "Assassin's Approach — authentic Elden Ring in-game icon",
+          "caption": "Assassin's Approach — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Assassin%27s_Approach",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/35/ER_Icon_Spell_Assassin%27s_Approach.png/revision/latest?cb=20220410221846",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6520": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_shadow_bait.webp",
+          "alt": "Shadow Bait — authentic Elden Ring in-game icon",
+          "caption": "Shadow Bait — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Shadow_Bait",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a2/ER_Icon_Spell_Shadow_Bait.png/revision/latest?cb=20220410221852",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6530": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_darkness.webp",
+          "alt": "Darkness — authentic Elden Ring in-game icon",
+          "caption": "Darkness — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Darkness",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a8/ER_Icon_Spell_Darkness.png/revision/latest?cb=20220410221202",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6600": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_golden_vow.webp",
+          "alt": "Golden Vow — authentic Elden Ring in-game icon",
+          "caption": "Golden Vow — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Vow",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/75/ER_Icon_Spell_Golden_Vow.png/revision/latest?cb=20220410221940",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6700": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_discus_of_light.webp",
+          "alt": "Discus of Light — authentic Elden Ring in-game icon",
+          "caption": "Discus of Light — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Discus_of_Light",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3b/ER_Icon_Spell_Discus_of_Light.png/revision/latest?cb=20220410221716",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6701": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_triple_rings_of_light.webp",
+          "alt": "Triple Rings of Light — authentic Elden Ring in-game icon",
+          "caption": "Triple Rings of Light — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Triple_Rings_of_Light",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/66/ER_Icon_Spell_Triple_Rings_of_Light.png/revision/latest?cb=20220410221212",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6710": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_radagon_s_rings_of_light.webp",
+          "alt": "Radagon's Rings of Light — authentic Elden Ring in-game icon",
+          "caption": "Radagon's Rings of Light — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Radagon%27s_Rings_of_Light",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/da/ER_Icon_Spell_Radagon%27s_Rings_of_Light.png/revision/latest?cb=20220410221218",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6720": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_elden_stars.webp",
+          "alt": "Elden Stars — authentic Elden Ring in-game icon",
+          "caption": "Elden Stars — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Elden_Stars",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1f/ER_Icon_Spell_Elden_Stars.png/revision/latest?cb=20220410221222",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6730": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_law_of_regression.webp",
+          "alt": "Law of Regression — authentic Elden Ring in-game icon",
+          "caption": "Law of Regression — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Law_of_Regression",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/85/ER_Icon_Spell_Law_of_Regression.png/revision/latest?cb=20220410221224",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6740": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_immutable_shield.webp",
+          "alt": "Immutable Shield — authentic Elden Ring in-game icon",
+          "caption": "Immutable Shield — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Immutable_Shield",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9d/ER_Icon_Spell_Immutable_Shield.png/revision/latest?cb=20220410221227",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6750": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_litany_of_proper_death.webp",
+          "alt": "Litany of Proper Death — authentic Elden Ring in-game icon",
+          "caption": "Litany of Proper Death — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Litany_of_Proper_Death",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d5/ER_Icon_Spell_Litany_of_Proper_Death.png/revision/latest?cb=20220410221737",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6760": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_law_of_causality.webp",
+          "alt": "Law of Causality — authentic Elden Ring in-game icon",
+          "caption": "Law of Causality — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Law_of_Causality",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5f/ER_Icon_Spell_Law_of_Causality.png/revision/latest?cb=20220410221229",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6770": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_order_s_blade.webp",
+          "alt": "Order's Blade — authentic Elden Ring in-game icon",
+          "caption": "Order's Blade — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Order%27s_Blade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d7/ER_Icon_Spell_Order%27s_Blade.png/revision/latest?cb=20220410221234",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6780": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_order_healing.webp",
+          "alt": "Order Healing — authentic Elden Ring in-game icon",
+          "caption": "Order Healing — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Order_Healing",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0f/ER_Icon_Spell_Order_Healing.png/revision/latest?cb=20220410221240",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6800": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_bestial_sling.webp",
+          "alt": "Bestial Sling — authentic Elden Ring in-game icon",
+          "caption": "Bestial Sling — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bestial_Sling",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c2/ER_Icon_Spell_Bestial_Sling.png/revision/latest?cb=20220410221857",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6810": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_stone_of_gurranq.webp",
+          "alt": "Stone of Gurranq — authentic Elden Ring in-game icon",
+          "caption": "Stone of Gurranq — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Stone_of_Gurranq",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9e/ER_Icon_Spell_Stone_of_Gurranq.png/revision/latest?cb=20220410221902",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6820": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_beast_claw.webp",
+          "alt": "Beast Claw — authentic Elden Ring in-game icon",
+          "caption": "Beast Claw — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Beast_Claw_(disambiguation)",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/56/ER_Icon_Spell_Beast_Claw.png/revision/latest?cb=20220410221908",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6830": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_gurranq_s_beast_claw.webp",
+          "alt": "Gurranq's Beast Claw — authentic Elden Ring in-game icon",
+          "caption": "Gurranq's Beast Claw — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gurranq%27s_Beast_Claw",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b1/ER_Icon_Spell_Gurranq%27s_Beast_Claw.png/revision/latest?cb=20220410221913",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6840": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_bestial_vitality.webp",
+          "alt": "Bestial Vitality — authentic Elden Ring in-game icon",
+          "caption": "Bestial Vitality — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bestial_Vitality",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d5/ER_Icon_Spell_Bestial_Vitality.png/revision/latest?cb=20220410221929",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6850": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_bestial_constitution.webp",
+          "alt": "Bestial Constitution — authentic Elden Ring in-game icon",
+          "caption": "Bestial Constitution — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bestial_Constitution",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/71/ER_Icon_Spell_Bestial_Constitution.png/revision/latest?cb=20220410221935",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6900": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_lightning_spear.webp",
+          "alt": "Lightning Spear — authentic Elden Ring in-game icon",
+          "caption": "Lightning Spear — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lightning_Spear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6a/ER_Icon_Spell_Lightning_Spear.png/revision/latest?cb=20220410221919",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6910": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_ancient_dragons_lightning_strike.webp",
+          "alt": "Ancient Dragons' Lightning Strike — authentic Elden Ring in-game icon",
+          "caption": "Ancient Dragons' Lightning Strike — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Dragons%27_Lightning_Strike",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c2/ER_Icon_Spell_Ancient_Dragons%27_Lightning_Strike.png/revision/latest?cb=20220410221246",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6920": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_lightning_strike.webp",
+          "alt": "Lightning Strike — authentic Elden Ring in-game icon",
+          "caption": "Lightning Strike — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lightning_Strike",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b9/ER_Icon_Spell_Lightning_Strike.png/revision/latest?cb=20220410221925",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6921": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_frozen_lightning_spear.webp",
+          "alt": "Frozen Lightning Spear — authentic Elden Ring in-game icon",
+          "caption": "Frozen Lightning Spear — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Frozen_Lightning_Spear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/52/ER_Icon_Spell_Frozen_Lightning_Spear.png/revision/latest?cb=20220410221301",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6930": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_honed_bolt.webp",
+          "alt": "Honed Bolt — authentic Elden Ring in-game icon",
+          "caption": "Honed Bolt — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Honed_Bolt",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b6/ER_Icon_Spell_Honed_Bolt.png/revision/latest?cb=20220410221306",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6940": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_ancient_dragons_lightning_spear.webp",
+          "alt": "Ancient Dragons' Lightning Spear — authentic Elden Ring in-game icon",
+          "caption": "Ancient Dragons' Lightning Spear — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Dragons%27_Lightning_Spear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e5/ER_Icon_Spell_Ancient_Dragons%27_Lightning_Spear.png/revision/latest?cb=20220410221311",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6941": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_fortissax_s_lightning_spear.webp",
+          "alt": "Fortissax's Lightning Spear — authentic Elden Ring in-game icon",
+          "caption": "Fortissax's Lightning Spear — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fortissax%27s_Lightning_Spear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/83/ER_Icon_Spell_Fortissax%27s_Lightning_Spear.png/revision/latest?cb=20220410221317",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6950": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_lansseax_s_glaive.webp",
+          "alt": "Lansseax's Glaive — authentic Elden Ring in-game icon",
+          "caption": "Lansseax's Glaive — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lansseax%27s_Glaive",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4a/ER_Icon_Spell_Lansseax%27s_Glaive.png/revision/latest?cb=20220410221322",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6960": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_electrify_armament.webp",
+          "alt": "Electrify Armament — authentic Elden Ring in-game icon",
+          "caption": "Electrify Armament — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Electrify_Armament",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/32/ER_Icon_Spell_Electrify_Armament.png/revision/latest?cb=20220410221327",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6970": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_vyke_s_dragonbolt.webp",
+          "alt": "Vyke's Dragonbolt — authentic Elden Ring in-game icon",
+          "caption": "Vyke's Dragonbolt — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Vyke%27s_Dragonbolt",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b6/ER_Icon_Spell_Vyke%27s_Dragonbolt.png/revision/latest?cb=20220410221332",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6971": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_dragonbolt_blessing.webp",
+          "alt": "Dragonbolt Blessing — authentic Elden Ring in-game icon",
+          "caption": "Dragonbolt Blessing — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dragonbolt_Blessing",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/67/ER_Icon_Spell_Dragonbolt_Blessing.png/revision/latest?cb=20220410221337",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7000": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_dragonfire.webp",
+          "alt": "Dragonfire — authentic Elden Ring in-game icon",
+          "caption": "Dragonfire — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dragonfire",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6f/ER_Icon_Spell_Dragonfire.png/revision/latest?cb=20220410221342",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7001": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_agheel_s_flame.webp",
+          "alt": "Agheel's Flame — authentic Elden Ring in-game icon",
+          "caption": "Agheel's Flame — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Agheel%27s_Flame",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/42/ER_Icon_Spell_Agheel%27s_Flame.png/revision/latest?cb=20220410221348",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7010": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_magma_breath.webp",
+          "alt": "Magma Breath — authentic Elden Ring in-game icon",
+          "caption": "Magma Breath — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Magma_Breath",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bc/ER_Icon_Spell_Magma_Breath.png/revision/latest?cb=20220410221353",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7011": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_theodorix_s_magma.webp",
+          "alt": "Theodorix's Magma — authentic Elden Ring in-game icon",
+          "caption": "Theodorix's Magma — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Theodorix%27s_Magma",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/86/ER_Icon_Spell_Theodorix%27s_Magma.png/revision/latest?cb=20220410221544",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7020": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_dragonice.webp",
+          "alt": "Dragonice — authentic Elden Ring in-game icon",
+          "caption": "Dragonice — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dragonice",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ec/ER_Icon_Spell_Dragonice.png/revision/latest?cb=20220410221356",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7021": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_borealis_s_mist.webp",
+          "alt": "Borealis's Mist — authentic Elden Ring in-game icon",
+          "caption": "Borealis's Mist — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Borealis%27s_Mist",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/45/ER_Icon_Spell_Borealis%27s_Mist.png/revision/latest?cb=20220410221359",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7030": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_rotten_breath.webp",
+          "alt": "Rotten Breath — authentic Elden Ring in-game icon",
+          "caption": "Rotten Breath — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rotten_Breath",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c3/ER_Icon_Spell_Rotten_Breath.png/revision/latest?cb=20220410221404",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7031": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_ekzykes_s_decay.webp",
+          "alt": "Ekzykes's Decay — authentic Elden Ring in-game icon",
+          "caption": "Ekzykes's Decay — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ekzykes%27s_Decay",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/81/ER_Icon_Spell_Ekzykes%27s_Decay.png/revision/latest?cb=20220410221409",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7040": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_glintstone_breath.webp",
+          "alt": "Glintstone Breath — authentic Elden Ring in-game icon",
+          "caption": "Glintstone Breath — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Breath",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4e/ER_Icon_Spell_Glintstone_Breath.png/revision/latest?cb=20220410221414",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7041": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_smarag_s_glintstone_breath.webp",
+          "alt": "Smarag's Glintstone Breath — authentic Elden Ring in-game icon",
+          "caption": "Smarag's Glintstone Breath — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Smarag%27s_Glintstone_Breath",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/db/ER_Icon_Spell_Smarag%27s_Glintstone_Breath.png/revision/latest?cb=20220410221419",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7050": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_placidusax_s_ruin.webp",
+          "alt": "Placidusax's Ruin — authentic Elden Ring in-game icon",
+          "caption": "Placidusax's Ruin — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Placidusax%27s_Ruin",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/dd/ER_Icon_Spell_Placidusax%27s_Ruin.png/revision/latest?cb=20220410221425",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7060": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_dragonclaw.webp",
+          "alt": "Dragonclaw — authentic Elden Ring in-game icon",
+          "caption": "Dragonclaw — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dragonclaw",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/69/ER_Icon_Spell_Dragonclaw.png/revision/latest?cb=20220410221430",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7080": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_dragonmaw.webp",
+          "alt": "Dragonmaw — authentic Elden Ring in-game icon",
+          "caption": "Dragonmaw — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dragonmaw",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/39/ER_Icon_Spell_Dragonmaw.png/revision/latest?cb=20220410221436",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7090": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_greyoll_s_roar.webp",
+          "alt": "Greyoll's Roar — authentic Elden Ring in-game icon",
+          "caption": "Greyoll's Roar — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Greyoll%27s_Roar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/47/ER_Icon_Spell_Greyoll%27s_Roar.png/revision/latest?cb=20220410221441",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7200": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_pest_threads.webp",
+          "alt": "Pest Threads — authentic Elden Ring in-game icon",
+          "caption": "Pest Threads — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Pest_Threads",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/91/ER_Icon_Spell_Pest_Threads.png/revision/latest?cb=20220410222011",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7210": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_swarm_of_flies.webp",
+          "alt": "Swarm of Flies — authentic Elden Ring in-game icon",
+          "caption": "Swarm of Flies — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Swarm_of_Flies",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/63/ER_Icon_Spell_Swarm_of_Flies.png/revision/latest?cb=20220410222022",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7220": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_poison_mist.webp",
+          "alt": "Poison Mist — authentic Elden Ring in-game icon",
+          "caption": "Poison Mist — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Poison_Mist",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/22/ER_Icon_Spell_Poison_Mist.png/revision/latest?cb=20220410222016",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7230": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_poison_armament.webp",
+          "alt": "Poison Armament — authentic Elden Ring in-game icon",
+          "caption": "Poison Armament — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Poison_Armament",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/04/ER_Icon_Spell_Poison_Armament.png/revision/latest?cb=20220410222027",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7240": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_scarlet_aeonia.webp",
+          "alt": "Scarlet Aeonia — authentic Elden Ring in-game icon",
+          "caption": "Scarlet Aeonia — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Scarlet_Aeonia",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f3/ER_Icon_Spell_Scarlet_Aeonia.png/revision/latest?cb=20220410222136",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7300": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_inescapable_frenzy.webp",
+          "alt": "Inescapable Frenzy — authentic Elden Ring in-game icon",
+          "caption": "Inescapable Frenzy — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Inescapable_Frenzy",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c3/ER_Icon_Spell_Inescapable_Frenzy.png/revision/latest?cb=20220410221446",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7310": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_the_flame_of_frenzy.webp",
+          "alt": "The Flame of Frenzy — authentic Elden Ring in-game icon",
+          "caption": "The Flame of Frenzy — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/The_Flame_of_Frenzy",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/72/ER_Icon_Spell_The_Flame_of_Frenzy.png/revision/latest?cb=20220410221452",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7311": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_unendurable_frenzy.webp",
+          "alt": "Unendurable Frenzy — authentic Elden Ring in-game icon",
+          "caption": "Unendurable Frenzy — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Unendurable_Frenzy",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e2/ER_Icon_Spell_Unendurable_Frenzy.png/revision/latest?cb=20220410221457",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7320": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_frenzied_burst.webp",
+          "alt": "Frenzied Burst — authentic Elden Ring in-game icon",
+          "caption": "Frenzied Burst — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Frenzied_Burst",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8e/ER_Icon_Spell_Frenzied_Burst.png/revision/latest?cb=20220410221502",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7330": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_howl_of_shabriri.webp",
+          "alt": "Howl of Shabriri — authentic Elden Ring in-game icon",
+          "caption": "Howl of Shabriri — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Howl_of_Shabriri",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7d/ER_Icon_Spell_Howl_of_Shabriri.png/revision/latest?cb=20220410221507",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7500": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_aspects_of_the_crucible_tail.webp",
+          "alt": "Aspects of the Crucible: Tail — authentic Elden Ring in-game icon",
+          "caption": "Aspects of the Crucible: Tail — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Aspects_of_the_Crucible:_Tail",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9d/ER_Icon_Spell_Aspects_of_the_Crucible_Tail.png/revision/latest?cb=20220410222033",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7510": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_aspects_of_the_crucible_horns.webp",
+          "alt": "Aspects of the Crucible: Horns — authentic Elden Ring in-game icon",
+          "caption": "Aspects of the Crucible: Horns — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Aspects_of_the_Crucible:_Horns",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/51/ER_Icon_Spell_Aspects_of_the_Crucible_Horns.png/revision/latest?cb=20220410222038",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7520": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_aspects_of_the_crucible_breath.webp",
+          "alt": "Aspects of the Crucible: Breath — authentic Elden Ring in-game icon",
+          "caption": "Aspects of the Crucible: Breath — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Aspects_of_the_Crucible:_Breath",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5b/ER_Icon_Spell_Aspects_of_the_Crucible_Breath.png/revision/latest?cb=20220410222043",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7530": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_black_blade.webp",
+          "alt": "Black Blade — authentic Elden Ring in-game icon",
+          "caption": "Black Blade — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Blade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8d/ER_Icon_Spell_Black_Blade.png/revision/latest?cb=20220410222131",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7900": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_fire_s_deadly_sin.webp",
+          "alt": "Fire's Deadly Sin — authentic Elden Ring in-game icon",
+          "caption": "Fire's Deadly Sin — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fire%27s_Deadly_Sin",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/66/ER_Icon_Spell_Fire%27s_Deadly_Sin.png/revision/latest?cb=20220410221207",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_7903": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_golden_lightning_fortification.webp",
+          "alt": "Golden Lightning Fortification — authentic Elden Ring in-game icon",
+          "caption": "Golden Lightning Fortification — Incantation",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Lightning_Fortification",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2a/ER_Icon_Spell_Golden_Lightning_Fortification.png/revision/latest?cb=20220410222100",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2004300": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_miriam_s_vanishing.webp",
+          "alt": "Miriam's Vanishing — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Miriam's Vanishing — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Miriam%27s_Vanishing",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1f/ER_Icon_Spell_Miriam%27s_Vanishing.png/revision/latest?cb=20240624171028",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2004310": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_glintblade_trio.webp",
+          "alt": "Glintblade Trio — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Glintblade Trio — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintblade_Trio",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/aa/ER_Icon_Spell_Glintblade_Trio.png/revision/latest?cb=20240624165934",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2004320": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_rellana_s_twin_moons.webp",
+          "alt": "Rellana's Twin Moons — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Rellana's Twin Moons — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rellana%27s_Twin_Moons",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/52/ER_Icon_Spell_Rellana%27s_Twin_Moons.png/revision/latest?cb=20240624171029",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2004500": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_glintstone_nail.webp",
+          "alt": "Glintstone Nail — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Glintstone Nail — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Nail",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ac/ER_Icon_Spell_Glintstone_Nail.png/revision/latest?cb=20240624171030",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2004510": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_glintstone_nails.webp",
+          "alt": "Glintstone Nails — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Glintstone Nails — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Nails",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d5/ER_Icon_Spell_Glintstone_Nails.png/revision/latest?cb=20240624171032",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2004700": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_blades_of_stone.webp",
+          "alt": "Blades of Stone — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Blades of Stone — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Blades_of_Stone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d8/ER_Icon_Spell_Blades_of_Stone.png/revision/latest?cb=20240624171037",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2004710": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_gravitational_missile.webp",
+          "alt": "Gravitational Missile — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Gravitational Missile — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gravitational_Missile",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7b/ER_Icon_Spell_Gravitational_Missile.png/revision/latest?cb=20240624171040",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2004900": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_mantle_of_thorns.webp",
+          "alt": "Mantle of Thorns — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Mantle of Thorns — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mantle_of_Thorns",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0c/ER_Icon_Spell_Mantle_of_Thorns.png/revision/latest?cb=20240624171042",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2004910": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_impenetrable_thorns.webp",
+          "alt": "Impenetrable Thorns — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Impenetrable Thorns — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Impenetrable_Thorns",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/35/ER_Icon_Spell_Impenetrable_Thorns.png/revision/latest?cb=20240624171042",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2005000": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_rings_of_spectral_light.webp",
+          "alt": "Rings of Spectral Light — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Rings of Spectral Light — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rings_of_Spectral_Light",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f5/ER_Icon_Spell_Rings_of_Spectral_Light.png/revision/latest?cb=20240624171043",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006200": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_vortex_of_putrescence.webp",
+          "alt": "Vortex of Putrescence — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Vortex of Putrescence — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Vortex_of_Putrescence",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b0/ER_Icon_Spell_Vortex_of_Putrescence.png/revision/latest?cb=20240730144704",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006210": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_mass_of_putrescence.webp",
+          "alt": "Mass of Putrescence — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Mass of Putrescence — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mass_of_Putrescence",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/73/ER_Icon_Spell_Mass_of_Putrescence.png/revision/latest?cb=20240624170522",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006300": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_furious_blade_of_ansbach.webp",
+          "alt": "Furious Blade of Ansbach — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Furious Blade of Ansbach — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Furious_Blade_of_Ansbach",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/59/ER_Icon_Spell_Furious_Blade_of_Ansbach.png/revision/latest?cb=20240624170524",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006400": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_heal_from_afar.webp",
+          "alt": "Heal from Afar — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Heal from Afar — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Heal_from_Afar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/60/ER_Icon_Spell_Heal_from_Afar.png/revision/latest?cb=20240624170526",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006650": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_aspects_of_the_crucible_thorns.webp",
+          "alt": "Aspects of the Crucible: Thorns — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Aspects of the Crucible: Thorns — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Aspects_of_the_Crucible:_Thorns",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/41/ER_Icon_Spell_Aspects_of_the_Crucible_Thorns.png/revision/latest?cb=20240624170527",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006660": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_aspects_of_the_crucible_bloom.webp",
+          "alt": "Aspects of the Crucible: Bloom — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Aspects of the Crucible: Bloom — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Aspects_of_the_Crucible:_Bloom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/67/ER_Icon_Spell_Aspects_of_the_Crucible_Bloom.png/revision/latest?cb=20240624170528",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006670": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_minor_erdtree.webp",
+          "alt": "Minor Erdtree — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Minor Erdtree — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Minor_Erdtrees",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3d/ER_Icon_Spell_Minor_Erdtree.png/revision/latest?cb=20240624170531",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006680": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_land_of_shadow.webp",
+          "alt": "Land of Shadow — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Land of Shadow — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Realm_of_Shadow",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/59/ER_Icon_Spell_Land_of_Shadow.png/revision/latest?cb=20240624170532",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006690": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_wrath_from_afar.webp",
+          "alt": "Wrath from Afar — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Wrath from Afar — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Wrath_from_Afar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/12/ER_Icon_Spell_Wrath_from_Afar.png/revision/latest?cb=20240624170533",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006700": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_light_of_miquella.webp",
+          "alt": "Light of Miquella — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Light of Miquella — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Light_of_Miquella",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/da/ER_Icon_Spell_Light_of_Miquella.png/revision/latest?cb=20240624170534",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006710": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_multilayered_ring_of_light.webp",
+          "alt": "Multilayered Ring of Light — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Multilayered Ring of Light — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Multilayered_Ring_of_Light",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/dc/ER_Icon_Spell_Multilayered_Ring_of_Light.png/revision/latest?cb=20240624170535",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006800": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_roar_of_rugalea.webp",
+          "alt": "Roar of Rugalea — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Roar of Rugalea — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Roar_of_Rugalea",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/01/ER_Icon_Spell_Roar_of_Rugalea.png/revision/latest?cb=20240624170536",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006900": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_knight_s_lightning_spear.webp",
+          "alt": "Knight's Lightning Spear — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Knight's Lightning Spear — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Knight%27s_Lightning_Spear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/68/ER_Icon_Spell_Knight%27s_Lightning_Spear.png/revision/latest?cb=20240624170537",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006910": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_dragonbolt_of_florissax.webp",
+          "alt": "Dragonbolt of Florissax — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Dragonbolt of Florissax — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dragonbolt_of_Florissax",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/95/ER_Icon_Spell_Dragonbolt_of_Florissax.png/revision/latest?cb=20240624170538",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2006920": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_electrocharge.webp",
+          "alt": "Electrocharge — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Electrocharge — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Electrocharge",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c4/ER_Icon_Spell_Electrocharge.png/revision/latest?cb=20240624170539",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007000": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_bayle_s_tyranny.webp",
+          "alt": "Bayle's Tyranny — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Bayle's Tyranny — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bayle%27s_Tyranny",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/08/ER_Icon_Spell_Bayle%27s_Tyranny.png/revision/latest?cb=20240624170540",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007010": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_bayle_s_flame_lightning.webp",
+          "alt": "Bayle's Flame Lightning — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Bayle's Flame Lightning — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bayle%27s_Flame_Lightning",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bc/ER_Icon_Spell_Bayle%27s_Flame_Lightning.png/revision/latest?cb=20240624170541",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007020": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_ghostflame_breath.webp",
+          "alt": "Ghostflame Breath — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Ghostflame Breath — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ghostflame_Breath",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/57/ER_Icon_Spell_Ghostflame_Breath.png/revision/latest?cb=20240624170542",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007200": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_rotten_butterflies.webp",
+          "alt": "Rotten Butterflies — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Rotten Butterflies — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rotten_Butterflies",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3a/ER_Icon_Spell_Rotten_Butterflies.png/revision/latest?cb=20240804191859",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007210": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_pest_thread_spears.webp",
+          "alt": "Pest-Thread Spears — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Pest-Thread Spears — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Pest-Thread_Spears",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/72/ER_Icon_Spell_Pest-Thread_Spears.png/revision/latest?cb=20240804191856",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007300": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_midra_s_flame_of_frenzy.webp",
+          "alt": "Midra's Flame of Frenzy — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Midra's Flame of Frenzy — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Midra%27s_Flame_of_Frenzy",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2f/ER_Icon_Spell_Midra%27s_Flame_of_Frenzy.png/revision/latest?cb=20240804191854",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007410": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_fleeting_microcosm.webp",
+          "alt": "Fleeting Microcosm — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Fleeting Microcosm — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fleeting_Microcosm",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f6/ER_Icon_Spell_Fleeting_Microcosm.png/revision/latest?cb=20240624170523",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007420": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_cherishing_fingers.webp",
+          "alt": "Cherishing Fingers — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Cherishing Fingers — Sorcery",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cherishing_Fingers",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e8/ER_Icon_Spell_Cherishing_Fingers.png/revision/latest?cb=20240624170524",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007600": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_watchful_spirit.webp",
+          "alt": "Watchful Spirit — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Watchful Spirit — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Watchful_Spirit",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d6/ER_Icon_Spell_Watchful_Spirit.png/revision/latest?cb=20240804191906",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007700": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_golden_arcs.webp",
+          "alt": "Golden Arcs — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Golden Arcs — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Arcs",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7d/ER_Icon_Spell_Golden_Arcs.png/revision/latest?cb=20240804191853",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007710": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_giant_golden_arc.webp",
+          "alt": "Giant Golden Arc — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Giant Golden Arc — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Giant_Golden_Arc",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2a/ER_Icon_Spell_Giant_Golden_Arc.png/revision/latest?cb=20240804191851",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007720": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_spira.webp",
+          "alt": "Spira — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Spira — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Spira",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/28/ER_Icon_Spell_Spira.png/revision/latest?cb=20240804191900",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007730": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_divine_beast_tornado.webp",
+          "alt": "Divine Beast Tornado — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Divine Beast Tornado — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Divine_Beast_Tornado",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/40/ER_Icon_Spell_Divine_Beast_Tornado.png/revision/latest?cb=20240624165925",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007740": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_divine_bird_feathers.webp",
+          "alt": "Divine Bird Feathers — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Divine Bird Feathers — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Divine_Bird_Feathers",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8b/ER_Icon_Spell_Divine_Bird_Feathers.png/revision/latest?cb=20240624165928",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007800": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_fire_serpent.webp",
+          "alt": "Fire Serpent — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Fire Serpent — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fire_Serpent",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/91/ER_Icon_Spell_Fire_Serpent.png/revision/latest?cb=20240624165929",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007810": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_rain_of_fire.webp",
+          "alt": "Rain of Fire — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Rain of Fire — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rain_of_Fire",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/40/ER_Icon_Spell_Rain_of_Fire.png/revision/latest?cb=20240624165930",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2007820": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/spell_messmer_s_orb.webp",
+          "alt": "Messmer's Orb — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Messmer's Orb — Incantation",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Messmer%27s_Orb",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/de/ER_Icon_Spell_Messmer%27s_Orb.png/revision/latest?cb=20240624165933",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    }
+  }
+}

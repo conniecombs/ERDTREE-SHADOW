@@ -1,0 +1,2008 @@
+{
+  "meta": {
+    "title": "Elden Ring & Shadow of the Erdtree — Info, Notes, Paintings & Maps",
+    "policy": "Authentic in-game item icons only (Elden Ring & Shadow of the Erdtree). Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "goods_8127": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/letter_volcano_manor.webp",
+          "alt": "Letter from Volcano Manor (Old Knight Istvan) — Elden Ring in-game item icon",
+          "caption": "Letter from Volcano Manor — Old Knight Istvan (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Letter_from_Volcano_Manor_(Old_Knight_Istvan)",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3d/ER_Icon_Key_Item_3055.png/revision/latest?cb=20220411011046",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8132": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/letter_volcano_manor.webp",
+          "alt": "Letter from Volcano Manor (Rileigh the Idle) — Elden Ring in-game item icon",
+          "caption": "Letter from Volcano Manor — Rileigh the Idle (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Letter_from_Volcano_Manor_(Rileigh_the_Idle)",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3d/ER_Icon_Key_Item_3055.png/revision/latest?cb=20220411011046",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8133": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/letter_red_letter.webp",
+          "alt": "Red Letter — Elden Ring in-game item icon",
+          "caption": "Red Letter (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Red_Letter",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/66/ER_Icon_Key_Item_3061.png/revision/latest?cb=20220411011114",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8167": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/letter_to_bernahl.webp",
+          "alt": "Letter to Patches — Elden Ring in-game item icon",
+          "caption": "Letter to Patches (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Letter_to_Patches",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/55/ER_Icon_Key_Item_3107.png/revision/latest?cb=20220411011609",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8173": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/letter_to_bernahl.webp",
+          "alt": "Letter to Bernahl — Elden Ring in-game item icon",
+          "caption": "Letter to Bernahl (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Letter_to_Bernahl",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6b/ER_Icon_Key_Item_3101.png/revision/latest?cb=20220411011541",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8190": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_3280.webp",
+          "alt": "Knifeprint Clue — Elden Ring in-game item icon",
+          "caption": "Knifeprint Clue (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Knifeprint_Clue",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7c/ER_Icon_Map_3280.png/revision/latest?cb=20220411005205",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8198": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_meeting_place.webp",
+          "alt": "Meeting Place Map — Elden Ring in-game item icon",
+          "caption": "Meeting Place Map (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Meeting_Place_Map",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/30/ER_Icon_Map_Meeting_Place.png/revision/latest?cb=20220411005203",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8200": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_painting_homing_instinct.webp",
+          "alt": "\"Homing Instinct\" Painting — Elden Ring in-game item icon",
+          "caption": "\"Homing Instinct\" Painting (Painting)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/%22Homing_Instinct%22_Painting",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d5/ER_Icon_Info_Painting_Homing_Instinct.png/revision/latest?cb=20220411014244",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8201": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_painting_resurrection.webp",
+          "alt": "\"Resurrection\" Painting — Elden Ring in-game item icon",
+          "caption": "\"Resurrection\" Painting (Painting)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/%22Resurrection%22_Painting",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/90/ER_Icon_Info_Painting_Resurrection.png/revision/latest?cb=20220411014249",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8202": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_painting_champions_song.webp",
+          "alt": "\"Champion's Song\" Painting — Elden Ring in-game item icon",
+          "caption": "\"Champion's Song\" Painting (Painting)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/%22Champion%27s_Song%22_Painting",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d6/ER_Icon_Info_Painting_Champion%27s_Song.png/revision/latest?cb=20220411014256",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8203": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_painting_sorcerer.webp",
+          "alt": "\"Sorcerer\" Painting — Elden Ring in-game item icon",
+          "caption": "\"Sorcerer\" Painting (Painting)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/%22Sorcerer%22_Painting",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/64/ER_Icon_Info_Painting_Sorcerer.png/revision/latest?cb=20220411014301",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8204": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_painting_prophecy.webp",
+          "alt": "\"Prophecy\" Painting — Elden Ring in-game item icon",
+          "caption": "\"Prophecy\" Painting (Painting)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/%22Prophecy%22_Painting",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c3/ER_Icon_Info_Painting_Prophecy.png/revision/latest?cb=20220411014306",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8205": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_painting_flightless_bird.webp",
+          "alt": "\"Flightless Bird\" Painting — Elden Ring in-game item icon",
+          "caption": "\"Flightless Bird\" Painting (Painting)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/%22Flightless_Bird%22_Painting",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d8/ER_Icon_Info_Painting_Flightless_Bird.png/revision/latest?cb=20220411014309",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8206": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_painting_redmane.webp",
+          "alt": "\"Redmane\" Painting — Elden Ring in-game item icon",
+          "caption": "\"Redmane\" Painting (Painting)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/%22Redmane%22_Painting",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/23/ER_Icon_Info_Painting_Redmane.png/revision/latest?cb=20220411014312",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8221": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_zorayass_rogiers_letter.webp",
+          "alt": "Zorayas's Letter — Elden Ring in-game item icon",
+          "caption": "Zorayas's Letter (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Zorayas%27s_Letter",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/57/ER_Info_Zorayas%27s_%26_Rogier%27s_Letter.png/revision/latest?cb=20230812000536",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8223": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_zorayass_rogiers_letter.webp",
+          "alt": "Rogier's Letter — Elden Ring in-game item icon",
+          "caption": "Rogier's Letter (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rogier%27s_Letter",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/57/ER_Info_Zorayas%27s_%26_Rogier%27s_Letter.png/revision/latest?cb=20230812000536",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8224": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_faded.webp",
+          "alt": "Note: The Preceptor's Secret — Elden Ring in-game item icon",
+          "caption": "Note: The Preceptor's Secret (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_The_Preceptor%27s_Secret",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/20/ER_Icon_Info_feather_faded.png/revision/latest?cb=20220411014211",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8225": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/weathered_map.webp",
+          "alt": "Weathered Map — Elden Ring in-game item icon",
+          "caption": "Weathered Map (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Weathered_Map",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/70/ER_weathered_map.png/revision/latest?cb=20230512193300",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8600": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_limgrave_west.webp",
+          "alt": "Map: Limgrave, West — Elden Ring in-game item icon",
+          "caption": "Map: Limgrave, West (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/09/ER_Icon_Map_%28Limgrave%2C_West%29.png/revision/latest?cb=20220411001554",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8601": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_weeping_peninsula.webp",
+          "alt": "Map: Weeping Peninsula — Elden Ring in-game item icon",
+          "caption": "Map: Weeping Peninsula (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/da/ER_Icon_Map_%28Weeping_Peninsula%29.png/revision/latest?cb=20220411001559",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8602": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_limgrave_east.webp",
+          "alt": "Map: Limgrave, East — Elden Ring in-game item icon",
+          "caption": "Map: Limgrave, East (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/06/ER_Icon_Map_%28Limgrave%2C_East%29.png/revision/latest?cb=20220411001604",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8603": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_liurnia_east.webp",
+          "alt": "Map: Liurnia, East — Elden Ring in-game item icon",
+          "caption": "Map: Liurnia, East (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c2/ER_Icon_Map_%28Liurnia%2C_East%29.png/revision/latest?cb=20220411001618",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8604": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_liurnia_north.webp",
+          "alt": "Map: Liurnia, North — Elden Ring in-game item icon",
+          "caption": "Map: Liurnia, North (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/da/ER_Icon_Map_%28Liurnia%2C_North%29.png/revision/latest?cb=20220411001614",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8605": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_liurnia_west.webp",
+          "alt": "Map: Liurnia, West — Elden Ring in-game item icon",
+          "caption": "Map: Liurnia, West (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8d/ER_Icon_Map_%28Liurnia%2C_West%29.png/revision/latest?cb=20220411001609",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8606": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_altus_plateau.webp",
+          "alt": "Map: Altus Plateau — Elden Ring in-game item icon",
+          "caption": "Map: Altus Plateau (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/38/ER_Icon_Map_%28Altus_Plateau%29.png/revision/latest?cb=20220411001623",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8607": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_leyndell_royal_capital.webp",
+          "alt": "Map: Leyndell, Royal Capital — Elden Ring in-game item icon",
+          "caption": "Map: Leyndell, Royal Capital (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/13/ER_Icon_Map_%28Leyndell%2C_Royal_Capital%29.png/revision/latest?cb=20220411001626",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8608": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_mt_gelmir.webp",
+          "alt": "Map: Mt. Gelmir — Elden Ring in-game item icon",
+          "caption": "Map: Mt. Gelmir (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/43/ER_Icon_Map_%28Mt._Gelmir%29.png/revision/latest?cb=20220411001621",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8609": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_caelid.webp",
+          "alt": "Map: Caelid — Elden Ring in-game item icon",
+          "caption": "Map: Caelid (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7a/ER_Icon_Map_%28Caelid%29.png/revision/latest?cb=20220411001631",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8610": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_dragonbarrow.webp",
+          "alt": "Map: Dragonbarrow — Elden Ring in-game item icon",
+          "caption": "Map: Dragonbarrow (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/89/ER_Icon_Map_%28Dragonbarrow%29.png/revision/latest?cb=20220411001629",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8611": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_mountaintops_of_the_giants_west.webp",
+          "alt": "Map: Mountaintops of the Giants, West — Elden Ring in-game item icon",
+          "caption": "Map: Mountaintops of the Giants, West (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/24/ER_Icon_Map_%28Mountaintops_of_the_Giants%2C_West%29.png/revision/latest?cb=20220411001642",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8612": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_mountaintops_of_the_giants_east.webp",
+          "alt": "Map: Mountaintops of the Giants, East — Elden Ring in-game item icon",
+          "caption": "Map: Mountaintops of the Giants, East (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/40/ER_Icon_Map_%28Mountaintops_of_the_Giants%2C_East%29.png/revision/latest?cb=20220411001711",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8613": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_ainsel_river.webp",
+          "alt": "Map: Ainsel River — Elden Ring in-game item icon",
+          "caption": "Map: Ainsel River (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/71/ER_Icon_Map_%28Ainsel_River%29.png/revision/latest?cb=20220411001652",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8614": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_lake_of_rot.webp",
+          "alt": "Map: Lake of Rot — Elden Ring in-game item icon",
+          "caption": "Map: Lake of Rot (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e8/ER_Icon_Map_%28Lake_of_Rot%29.png/revision/latest?cb=20220411001647",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8615": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_siofra_river.webp",
+          "alt": "Map: Siofra River — Elden Ring in-game item icon",
+          "caption": "Map: Siofra River (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/02/ER_Icon_Map_%28Siofra_River%29.png/revision/latest?cb=20220411001658",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8616": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_mohgwyn_palace.webp",
+          "alt": "Map: Mohgwyn Palace — Elden Ring in-game item icon",
+          "caption": "Map: Mohgwyn Palace (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/17/ER_Icon_Map_%28Mohgwyn_Palace%29.png/revision/latest?cb=20220411001703",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8617": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_deeproot_depths.webp",
+          "alt": "Map: Deeproot Depths — Elden Ring in-game item icon",
+          "caption": "Map: Deeproot Depths (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/be/ER_Icon_Map_%28Deeproot_Depths%29.png/revision/latest?cb=20220411001705",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8618": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_consecrated_snowfield.webp",
+          "alt": "Map: Consecrated Snowfield — Elden Ring in-game item icon",
+          "caption": "Map: Consecrated Snowfield (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9b/ER_Icon_Map_%28Consecrated_Snowfield%29.png/revision/latest?cb=20220411001637",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8660": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_mirage_riddle.webp",
+          "alt": "Mirage Riddle — Elden Ring in-game item icon",
+          "caption": "Mirage Riddle (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mirage_Riddle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/99/ER_Info_Mirage_Riddle.png/revision/latest?cb=20230812001141",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8700": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_tricolor.webp",
+          "alt": "Note: Hidden Cave — Elden Ring in-game item icon",
+          "caption": "Note: Hidden Cave (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Hidden_Cave",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2f/ER_Icon_Info_feather_tricolor.png/revision/latest?cb=20220411014238",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8701": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_gray.webp",
+          "alt": "Note: Imp Shades — Elden Ring in-game item icon",
+          "caption": "Note: Imp Shades (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Imp_Shades",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f0/ER_Icon_Info_feather_gray.png/revision/latest?cb=20220411014206",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8702": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_teal.webp",
+          "alt": "Note: Flask of Wondrous Physick — Elden Ring in-game item icon",
+          "caption": "Note: Flask of Wondrous Physick (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Flask_of_Wondrous_Physick",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e4/ER_Icon_Info_feather_teal.png/revision/latest?cb=20220411014155",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8703": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_gray.webp",
+          "alt": "Note: Stonedigger Trolls — Elden Ring in-game item icon",
+          "caption": "Note: Stonedigger Trolls (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Stonedigger_Trolls",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f0/ER_Icon_Info_feather_gray.png/revision/latest?cb=20220411014206",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8704": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_tricolor.webp",
+          "alt": "Note: Wandering Mausoleum — Elden Ring in-game item icon",
+          "caption": "Note: Wandering Mausoleum (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Wandering_Mausoleum",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2f/ER_Icon_Info_feather_tricolor.png/revision/latest?cb=20220411014238",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8705": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_gray.webp",
+          "alt": "Note: Unseen Assassins — Elden Ring in-game item icon",
+          "caption": "Note: Unseen Assassins (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Unseen_Assassins",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f0/ER_Icon_Info_feather_gray.png/revision/latest?cb=20220411014206",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8707": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_gray.webp",
+          "alt": "Note: Flame Chariots — Elden Ring in-game item icon",
+          "caption": "Note: Flame Chariots (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Flame_Chariots",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f0/ER_Icon_Info_feather_gray.png/revision/latest?cb=20220411014206",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8708": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_gray.webp",
+          "alt": "Note: Demi-human Mobs — Elden Ring in-game item icon",
+          "caption": "Note: Demi-human Mobs (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Demi-human_Mobs",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f0/ER_Icon_Info_feather_gray.png/revision/latest?cb=20220411014206",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8709": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_gray.webp",
+          "alt": "Note: Land Squirts — Elden Ring in-game item icon",
+          "caption": "Note: Land Squirts (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Land_Squirts",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f0/ER_Icon_Info_feather_gray.png/revision/latest?cb=20220411014206",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8710": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_black.webp",
+          "alt": "Note: Gravity's Advantage — Elden Ring in-game item icon",
+          "caption": "Note: Gravity's Advantage (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Gravity%27s_Advantage",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1a/ER_Icon_Info_feather_black.png/revision/latest?cb=20220411014201",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8711": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_white.webp",
+          "alt": "Note: Revenants — Elden Ring in-game item icon",
+          "caption": "Note: Revenants (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Revenants",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1f/ER_Icon_Info_feather_white.png/revision/latest?cb=20220411014158",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8712": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_teal.webp",
+          "alt": "Note: Waypoint Ruins — Elden Ring in-game item icon",
+          "caption": "Note: Waypoint Ruins (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Waypoint_Ruins",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e4/ER_Icon_Info_feather_teal.png/revision/latest?cb=20220411014155",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8713": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_tricolor.webp",
+          "alt": "Note: Gateway — Elden Ring in-game item icon",
+          "caption": "Note: Gateway (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Gateway",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2f/ER_Icon_Info_feather_tricolor.png/revision/latest?cb=20220411014238",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8714": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_white.webp",
+          "alt": "Note: Miquella's Needle — Elden Ring in-game item icon",
+          "caption": "Note: Miquella's Needle (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Miquella%27s_Needle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1f/ER_Icon_Info_feather_white.png/revision/latest?cb=20220411014158",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8715": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_white.webp",
+          "alt": "Note: Frenzied Flame Village — Elden Ring in-game item icon",
+          "caption": "Note: Frenzied Flame Village (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Frenzied_Flame_Village",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1f/ER_Icon_Info_feather_white.png/revision/latest?cb=20220411014158",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8716": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_tricolor.webp",
+          "alt": "Note: The Lord of Frenzied Flame — Elden Ring in-game item icon",
+          "caption": "Note: The Lord of Frenzied Flame (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_The_Lord_of_Frenzied_Flame",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2f/ER_Icon_Info_feather_tricolor.png/revision/latest?cb=20220411014238",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8717": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_feather_yellow.webp",
+          "alt": "Note: Below the Capital — Elden Ring in-game item icon",
+          "caption": "Note: Below the Capital (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Below_the_Capital",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/ce/ER_Icon_Info_feather_yellow.png/revision/latest?cb=20220411014222",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8978": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_sellias_secret.webp",
+          "alt": "Sellia's Secret — Elden Ring in-game item icon",
+          "caption": "Sellia's Secret (Note & Missive)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sellia%27s_Secret",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7b/ER_Info_Sellia%27s_Secret.png/revision/latest?cb=20230812000642",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9100": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_sites_of_grace.webp",
+          "alt": "About Sites of Grace — Elden Ring in-game item icon",
+          "caption": "About Sites of Grace (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Sites_of_Grace",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/73/ER_Icon_Info_About_Sites_of_Grace.png/revision/latest?cb=20220411014807",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9101": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_sorceries_and_incantations.webp",
+          "alt": "About Sorceries and Incantations — Elden Ring in-game item icon",
+          "caption": "About Sorceries and Incantations (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Sorceries_and_Incantations",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/36/ER_Icon_Info_About_Sorceries_and_Incantations.png/revision/latest?cb=20220411014813",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9102": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_bows.webp",
+          "alt": "About Bows — Elden Ring in-game item icon",
+          "caption": "About Bows (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Bows",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cc/ER_Icon_Info_About_Bows.png/revision/latest?cb=20220411014823",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9103": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_crouching.webp",
+          "alt": "About Crouching — Elden Ring in-game item icon",
+          "caption": "About Crouching (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Crouching",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f3/ER_Icon_Info_About_Crouching.png/revision/latest?cb=20220411014828",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9104": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_stance_breaking.webp",
+          "alt": "About Stance-Breaking — Elden Ring in-game item icon",
+          "caption": "About Stance-Breaking (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Stance-Breaking",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9a/ER_Icon_Info_About_Stance-Breaking.png/revision/latest?cb=20220411014834",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9105": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_stakes_of_marika.webp",
+          "alt": "About Stakes of Marika — Elden Ring in-game item icon",
+          "caption": "About Stakes of Marika (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Stakes_of_Marika",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1d/ER_Icon_Info_About_Stakes_of_Marika.png/revision/latest?cb=20220411014844",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9106": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_guard_counters.webp",
+          "alt": "About Guard Counters — Elden Ring in-game item icon",
+          "caption": "About Guard Counters (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Guard_Counters",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/34/ER_Icon_Info_About_Guard_Counters.png/revision/latest?cb=20220411014839",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9107": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_the_map.webp",
+          "alt": "About the Map — Elden Ring in-game item icon",
+          "caption": "About the Map (Map)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_the_Map",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f0/ER_Icon_Info_About_the_Map.png/revision/latest?cb=20220411014847",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9108": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_guidance_of_grace.webp",
+          "alt": "About Guidance of Grace — Elden Ring in-game item icon",
+          "caption": "About Guidance of Grace (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Guidance_of_Grace",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ec/ER_Icon_Info_About_Guidance_of_Grace.png/revision/latest?cb=20220411014853",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9109": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_horseback_riding.webp",
+          "alt": "About Horseback Riding — Elden Ring in-game item icon",
+          "caption": "About Horseback Riding (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Horseback_Riding",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/28/ER_Icon_Info_About_Horseback_Riding.png/revision/latest?cb=20220411014858",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9110": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_death.webp",
+          "alt": "About Death — Elden Ring in-game item icon",
+          "caption": "About Death (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Death",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/89/ER_Icon_Info_About_Death.png/revision/latest?cb=20230814040011",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9111": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_summoning_spirits.webp",
+          "alt": "About Summoning Spirits — Elden Ring in-game item icon",
+          "caption": "About Summoning Spirits (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Summoning_Spirits",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f7/ER_Icon_Info_About_Summoning_Spirits.png/revision/latest?cb=20220411014959",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9112": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_guarding.webp",
+          "alt": "About Guarding — Elden Ring in-game item icon",
+          "caption": "About Guarding (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Guarding",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/17/ER_Icon_Info_About_Guarding.png/revision/latest?cb=20220411014818",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9113": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_item_crafting.webp",
+          "alt": "About Item Crafting — Elden Ring in-game item icon",
+          "caption": "About Item Crafting (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Item_Crafting",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a9/ER_Icon_Info_About_Item_Crafting.png/revision/latest?cb=20220411015003",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9115": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_flask_of_wondrous_physick.webp",
+          "alt": "About Flask of Wondrous Physick — Elden Ring in-game item icon",
+          "caption": "About Flask of Wondrous Physick (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Flask_of_Wondrous_Physick",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2b/ER_Icon_Info_About_Flask_of_Wondrous_Physick.png/revision/latest?cb=20220411015006",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9116": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_adding_skills.webp",
+          "alt": "About Adding Skills — Elden Ring in-game item icon",
+          "caption": "About Adding Skills (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Adding_Skills",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9e/ER_Icon_Info_About_Adding_Skills.png/revision/latest?cb=20220411015057",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9117": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_birdseye_telescopes.webp",
+          "alt": "About Birdseye Telescopes — Elden Ring in-game item icon",
+          "caption": "About Birdseye Telescopes (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Birdseye_Telescopes",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9a/ER_Icon_Info_About_Birdseye_Telescopes.png/revision/latest?cb=20220411015059",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9118": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_spiritspring_jumping.webp",
+          "alt": "About Spiritspring Jumping — Elden Ring in-game item icon",
+          "caption": "About Spiritspring Jumping (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Spiritspring_Jumping",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ee/ER_Icon_Info_About_Spiritspring_Jumping.png/revision/latest?cb=20220411015102",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9119": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_vanquishing_enemy_groups.webp",
+          "alt": "About Vanquishing Enemy Groups — Elden Ring in-game item icon",
+          "caption": "About Vanquishing Enemy Groups (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Vanquishing_Enemy_Groups",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/76/ER_Icon_Info_About_Vanquishing_Enemy_Groups.png/revision/latest?cb=20220411015108",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9120": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_teardrop_scarabs.webp",
+          "alt": "About Teardrop Scarabs — Elden Ring in-game item icon",
+          "caption": "About Teardrop Scarabs (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Teardrop_Scarabs",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/63/ER_Icon_Info_About_Teardrop_Scarabs.png/revision/latest?cb=20220411015113",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9121": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_summoning_other_players.webp",
+          "alt": "About Summoning Other Players — Elden Ring in-game item icon",
+          "caption": "About Summoning Other Players (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Summoning_Other_Players",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5b/ER_Icon_Info_About_Summoning_Other_Players.png/revision/latest?cb=20220411015118",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9122": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_cooperative_multiplayer.webp",
+          "alt": "About Cooperative Multiplayer — Elden Ring in-game item icon",
+          "caption": "About Cooperative Multiplayer (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Cooperative_Multiplayer",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/de/ER_Icon_Info_About_Cooperative_Multiplayer.png/revision/latest?cb=20220411015123",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9123": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_competitive_multiplayer.webp",
+          "alt": "About Competitive Multiplayer — Elden Ring in-game item icon",
+          "caption": "About Competitive Multiplayer (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Competitive_Multiplayer",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/88/ER_Icon_Info_About_Competitive_Multiplayer.png/revision/latest?cb=20220411015129",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9124": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_invasion_multiplayer.webp",
+          "alt": "About Invasion Multiplayer — Elden Ring in-game item icon",
+          "caption": "About Invasion Multiplayer (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Invasion_Multiplayer",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c2/ER_Icon_Info_About_Invasion_Multiplayer.png/revision/latest?cb=20220411015134",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9125": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_hunter_multiplayer.webp",
+          "alt": "About Hunter Multiplayer — Elden Ring in-game item icon",
+          "caption": "About Hunter Multiplayer (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Hunter_Multiplayer",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/83/ER_Icon_Info_About_Hunter_Multiplayer.png/revision/latest?cb=20220411015139",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9126": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_summoning_pools.webp",
+          "alt": "About Summoning Pools — Elden Ring in-game item icon",
+          "caption": "About Summoning Pools (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Summoning_Pools",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/35/ER_Icon_Info_About_Summoning_Pools.png/revision/latest?cb=20220411015144",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9127": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_monument_icon.webp",
+          "alt": "About Monument Icon — Elden Ring in-game item icon",
+          "caption": "About Monument Icon (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Monument_Icon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/70/ER_Icon_Info_About_Monument_Icon.png/revision/latest?cb=20220411015147",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9128": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_requesting_help_from_hunters.webp",
+          "alt": "About Requesting Help from Hunters — Elden Ring in-game item icon",
+          "caption": "About Requesting Help from Hunters (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Requesting_Help_from_Hunters",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1e/ER_Icon_Info_About_Requesting_Help_from_Hunters.png/revision/latest?cb=20220411015153",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9129": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_skills.webp",
+          "alt": "About Skills — Elden Ring in-game item icon",
+          "caption": "About Skills (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Skills",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/55/ER_Icon_Info_About_Skills.png/revision/latest?cb=20220411015158",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9130": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_fast_travel_to_sites_of_grace.webp",
+          "alt": "About Fast Travel to Sites of Grace — Elden Ring in-game item icon",
+          "caption": "About Fast Travel to Sites of Grace (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Fast_Travel_to_Sites_of_Grace",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2b/ER_Icon_Info_About_Fast_Travel_to_Sites_of_Grace.png/revision/latest?cb=20220411015201",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9131": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_strengthening_armaments.webp",
+          "alt": "About Strengthening Armaments — Elden Ring in-game item icon",
+          "caption": "About Strengthening Armaments (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Strengthening_Armaments",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6c/ER_Icon_Info_About_Strengthening_Armaments.png/revision/latest?cb=20220411015204",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9132": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_roundtable_hold.webp",
+          "alt": "About Roundtable Hold — Elden Ring in-game item icon",
+          "caption": "About Roundtable Hold (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Roundtable_Hold",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2f/ER_Icon_Info_About_Roundtable_Hold.png/revision/latest?cb=20220411015206",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9134": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_materials.webp",
+          "alt": "About Materials — Elden Ring in-game item icon",
+          "caption": "About Materials (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Materials",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/18/ER_Icon_Info_About_Materials.png/revision/latest?cb=20220411015215",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9135": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_containers.webp",
+          "alt": "About Containers — Elden Ring in-game item icon",
+          "caption": "About Containers (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Containers",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/66/ER_Icon_Info_About_Containers.png/revision/latest?cb=20220411015218",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9136": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_adding_affinities.webp",
+          "alt": "About Adding Affinities — Elden Ring in-game item icon",
+          "caption": "About Adding Affinities (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Adding_Affinities",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4d/ER_Icon_Info_About_Adding_Affinities.png/revision/latest?cb=20220411015221",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9137": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_pouches.webp",
+          "alt": "About Pouches — Elden Ring in-game item icon",
+          "caption": "About Pouches (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Pouches",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4b/ER_Icon_Info_About_Pouches.png/revision/latest?cb=20220411015224",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9138": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_dodging.webp",
+          "alt": "About Dodging — Elden Ring in-game item icon",
+          "caption": "About Dodging (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Dodging",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/94/ER_Icon_Info_About_Dodging.png/revision/latest?cb=20220411015227",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9140": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_wielding_armaments.webp",
+          "alt": "About Wielding Armaments — Elden Ring in-game item icon",
+          "caption": "About Wielding Armaments (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Wielding_Armaments",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7c/ER_Icon_Info_About_Wielding_Armaments.png/revision/latest?cb=20220411015233",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9141": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_great_runes.webp",
+          "alt": "About Great Runes — Elden Ring in-game item icon",
+          "caption": "About Great Runes (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Great_Runes",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1b/ER_Icon_Info_About_Great_Runes.png/revision/latest?cb=20220411015230",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9142": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_the_cave_of_knowledge.webp",
+          "alt": "About the Cave of Knowledge — Elden Ring in-game item icon",
+          "caption": "About the Cave of Knowledge (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_the_Cave_of_Knowledge",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8f/ER_Icon_Info_About_the_Cave_of_Knowledge.png/revision/latest?cb=20230814040047",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9150": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_duels.webp",
+          "alt": "About Duels — Elden Ring in-game item icon",
+          "caption": "About Duels (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Duels",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d4/ER_Icon_Info_About_Duels.png/revision/latest?cb=20230814040024",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9151": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_united_combat_and_combat_ordeals.webp",
+          "alt": "About United Combat and Combat Ordeals — Elden Ring in-game item icon",
+          "caption": "About United Combat and Combat Ordeals (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_United_Combat_and_Combat_Ordeals",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2d/ER_Icon_Info_About_United_Combat_and_Combat_Ordeals.png/revision/latest?cb=20230814040057",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9152": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_combat_with_spirit_ashes.webp",
+          "alt": "About Combat with Spirit Ashes — Elden Ring in-game item icon",
+          "caption": "About Combat with Spirit Ashes (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Combat_with_Spirit_Ashes",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/43/ER_Icon_Info_About_Combat_with_Spirit_Ashes.png/revision/latest?cb=20230814035926",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_9153": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_marikas_effigy_at_the_roundtable.webp",
+          "alt": "About Marika's Effigy at the Roundtable — Elden Ring in-game item icon",
+          "caption": "About Marika's Effigy at the Roundtable (Tutorial & Info)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_Marika%27s_Effigy_at_the_Roundtable",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1d/ER_Icon_Info_About_Marika%27s_Effigy_at_the_Roundtable.png/revision/latest?cb=20230814040036",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008007": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_cross_map.webp",
+          "alt": "Cross Map — Shadow of the Erdtree in-game item icon",
+          "caption": "Cross Map (Map)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cross_Map",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b8/ER_Icon_Info_Cross_Map.png/revision/latest?cb=20240804192531",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008012": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_new_cross_map.webp",
+          "alt": "New Cross Map — Shadow of the Erdtree in-game item icon",
+          "caption": "New Cross Map (Map)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/New_Cross_Map",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d7/ER_Icon_Info_New_Cross_Map.png/revision/latest?cb=20240804193212",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008016": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_ruins_map.webp",
+          "alt": "Ruins Map — Shadow of the Erdtree in-game item icon",
+          "caption": "Ruins Map (Map)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ruins_Map",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c4/ER_Icon_Info_Ruins_Map.png/revision/latest?cb=20240804193220",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008017": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_ruins_map_2nd.webp",
+          "alt": "Ruins Map (2nd) — Shadow of the Erdtree in-game item icon",
+          "caption": "Ruins Map (2nd) (Map)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ruins_Map_(2nd)",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a7/ER_Icon_Info_Ruins_Map_%282nd%29.png/revision/latest?cb=20240804193218",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008018": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_ruins_map_3rd.webp",
+          "alt": "Ruins Map (3rd) — Shadow of the Erdtree in-game item icon",
+          "caption": "Ruins Map (3rd) (Map)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ruins_Map_(3rd)",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/94/ER_Icon_Info_Ruins_Map_%283rd%29.png/revision/latest?cb=20240804193219",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008025": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_furnace_keepers_note.webp",
+          "alt": "Furnace Keeper's Note — Shadow of the Erdtree in-game item icon",
+          "caption": "Furnace Keeper's Note (Note & Missive)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Furnace_Keeper%27s_Note",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7a/ER_Icon_Info_Furnace_Keeper%27s_Note.png/revision/latest?cb=20240804193427",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008027": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_castle_cross_message.webp",
+          "alt": "Castle Cross Message — Shadow of the Erdtree in-game item icon",
+          "caption": "Castle Cross Message (Note & Missive)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Castle_Cross_Message",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/88/ER_Icon_Info_Castle_Cross_Message.png/revision/latest?cb=20240804192514",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008028": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_ancient_ruins_cross_message.webp",
+          "alt": "Ancient Ruins Cross Message — Shadow of the Erdtree in-game item icon",
+          "caption": "Ancient Ruins Cross Message (Note & Missive)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Ruins_Cross_Message",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/38/ER_Icon_Info_Ancient_Ruins_Cross_Message.png/revision/latest?cb=20240804192513",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008029": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_monks_missive.webp",
+          "alt": "Monk's Missive — Shadow of the Erdtree in-game item icon",
+          "caption": "Monk's Missive (Note & Missive)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Monk%27s_Missive",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f3/ER_Icon_Info_Monk%27s_Missive.png/revision/latest?cb=20240804192528",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008030": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_storehouse_cross_message.webp",
+          "alt": "Storehouse Cross Message — Shadow of the Erdtree in-game item icon",
+          "caption": "Storehouse Cross Message (Note & Missive)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Storehouse_Cross_Message",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9b/ER_Icon_Info_Storehouse_Cross_Message.png/revision/latest?cb=20240804192530",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008031": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_sealed_spiritsprings.webp",
+          "alt": "Note: Sealed Spiritsprings — Shadow of the Erdtree in-game item icon",
+          "caption": "Note: Sealed Spiritsprings (Note & Missive)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Note:_Sealed_Spiritsprings",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0e/ER_Icon_Info_Sealed_Spiritsprings.png/revision/latest?cb=20240804193404",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008032": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_torn_diary_page.webp",
+          "alt": "Torn Diary Page — Shadow of the Erdtree in-game item icon",
+          "caption": "Torn Diary Page (Note & Missive)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Torn_Diary_Page",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/93/ER_Icon_Info_Torn_Diary_Page.png/revision/latest?cb=20240804192530",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008034": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_castle_cross_message.webp",
+          "alt": "Message from Leda — Shadow of the Erdtree in-game item icon",
+          "caption": "Message from Leda (Note & Missive)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Needle_Knight_Leda",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/88/ER_Icon_Info_Castle_Cross_Message.png/revision/latest?cb=20240804192514",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008037": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_castle_cross_message.webp",
+          "alt": "Tower of Shadow Message — Shadow of the Erdtree in-game item icon",
+          "caption": "Tower of Shadow Message (Note & Missive)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Tower_of_Shadow_Message",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/88/ER_Icon_Info_Castle_Cross_Message.png/revision/latest?cb=20240804192514",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008200": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_incursion_painting.webp",
+          "alt": "\"Incursion\" Painting — Shadow of the Erdtree in-game item icon",
+          "caption": "\"Incursion\" Painting (Painting)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/%22Incursion%22_Painting",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a6/ER_Icon_Info_%22Incursion%22_Painting.png/revision/latest?cb=20240624171552",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008201": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_the_sacred_tower_painting.webp",
+          "alt": "\"The Sacred Tower\" Painting — Shadow of the Erdtree in-game item icon",
+          "caption": "\"The Sacred Tower\" Painting (Painting)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/%22The_Sacred_Tower%22_Painting",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b2/ER_Icon_Info_%22The_Sacred_Tower%22_Painting.png/revision/latest?cb=20240624170839",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008202": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_domain_of_dragons_painting.webp",
+          "alt": "\"Domain of Dragons\" Painting — Shadow of the Erdtree in-game item icon",
+          "caption": "\"Domain of Dragons\" Painting (Painting)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/%22Domain_of_Dragons%22_Painting",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/34/ER_Icon_Info_%22Domain_of_Dragons%22_Painting.png/revision/latest?cb=20240624170844",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008600": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_gravesite_plain.webp",
+          "alt": "Map: Gravesite Plain — Shadow of the Erdtree in-game item icon",
+          "caption": "Map: Gravesite Plain (Map)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0d/ER_Icon_Map_Gravesite_Plain.png/revision/latest?cb=20240804193259",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008601": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_scadu_altus.webp",
+          "alt": "Map: Scadu Altus — Shadow of the Erdtree in-game item icon",
+          "caption": "Map: Scadu Altus (Map)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e6/ER_Icon_Map_Scadu_Altus.png/revision/latest?cb=20240804193303",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008602": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_southern_shore.webp",
+          "alt": "Map: Southern Shore — Shadow of the Erdtree in-game item icon",
+          "caption": "Map: Southern Shore (Map)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/23/ER_Icon_Map_Southern_Shore.png/revision/latest?cb=20240804193304",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008603": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_rauh_ruins.webp",
+          "alt": "Map: Rauh Ruins — Shadow of the Erdtree in-game item icon",
+          "caption": "Map: Rauh Ruins (Map)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bb/ER_Icon_Map_Rauh_Ruins.png/revision/latest?cb=20240804193302",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008604": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/map_abyss.webp",
+          "alt": "Map: Abyss — Shadow of the Erdtree in-game item icon",
+          "caption": "Map: Abyss (Map)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maps",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a8/ER_Icon_Map_Abyss.png/revision/latest?cb=20240804193258",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2009160": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_scadutree_blessing.webp",
+          "alt": "About the Scadutree Blessing — Shadow of the Erdtree in-game item icon",
+          "caption": "About the Scadutree Blessing (Tutorial & Info)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_the_Scadutree_Blessing",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/88/ER_Icon_Info_About_Scadutree_Blessing.png/revision/latest?cb=20240624171525",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2009161": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_revered_spirit_ash_blessing.webp",
+          "alt": "About the Revered Spirit Ash Blessing — Shadow of the Erdtree in-game item icon",
+          "caption": "About the Revered Spirit Ash Blessing (Tutorial & Info)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_the_Revered_Spirit_Ash_Blessing",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ec/ER_Icon_Info_About_Revered_Spirit_Ash_Blessing.png/revision/latest?cb=20240624171527",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2009162": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/info_about_new_inventory_features.webp",
+          "alt": "About New Inventory Features — Shadow of the Erdtree in-game item icon",
+          "caption": "About New Inventory Features (Tutorial & Info)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/About_New_Inventory_Features",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/17/ER_Icon_Info_About_New_Inventory_Features.png/revision/latest?cb=20240624171527",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    }
+  }
+}

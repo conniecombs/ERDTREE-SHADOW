@@ -1,0 +1,1784 @@
+{
+  "meta": {
+    "title": "Elden Ring & Shadow of the Erdtree — Crafting Materials",
+    "policy": "Authentic in-game item icons only (Elden Ring & Shadow of the Erdtree). Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "goods_1760": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/tool_ruin_fragment.webp",
+          "alt": "Ruin Fragment — Elden Ring in-game item icon",
+          "caption": "Ruin Fragment (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ruin_Fragment",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/df/ER_Icon_tool_ruin_fragment.png/revision/latest?cb=20220411000650",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15000": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_sliver_of_meat.webp",
+          "alt": "Sliver of Meat — Elden Ring in-game item icon",
+          "caption": "Sliver of Meat (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sliver_of_Meat",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f9/ER_Icon_material_sliver_of_meat.png/revision/latest?cb=20220411000545",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15010": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_beast_liver.webp",
+          "alt": "Beast Liver — Elden Ring in-game item icon",
+          "caption": "Beast Liver (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Beast_Liver",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6b/ER_Icon_material_beast_liver.png/revision/latest?cb=20220411000547",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15020": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_lump_of_flesh.webp",
+          "alt": "Lump of Flesh — Elden Ring in-game item icon",
+          "caption": "Lump of Flesh (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lump_of_Flesh",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0d/ER_Icon_material_lump_of_flesh.png/revision/latest?cb=20220411000549",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15030": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_beast_blood.webp",
+          "alt": "Beast Blood — Elden Ring in-game item icon",
+          "caption": "Beast Blood (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Beast_Blood",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9e/ER_Icon_material_beast_blood.png/revision/latest?cb=20220411000551",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15040": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_old_fang.webp",
+          "alt": "Old Fang — Elden Ring in-game item icon",
+          "caption": "Old Fang (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Old_Fang",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d4/ER_Icon_material_old_fang.png/revision/latest?cb=20220411000553",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15050": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_budding_horn.webp",
+          "alt": "Budding Horn — Elden Ring in-game item icon",
+          "caption": "Budding Horn (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Budding_Horn",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8b/ER_Icon_material_budding_horn.png/revision/latest?cb=20220411000558",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15060": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_flight_pinion.webp",
+          "alt": "Flight Pinion — Elden Ring in-game item icon",
+          "caption": "Flight Pinion (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Flight_Pinion",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ad/ER_Icon_material_flight_pinion.png/revision/latest?cb=20220411000602",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15070": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_00513.webp",
+          "alt": "Hidden Plumage — Elden Ring in-game item icon",
+          "caption": "Hidden Plumage (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Hidden_Plumage",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7f/ER_Icon_material_00513.png/revision/latest?cb=20220411000606",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15080": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_four_toed_fowl_foot.webp",
+          "alt": "Four-Toed Fowl Foot — Elden Ring in-game item icon",
+          "caption": "Four-Toed Fowl Foot (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Four-Toed_Fowl_Foot",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/63/ER_Icon_material_four-toed_fowl_foot.png/revision/latest?cb=20220411000610",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15090": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_turtle_neck_meat.webp",
+          "alt": "Turtle Neck Meat — Elden Ring in-game item icon",
+          "caption": "Turtle Neck Meat (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Turtle_Neck_Meat",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3b/ER_Icon_material_turtle_neck_meat.png/revision/latest?cb=20220411000614",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15100": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_human_bone_shard.webp",
+          "alt": "Human Bone Shard — Elden Ring in-game item icon",
+          "caption": "Human Bone Shard (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Human_Bone_Shard",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/12/ER_Icon_material_human_bone_shard.png/revision/latest?cb=20220411000618",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15110": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_great_dragonfly_head.webp",
+          "alt": "Great Dragonfly Head — Elden Ring in-game item icon",
+          "caption": "Great Dragonfly Head (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Great_Dragonfly_Head",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/47/ER_Icon_material_great_dragonfly_head.png/revision/latest?cb=20220411000622",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15120": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_slumbering_egg.webp",
+          "alt": "Slumbering Egg — Elden Ring in-game item icon",
+          "caption": "Slumbering Egg (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Slumbering_Egg",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d7/ER_Icon_material_slumbering_egg.png/revision/latest?cb=20220411000626",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15130": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_crab_eggs.webp",
+          "alt": "Crab Eggs — Elden Ring in-game item icon",
+          "caption": "Crab Eggs (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crab_Eggs",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0e/ER_Icon_material_crab_eggs.png/revision/latest?cb=20220411000630",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15140": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_land_octopus_ovary.webp",
+          "alt": "Land Octopus Ovary — Elden Ring in-game item icon",
+          "caption": "Land Octopus Ovary (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Land_Octopus_Ovary",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/81/ER_Icon_material_land_octopus_ovary.png/revision/latest?cb=20220411000635",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15150": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_miranda_powder.webp",
+          "alt": "Miranda Powder — Elden Ring in-game item icon",
+          "caption": "Miranda Powder (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Miranda_Powder",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4b/ER_Icon_material_miranda_powder.png/revision/latest?cb=20220411000640",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15160": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_strip_of_white_flesh.webp",
+          "alt": "Strip of White Flesh — Elden Ring in-game item icon",
+          "caption": "Strip of White Flesh (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Strip_of_White_Flesh",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/88/ER_Icon_material_strip_of_white_flesh.png/revision/latest?cb=20220411000645",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15310": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_gold_tinged_excrement.webp",
+          "alt": "Golden Dung — Elden Ring in-game item icon",
+          "caption": "Golden Dung (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Dung",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9a/ER_Icon_material_gold-tinged_excrement.png/revision/latest?cb=20220411000712",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15340": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_thin_beast_bones.webp",
+          "alt": "Thin Beast Bones — Elden Ring in-game item icon",
+          "caption": "Thin Beast Bones (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Thin_Beast_Bones",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/15/ER_Icon_material_thin_beast_bones.png/revision/latest?cb=20220411000723",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15341": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_hefty_beast_bone.webp",
+          "alt": "Hefty Beast Bone — Elden Ring in-game item icon",
+          "caption": "Hefty Beast Bone (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Hefty_Beast_Bone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/58/ER_Icon_material_hefty_beast_bone.png/revision/latest?cb=20220411000912",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15390": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/tool_glintstone_scrap.webp",
+          "alt": "Glinstone Scrap — Elden Ring in-game item icon",
+          "caption": "Glinstone Scrap (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Scrap",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f5/ER_Icon_Tool_glintstone_scrap.png/revision/latest?cb=20220411013250",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15400": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_string.webp",
+          "alt": "String — Elden Ring in-game item icon",
+          "caption": "String (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/String",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/62/ER_Icon_material_string.png/revision/latest?cb=20220411000542",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15410": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_living_jar_shard.webp",
+          "alt": "Living Jar Shard — Elden Ring in-game item icon",
+          "caption": "Living Jar Shard (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Living_Jar_Shard",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/be/ER_Icon_material_living_jar_shard.png/revision/latest?cb=20220411000941",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15420": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_albinauric_bloodclot.webp",
+          "alt": "Albinauric Bloodclot — Elden Ring in-game item icon",
+          "caption": "Albinauric Bloodclot (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Albinauric_Bloodclot",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a8/ER_Icon_material_albinauric_bloodclot.png/revision/latest?cb=20220411000956",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_15430": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_stormhawk_feather.webp",
+          "alt": "Stormhawk Feather — Elden Ring in-game item icon",
+          "caption": "Stormhawk Feather (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Stormhawk_Feather",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/84/ER_Icon_material_stormhawk_feather.png/revision/latest?cb=20220411001101",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20650": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_poisonbloom.webp",
+          "alt": "Poisonbloom — Elden Ring in-game item icon",
+          "caption": "Poisonbloom (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Poisonbloom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c4/ER_Icon_material_poisonbloom.png/revision/latest?cb=20220411000840",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20651": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_trinas_lily.webp",
+          "alt": "Trina's Lily — Elden Ring in-game item icon",
+          "caption": "Trina's Lily (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Trina%27s_Lily",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/50/ER_Icon_material_trina%27s_lily.png/revision/latest?cb=20220411000845",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20652": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_fulgurbloom.webp",
+          "alt": "Fulgurbloom — Elden Ring in-game item icon",
+          "caption": "Fulgurbloom (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fulgurbloom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/66/ER_Icon_material_fulgurbloom.png/revision/latest?cb=20220411001005",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20653": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_miquellas_lily.webp",
+          "alt": "Miquella's Lily — Elden Ring in-game item icon",
+          "caption": "Miquella's Lily (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Miquella%27s_Lily",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/59/ER_Icon_material_miquella%27s_lily.png/revision/latest?cb=20220411001033",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20654": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_grave_violet.webp",
+          "alt": "Grave Violet — Elden Ring in-game item icon",
+          "caption": "Grave Violet (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Grave_Violet",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/91/ER_Icon_material_grave_violet.png/revision/latest?cb=20220411001015",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20660": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_faded_erdleaf_flower.webp",
+          "alt": "Faded Erdleaf Flower — Elden Ring in-game item icon",
+          "caption": "Faded Erdleaf Flower (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Faded_Erdleaf_Flower",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/31/ER_Icon_material_faded_erdleaf_flower.png/revision/latest?cb=20220411000804",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20680": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_erdleaf_flower.webp",
+          "alt": "Erdleaf Flower — Elden Ring in-game item icon",
+          "caption": "Erdleaf Flower (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Erdleaf_Flower",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6f/ER_Icon_material_erdleaf_flower.png/revision/latest?cb=20220411000654",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20681": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_altus_bloom.webp",
+          "alt": "Altus Bloom — Elden Ring in-game item icon",
+          "caption": "Altus Bloom (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Altus_Bloom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/21/ER_Icon_material_altus_bloom.png/revision/latest?cb=20220411000753",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20682": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_fire_blossom.webp",
+          "alt": "Fire Blossom — Elden Ring in-game item icon",
+          "caption": "Fire Blossom (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fire_Blossom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/88/ER_Icon_material_fire_blossom.png/revision/latest?cb=20220411000819",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20683": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_golden_sunflower.webp",
+          "alt": "Golden Sunflower — Elden Ring in-game item icon",
+          "caption": "Golden Sunflower (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Sunflower",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/90/ER_Icon_material_golden_sunflower.png/revision/latest?cb=20220411000917",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20685": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_tarnished_golden_sunflower.webp",
+          "alt": "Tarnished Golden Sunflower — Elden Ring in-game item icon",
+          "caption": "Tarnished Golden Sunflower (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Tarnished_Golden_Sunflower",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/60/ER_Icon_material_tarnished_golden_sunflower.png/revision/latest?cb=20220411001046",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20690": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_herba.webp",
+          "alt": "Herba — Elden Ring in-game item icon",
+          "caption": "Herba (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Herba",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/11/ER_Icon_material_herba.png/revision/latest?cb=20220411000708",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20691": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_arteria_leaf.webp",
+          "alt": "Arteria Leaf — Elden Ring in-game item icon",
+          "caption": "Arteria Leaf (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Arteria_Leaf",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/93/ER_Icon_material_arteria_leaf.png/revision/latest?cb=20220411001036",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20710": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_dewkissed_herba.webp",
+          "alt": "Dewkissed Herba — Elden Ring in-game item icon",
+          "caption": "Dewkissed Herba (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dewkissed_Herba",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/23/ER_Icon_material_dewkissed_herba.png/revision/latest?cb=20220411000830",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20720": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_rowa_fruit.webp",
+          "alt": "Rowa Fruit — Elden Ring in-game item icon",
+          "caption": "Rowa Fruit (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rowa_Fruit",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/33/ER_Icon_material_rowa_fruit.png/revision/latest?cb=20220411000659",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20721": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_golden_rowa.webp",
+          "alt": "Golden Rowa — Elden Ring in-game item icon",
+          "caption": "Golden Rowa (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Rowa",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/27/ER_Icon_material_golden_rowa.png/revision/latest?cb=20220411000703",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20722": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_rimed_rowa.webp",
+          "alt": "Rimed Rowa — Elden Ring in-game item icon",
+          "caption": "Rimed Rowa (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rimed_Rowa",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f0/ER_Icon_material_rimed_rowa.png/revision/latest?cb=20220411000814",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20723": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_bloodrose.webp",
+          "alt": "Bloodrose — Elden Ring in-game item icon",
+          "caption": "Bloodrose (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloodrose",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3a/ER_Icon_material_bloodrose.png/revision/latest?cb=20220411000951",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20740": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_eye_of_yelough.webp",
+          "alt": "Eye of Yelough — Elden Ring in-game item icon",
+          "caption": "Eye of Yelough (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Eye_of_Yelough",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bf/ER_Icon_material_eye_of_yelough.png/revision/latest?cb=20220411000937",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20750": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_crystal_bud.webp",
+          "alt": "Crystal Bud — Elden Ring in-game item icon",
+          "caption": "Crystal Bud (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crystal_Bud",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/12/ER_Icon_material_crystal_bud.png/revision/latest?cb=20220411000748",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20751": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_rimed_crystal_bud.webp",
+          "alt": "Rimed Crystal Bud — Elden Ring in-game item icon",
+          "caption": "Rimed Crystal Bud (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rimed_Crystal_Bud",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/76/ER_Icon_material_rimed_crystal_bud.png/revision/latest?cb=20220411000825",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20753": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_sacramental_bud.webp",
+          "alt": "Sacramental Bud — Elden Ring in-game item icon",
+          "caption": "Sacramental Bud (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sacramental_Bud",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a0/ER_Icon_material_sacramental_bud.png/revision/latest?cb=20220411000856",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20760": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_mushroom.webp",
+          "alt": "Mushroom — Elden Ring in-game item icon",
+          "caption": "Mushroom (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mushroom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2d/ER_Icon_material_mushroom.png/revision/latest?cb=20220411000931",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20761": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_melted_mushroom.webp",
+          "alt": "Melted Mushroom — Elden Ring in-game item icon",
+          "caption": "Melted Mushroom (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Melted_Mushroom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b2/ER_Icon_material_melted_mushroom.png/revision/latest?cb=20220411000835",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20770": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_toxic_mushroom.webp",
+          "alt": "Toxic Mushroom — Elden Ring in-game item icon",
+          "caption": "Toxic Mushroom (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Toxic_Mushroom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9f/ER_Icon_material_toxic_mushroom.png/revision/latest?cb=20220411000809",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20775": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_root_resin.webp",
+          "alt": "Root Resin — Elden Ring in-game item icon",
+          "caption": "Root Resin (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Root_Resin",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8f/ER_Icon_material_root_resin.png/revision/latest?cb=20220411000732",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20780": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_cracked_crystal.webp",
+          "alt": "Cracked Crystal — Elden Ring in-game item icon",
+          "caption": "Cracked Crystal (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cracked_Crystal",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a9/ER_Icon_material_cracked_crystal.png/revision/latest?cb=20220411000727",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20795": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_sanctuary_stone.webp",
+          "alt": "Sanctuary Stone — Elden Ring in-game item icon",
+          "caption": "Sanctuary Stone (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sanctuary_Stone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b4/ER_Icon_material_sanctuary_stone.png/revision/latest?cb=20220411001031",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20800": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_nascent_butterfly.webp",
+          "alt": "Nascent Butterfly — Elden Ring in-game item icon",
+          "caption": "Nascent Butterfly (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Nascent_Butterfly",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3e/ER_Icon_Material_Nascent_Butterfly.png/revision/latest?cb=20220411001041",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20801": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_aeonian_butterfly.webp",
+          "alt": "Aeonian Butterfly — Elden Ring in-game item icon",
+          "caption": "Aeonian Butterfly (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Aeonian_Butterfly",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c6/ER_Icon_material_aeonian_butterfly.png/revision/latest?cb=20220411000851",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20802": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_smoldering_butterfly.webp",
+          "alt": "Smoldering Butterfly — Elden Ring in-game item icon",
+          "caption": "Smoldering Butterfly (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Smoldering_Butterfly",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/92/ER_Icon_material_smoldering_butterfly.png/revision/latest?cb=20220411001020",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20810": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_silver_firefly.webp",
+          "alt": "Silver Firefly — Elden Ring in-game item icon",
+          "caption": "Silver Firefly (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Silver_Firefly",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7f/ER_Icon_material_silver_firefly.png/revision/latest?cb=20220411000904",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20811": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_gold_firefly.webp",
+          "alt": "Gold Firefly — Elden Ring in-game item icon",
+          "caption": "Gold Firefly (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gold_Firefly",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cf/ER_Icon_material_gold_firefly.png/revision/latest?cb=20220411000908",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20812": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_glintstone_firefly.webp",
+          "alt": "Glintstone Firefly — Elden Ring in-game item icon",
+          "caption": "Glintstone Firefly (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Firefly",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a6/ER_Icon_material_glintstone_firefly.png/revision/latest?cb=20220411001051",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20820": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_golden_centipede.webp",
+          "alt": "Golden Centipede — Elden Ring in-game item icon",
+          "caption": "Golden Centipede (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golden_Centipede",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/df/ER_Icon_material_golden_centipede.png/revision/latest?cb=20220411001000",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20825": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_silver_tear_husk.webp",
+          "alt": "Silver Tear Husk — Elden Ring in-game item icon",
+          "caption": "Silver Tear Husk (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Silver_Tear_Husk",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b7/ER_Icon_material_silver_tear_husk.png/revision/latest?cb=20220411001025",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20830": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_gold_tinged_excrement.webp",
+          "alt": "Gold-Tinged Excrement — Elden Ring in-game item icon",
+          "caption": "Gold-Tinged Excrement (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gold-Tinged_Excrement",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9a/ER_Icon_material_gold-tinged_excrement.png/revision/latest?cb=20220411000712",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20831": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_blood_tainted_excrement.webp",
+          "alt": "Blood-Tainted Excrement — Elden Ring in-game item icon",
+          "caption": "Blood-Tainted Excrement (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Blood-Tainted_Excrement",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f1/ER_Icon_material_blood-tainted_excrement.png/revision/latest?cb=20220411000718",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20840": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_cave_moss.webp",
+          "alt": "Cave Moss — Elden Ring in-game item icon",
+          "caption": "Cave Moss (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cave_Moss",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c5/ER_Icon_material_cave_moss.png/revision/latest?cb=20220411000921",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20841": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_budding_cave_moss.webp",
+          "alt": "Budding Cave Moss — Elden Ring in-game item icon",
+          "caption": "Budding Cave Moss (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Budding_Cave_Moss",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/37/ER_Icon_material_budding_cave_moss.png/revision/latest?cb=20220411000926",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20842": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_crystal_cave_moss.webp",
+          "alt": "Crystal Cave Moss — Elden Ring in-game item icon",
+          "caption": "Crystal Cave Moss (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crystal_Cave_Moss",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bf/ER_Icon_material_crystal_cave_moss.png/revision/latest?cb=20220411001010",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20845": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_yellow_ember.webp",
+          "alt": "Yellow Ember — Elden Ring in-game item icon",
+          "caption": "Yellow Ember (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Yellow_Ember",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c1/ER_Icon_material_yellow_ember.png/revision/latest?cb=20220411001055",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20850": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_volcanic_stone.webp",
+          "alt": "Volcanic Stone — Elden Ring in-game item icon",
+          "caption": "Volcanic Stone (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Volcanic_Stone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/93/ER_Icon_material_volcanic_stone.png/revision/latest?cb=20220411000759",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20852": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_formic_rock.webp",
+          "alt": "Formic Rock — Elden Ring in-game item icon",
+          "caption": "Formic Rock (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Formic_Rock",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3c/ER_Icon_material_formic_rock.png/revision/latest?cb=20220411000900",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_20855": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/material_gravel_stone.webp",
+          "alt": "Gravel Stone — Elden Ring in-game item icon",
+          "caption": "Gravel Stone (Crafting Material)",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gravel_Stone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/49/ER_Icon_material_gravel_stone.png/revision/latest?cb=20220411000946",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2015000": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_beast_horn.webp",
+          "alt": "Beast Horn — Shadow of the Erdtree in-game item icon",
+          "caption": "Beast Horn (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Beast_Horn",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fc/ER_Icon_Crafting_Material_Beast_Horn.png/revision/latest?cb=20240804193647",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2015010": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_spirit_calculus.webp",
+          "alt": "Spirit Calculus — Shadow of the Erdtree in-game item icon",
+          "caption": "Spirit Calculus (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Spirit_Calculus",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/ba/ER_Icon_Crafting_Material_Spirit_Calculus.png/revision/latest?cb=20240804234816",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2015020": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_pearlescent_scale.webp",
+          "alt": "Pearlescent Scale — Shadow of the Erdtree in-game item icon",
+          "caption": "Pearlescent Scale (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Pearlescent_Scale",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f7/ER_Icon_Crafting_Material_Pearlescent_Scale.png/revision/latest?cb=20240804234759",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2015030": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_scorpion_liver.webp",
+          "alt": "Scorpion Liver — Shadow of the Erdtree in-game item icon",
+          "caption": "Scorpion Liver (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Scorpion_Liver",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ec/ER_Icon_Crafting_Material_Scorpion_Liver.png/revision/latest?cb=20240804234808",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2015040": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_fly_mold.webp",
+          "alt": "Fly Mold — Shadow of the Erdtree in-game item icon",
+          "caption": "Fly Mold (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fly_Mold",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a9/ER_Icon_Crafting_Material_Fly_Mold.png/revision/latest?cb=20240804234741",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020001": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_rada_fruit.webp",
+          "alt": "Rada Fruit — Shadow of the Erdtree in-game item icon",
+          "caption": "Rada Fruit (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rada_Fruit",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e7/ER_Icon_Crafting_Material_Rada_Fruit.png/revision/latest?cb=20240804234845",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020002": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_redflesh_mushroom.webp",
+          "alt": "Redflesh Mushroom — Shadow of the Erdtree in-game item icon",
+          "caption": "Redflesh Mushroom (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Redflesh_Mushroom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6d/ER_Icon_Crafting_Material_Redflesh_Mushroom.png/revision/latest?cb=20240804235321",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020003": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_whiteflesh_mushroom.webp",
+          "alt": "Whiteflesh Mushroom — Shadow of the Erdtree in-game item icon",
+          "caption": "Whiteflesh Mushroom (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Whiteflesh_Mushroom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1a/ER_Icon_Crafting_Material_Whiteflesh_Mushroom.png/revision/latest?cb=20240804234858",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020004": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_knot_resin.webp",
+          "alt": "Knot Resin — Shadow of the Erdtree in-game item icon",
+          "caption": "Knot Resin (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Knot_Resin",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0f/ER_Icon_Crafting_Material_Knot_Resin.png/revision/latest?cb=20240804234841",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020005": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_dewgem.webp",
+          "alt": "Dewgem — Shadow of the Erdtree in-game item icon",
+          "caption": "Dewgem (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dewgem",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d6/ER_Icon_Crafting_Material_Dewgem.png/revision/latest?cb=20240804235316",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020006": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_black_pyrefly.webp",
+          "alt": "Black Pyrefly — Shadow of the Erdtree in-game item icon",
+          "caption": "Black Pyrefly (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Pyrefly",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_Icon_Crafting_Material_Black_Pyrefly.png/revision/latest?cb=20240804234825",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020007": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_glintslab_firefly.webp",
+          "alt": "Glintslab Firefly — Shadow of the Erdtree in-game item icon",
+          "caption": "Glintslab Firefly (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintslab_Firefly",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/25/ER_Icon_Crafting_Material_Glintslab_Firefly.png/revision/latest?cb=20240804235317",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020008": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_yellow_fulgurbloom.webp",
+          "alt": "Yellow Fulgurbloom — Shadow of the Erdtree in-game item icon",
+          "caption": "Yellow Fulgurbloom (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Yellow_Fulgurbloom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/61/ER_Icon_Crafting_Material_Yellow_Fulgurbloom.png/revision/latest?cb=20240804234900",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020009": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_shadow_sunflower.webp",
+          "alt": "Shadow Sunflower — Shadow of the Erdtree in-game item icon",
+          "caption": "Shadow Sunflower (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Shadow_Sunflower",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4c/ER_Icon_Crafting_Material_Shadow_Sunflower.png/revision/latest?cb=20240804234854",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020010": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_toxic_mossling.webp",
+          "alt": "Toxic Mossling — Shadow of the Erdtree in-game item icon",
+          "caption": "Toxic Mossling (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Toxic_Mossling",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9f/ER_Icon_Crafting_Material_Toxic_Mossling.png/revision/latest?cb=20240804234856",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020011": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_scarlet_bud.webp",
+          "alt": "Scarlet Bud — Shadow of the Erdtree in-game item icon",
+          "caption": "Scarlet Bud (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Scarlet_Bud",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b7/ER_Icon_Crafting_Material_Scarlet_Bud.png/revision/latest?cb=20240804234852",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020012": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_sanguine_amaryllis.webp",
+          "alt": "Sanguine Amaryllis — Shadow of the Erdtree in-game item icon",
+          "caption": "Sanguine Amaryllis (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sanguine_Amaryllis",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/11/ER_Icon_Crafting_Material_Sanguine_Amaryllis.png/revision/latest?cb=20240804234850",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020013": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_frozen_maggot.webp",
+          "alt": "Frozen Maggot — Shadow of the Erdtree in-game item icon",
+          "caption": "Frozen Maggot (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Frozen_Maggot",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9f/ER_Icon_Crafting_Material_Frozen_Maggot.png/revision/latest?cb=20240804234838",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020014": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_deep_purple_lily.webp",
+          "alt": "Deep-Purple Lily — Shadow of the Erdtree in-game item icon",
+          "caption": "Deep-Purple Lily (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Deep-Purple_Lily",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b1/ER_Icon_Crafting_Material_Deep-Purple_Lily.png/revision/latest?cb=20240804235314",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020015": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_nectarblood_burgeon.webp",
+          "alt": "Nectarblood Burgeon — Shadow of the Erdtree in-game item icon",
+          "caption": "Nectarblood Burgeon (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Nectarblood_Burgeon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/81/ER_Icon_Crafting_Material_Nectarblood_Burgeon.png/revision/latest?cb=20240804235319",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020016": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_winter_lantern_fly.webp",
+          "alt": "Winter-Lantern Fly — Shadow of the Erdtree in-game item icon",
+          "caption": "Winter-Lantern Fly (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Winter-Lantern_Fly",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/55/ER_Icon_Crafting_Material_Winter-Lantern_Fly.png/revision/latest?cb=20240804234822",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020017": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_swollen_grape.webp",
+          "alt": "Swollen Grape — Shadow of the Erdtree in-game item icon",
+          "caption": "Swollen Grape (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Swollen_Grape",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/53/ER_Icon_Crafting_Material_Swollen_Grape.png/revision/latest?cb=20240624170355",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020018": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_grave_keepers_brainpan.webp",
+          "alt": "Grave Keeper's Brainpan — Shadow of the Erdtree in-game item icon",
+          "caption": "Grave Keeper's Brainpan (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Grave_Keeper%27s_Brainpan",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d6/ER_Icon_Crafting_Material_Grave_Keeper%27s_Brainpan.png/revision/latest?cb=20240804234753",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020019": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_horn_strewn_excrement.webp",
+          "alt": "Horn-Strewn Excrement — Shadow of the Erdtree in-game item icon",
+          "caption": "Horn-Strewn Excrement (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Horn-Strewn_Excrement",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/92/ER_Icon_Crafting_Material_Horn-Strewn_Excrement.png/revision/latest?cb=20240804234756",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020020": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_gas_stone.webp",
+          "alt": "Gas Stone — Shadow of the Erdtree in-game item icon",
+          "caption": "Gas Stone (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gas_Stone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9e/ER_Icon_Crafting_Material_Gas_Stone.png/revision/latest?cb=20240804234744",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020021": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_ghostflame_bloom.webp",
+          "alt": "Ghostflame Bloom — Shadow of the Erdtree in-game item icon",
+          "caption": "Ghostflame Bloom (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ghostflame_Bloom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c0/ER_Icon_Crafting_Material_Ghostflame_Bloom.png/revision/latest?cb=20240804234748",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020022": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_grave_cricket.webp",
+          "alt": "Grave Cricket — Shadow of the Erdtree in-game item icon",
+          "caption": "Grave Cricket (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Grave_Cricket",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0e/ER_Icon_Crafting_Material_Grave_Cricket.png/revision/latest?cb=20240804234750",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020023": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_dragons_calorbloom.webp",
+          "alt": "Dragon's Calorbloom — Shadow of the Erdtree in-game item icon",
+          "caption": "Dragon's Calorbloom (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dragon%27s_Calorbloom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/27/ER_Icon_Crafting_Material_Dragon%27s_Calorbloom.png/revision/latest?cb=20240804234835",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020024": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_finger_mimic.webp",
+          "alt": "Finger Mimic — Shadow of the Erdtree in-game item icon",
+          "caption": "Finger Mimic (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Finger_Mimic",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/10/ER_Icon_Crafting_Material_Finger_Mimic.png/revision/latest?cb=20240804234734",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020025": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_empyrean_blood_burgeon.webp",
+          "alt": "Empyrean-Blood Burgeon — Shadow of the Erdtree in-game item icon",
+          "caption": "Empyrean-Blood Burgeon (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Empyrean-Blood_Burgeon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e1/ER_Icon_Crafting_Material_Empyrean-Blood_Burgeon.png/revision/latest?cb=20240804193651",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020026": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_congealed_putrescence.webp",
+          "alt": "Congealed Putrescence — Shadow of the Erdtree in-game item icon",
+          "caption": "Congealed Putrescence (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Congealed_Putrescence",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/89/ER_Icon_Crafting_Material_Congealed_Putrescence.png/revision/latest?cb=20240804234829",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020027": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_roundrock.webp",
+          "alt": "Roundrock — Shadow of the Erdtree in-game item icon",
+          "caption": "Roundrock (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Roundrock",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/47/ER_Icon_Crafting_Material_Roundrock.png/revision/latest?cb=20240804234807",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020028": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_spiritgrave_stone.webp",
+          "alt": "Spiritgrave Stone — Shadow of the Erdtree in-game item icon",
+          "caption": "Spiritgrave Stone (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Spiritgrave_Stone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f9/ER_Icon_Crafting_Material_Spiritgrave_Stone.png/revision/latest?cb=20240804234819",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020029": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_rauh_burrow.webp",
+          "alt": "Rauh Burrow — Shadow of the Erdtree in-game item icon",
+          "caption": "Rauh Burrow (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rauh_Burrow",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0f/ER_Icon_Crafting_Material_Rauh_Burrow.png/revision/latest?cb=20240804234802",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020030": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_ember_of_messmer.webp",
+          "alt": "Ember of Messmer — Shadow of the Erdtree in-game item icon",
+          "caption": "Ember of Messmer (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ember_of_Messmer",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f1/ER_Icon_Crafting_Material_Ember_of_Messmer.png/revision/latest?cb=20240804193650",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020031": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_blessed_bone_shard.webp",
+          "alt": "Blessed Bone Shard — Shadow of the Erdtree in-game item icon",
+          "caption": "Blessed Bone Shard (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Blessed_Bone_Shard",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5b/ER_Icon_Crafting_Material_Blessed_Bone_Shard.png/revision/latest?cb=20240804193649",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020032": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_red_fulgurbloom.webp",
+          "alt": "Red Fulgurbloom — Shadow of the Erdtree in-game item icon",
+          "caption": "Red Fulgurbloom (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Red_Fulgurbloom",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f2/ER_Icon_Crafting_Material_Red_Fulgurbloom.png/revision/latest?cb=20240804234805",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020033": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_nailstone.webp",
+          "alt": "Nailstone — Shadow of the Erdtree in-game item icon",
+          "caption": "Nailstone (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Nailstone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fd/ER_Icon_Crafting_Material_Nailstone.png/revision/latest?cb=20240804234757",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020034": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_sharp_gravel_stone.webp",
+          "alt": "Sharp Gravel Stone — Shadow of the Erdtree in-game item icon",
+          "caption": "Sharp Gravel Stone (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sharp_Gravel_Stone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/81/ER_Icon_Crafting_Material_Sharp_Gravel_Stone.png/revision/latest?cb=20240804234811",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2020035": {
+      "images": [
+        {
+          "file": "assets/img/items/goods/crafting_material_furnace_visage.webp",
+          "alt": "Furnace Visage — Shadow of the Erdtree in-game item icon",
+          "caption": "Furnace Visage (Crafting Material)",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Furnace_Visage",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a4/ER_Icon_Crafting_Material_Furnace_Visage.png/revision/latest?cb=20240804193629",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    }
+  }
+}

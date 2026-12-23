@@ -1,0 +1,1304 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Shadow — Remembrances, Great Runes, Crystal Tears & Blessings Icons",
+    "policy": "Authentic Elden Ring & Shadow of the Erdtree in-game menu icons only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "goods_135": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_great_rune_phantom.webp",
+          "alt": "Phantom Great Rune — authentic Elden Ring in-game icon",
+          "caption": "Phantom Great Rune — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Phantom_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ea/ER_Icon_Key_Item_Great_Rune_Phantom.png/revision/latest?cb=20220411010612",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_191": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_great_rune_godrick_s.webp",
+          "alt": "Godrick's Great Rune — authentic Elden Ring in-game icon",
+          "caption": "Godrick's Great Rune — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godrick%27s_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1f/ER_Icon_Key_Item_Great_Rune_Godrick%27s.png/revision/latest?cb=20220411011707",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_192": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_great_rune_radahn_s.webp",
+          "alt": "Radahn's Great Rune — authentic Elden Ring in-game icon",
+          "caption": "Radahn's Great Rune — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Radahn%27s_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9c/ER_Icon_Key_Item_Great_Rune_Radahn%27s.png/revision/latest?cb=20220411011719",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_193": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_great_rune_morgott_s.webp",
+          "alt": "Morgott's Great Rune — authentic Elden Ring in-game icon",
+          "caption": "Morgott's Great Rune — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Morgott%27s_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f6/ER_Icon_Key_Item_Great_Rune_Morgott%27s.png/revision/latest?cb=20220411011701",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_194": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_great_rune_rykard_s.webp",
+          "alt": "Rykard's Great Rune — authentic Elden Ring in-game icon",
+          "caption": "Rykard's Great Rune — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rykard%27s_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c6/ER_Icon_Key_Item_Great_Rune_Rykard%27s.png/revision/latest?cb=20220411011714",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_195": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_great_rune_mohg_s.webp",
+          "alt": "Mohg's Great Rune — authentic Elden Ring in-game icon",
+          "caption": "Mohg's Great Rune — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mohg%27s_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b0/ER_Icon_Key_Item_Great_Rune_Mohg%27s.png/revision/latest?cb=20220411011723",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_196": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_great_rune_malenia_s.webp",
+          "alt": "Malenia's Great Rune — authentic Elden Ring in-game icon",
+          "caption": "Malenia's Great Rune — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Malenia%27s_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a3/ER_Icon_Key_Item_Great_Rune_Malenia%27s.png/revision/latest?cb=20220411011854",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2950": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_grafted.webp",
+          "alt": "Remembrance of the Grafted — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Grafted — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Grafted",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/38/ER_Icon_Remembrance_of_the_Grafted.png/revision/latest?cb=20220412231514",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2951": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_starscourge.webp",
+          "alt": "Remembrance of the Starscourge — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Starscourge — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Starscourge",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3d/ER_Icon_Remembrance_of_the_Starscourge.png/revision/latest?cb=20220412231542",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2952": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_omen_king.webp",
+          "alt": "Remembrance of the Omen King — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Omen King — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Omen_King",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9a/ER_Icon_Remembrance_of_the_Omen_King.png/revision/latest?cb=20220412231531",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2953": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_blasphemous.webp",
+          "alt": "Remembrance of the Blasphemous — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Blasphemous — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Blasphemous",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b4/ER_Icon_Remembrance_of_the_Blasphemous.png/revision/latest?cb=20220412231448",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2954": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_rot_goddess.webp",
+          "alt": "Remembrance of the Rot Goddess — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Rot Goddess — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Rot_Goddess",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c7/ER_Icon_Remembrance_of_the_Rot_Goddess.png/revision/latest?cb=20220412231538",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2955": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_blood_lord.webp",
+          "alt": "Remembrance of the Blood Lord — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Blood Lord — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Blood_Lord",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/09/ER_Icon_Remembrance_of_the_Blood_Lord.png/revision/latest?cb=20220412231454",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2956": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_black_blade.webp",
+          "alt": "Remembrance of the Black Blade — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Black Blade — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Black_Blade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f8/ER_Icon_Remembrance_of_the_Black_Blade.png/revision/latest?cb=20220412231444",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2957": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_hoarah_loux.webp",
+          "alt": "Remembrance of Hoarah Loux — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of Hoarah Loux — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_Hoarah_Loux",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bb/ER_Icon_Remembrance_of_Hoarah_Loux.png/revision/latest?cb=20220412231438",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2958": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_dragonlord.webp",
+          "alt": "Remembrance of the Dragonlord — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Dragonlord — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Dragonlord",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f6/ER_Icon_Remembrance_of_the_Dragonlord.png/revision/latest?cb=20220412231500",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2959": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_full_moon_queen.webp",
+          "alt": "Remembrance of the Full Moon Queen — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Full Moon Queen — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Full_Moon_Queen",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/65/ER_Icon_Remembrance_of_the_Full_Moon_Queen.png/revision/latest?cb=20220412231510",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2960": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_lichdragon.webp",
+          "alt": "Remembrance of the Lichdragon — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Lichdragon — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Lichdragon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a6/ER_Icon_Remembrance_of_the_Lichdragon.png/revision/latest?cb=20220412231519",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2961": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_fire_giant.webp",
+          "alt": "Remembrance of the Fire Giant — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Fire Giant — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Fire_Giant",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f7/ER_Icon_Remembrance_of_the_Fire_Giant.png/revision/latest?cb=20220412231505",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2962": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_regal_ancestor.webp",
+          "alt": "Remembrance of the Regal Ancestor — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Regal Ancestor — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Regal_Ancestor",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2c/ER_Icon_Remembrance_of_the_Regal_Ancestor.png/revision/latest?cb=20220412231535",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2964": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_naturalborn.webp",
+          "alt": "Remembrance of the Naturalborn — authentic Elden Ring in-game icon",
+          "caption": "Remembrance of the Naturalborn — Remembrance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Naturalborn",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2b/ER_Icon_Remembrance_of_the_Naturalborn.png/revision/latest?cb=20220412231525",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8148": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_3078.webp",
+          "alt": "Godrick's Great Rune (Dormant) — authentic Elden Ring in-game icon",
+          "caption": "Godrick's Great Rune (Dormant) — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godrick's_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/42/ER_Icon_Key_Item_3078.png/revision/latest?cb=20220411011316",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8149": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_3079.webp",
+          "alt": "Radahn's Great Rune (Dormant) — authentic Elden Ring in-game icon",
+          "caption": "Radahn's Great Rune (Dormant) — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Radahn's_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a9/ER_Icon_Key_Item_3079.png/revision/latest?cb=20220411011422",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8150": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_3080.webp",
+          "alt": "Morgott's Great Rune (Dormant) — authentic Elden Ring in-game icon",
+          "caption": "Morgott's Great Rune (Dormant) — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Morgott's_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7a/ER_Icon_Key_Item_3080.png/revision/latest?cb=20220411011427",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8151": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_3081.webp",
+          "alt": "Rykard's Great Rune (Dormant) — authentic Elden Ring in-game icon",
+          "caption": "Rykard's Great Rune (Dormant) — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rykard's_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/96/ER_Icon_Key_Item_3081.png/revision/latest?cb=20220411011431",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8152": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_3082.webp",
+          "alt": "Mohg's Great Rune (Dormant) — authentic Elden Ring in-game icon",
+          "caption": "Mohg's Great Rune (Dormant) — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mohg's_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5f/ER_Icon_Key_Item_3082.png/revision/latest?cb=20220411011435",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8153": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_3083.webp",
+          "alt": "Malenia's Great Rune (Dormant) — authentic Elden Ring in-game icon",
+          "caption": "Malenia's Great Rune (Dormant) — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Malenia's_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/ba/ER_Icon_Key_Item_3083.png/revision/latest?cb=20220411011439",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8182": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_mending_rune_of_perfect_order.webp",
+          "alt": "Mending Rune of Perfect Order — authentic Elden Ring in-game icon",
+          "caption": "Mending Rune of Perfect Order — Mending Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mending_Rune_of_Perfect_Order",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a7/ER_Icon_Key_Item_Mending_Rune_of_Perfect_Order.png/revision/latest?cb=20220411011614",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8183": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_mending_rune_of_the_death_prince.webp",
+          "alt": "Mending Rune of the Death-Prince — authentic Elden Ring in-game icon",
+          "caption": "Mending Rune of the Death-Prince — Mending Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mending_Rune_of_the_Death-Prince",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/05/ER_Icon_Key_Item_Mending_Rune_of_the_Death-Prince.png/revision/latest?cb=20220411011619",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_8184": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_mending_rune_of_the_fell_curse.webp",
+          "alt": "Mending Rune of the Fell Curse — authentic Elden Ring in-game icon",
+          "caption": "Mending Rune of the Fell Curse — Mending Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mending_Rune_of_the_Fell_Curse",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8b/ER_Icon_Key_Item_Mending_Rune_of_the_Fell_Curse.png/revision/latest?cb=20220411011626",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_10080": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/key_item_great_rune_of_the_unborn.webp",
+          "alt": "Great Rune of the Unborn — authentic Elden Ring in-game icon",
+          "caption": "Great Rune of the Unborn — Great Rune",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Great_Rune_of_the_Unborn",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5f/ER_Icon_Key_Item_Great_Rune_of_the_Unborn.png/revision/latest?cb=20220411011711",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11000": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_crimsonspill_crystal.webp",
+          "alt": "Crimsonspill Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Crimsonspill Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crimsonspill_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/15/ER_Icon_tear_Crimsonspill_Crystal.png/revision/latest?cb=20220411001935",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11001": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_greenspill_crystal.webp",
+          "alt": "Greenspill Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Greenspill Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Greenspill_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8d/ER_Icon_tear_Greenspill_Crystal.png/revision/latest?cb=20220411001938",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11002": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_crimson_crystal.webp",
+          "alt": "Crimson Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Crimson Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crimson_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/36/ER_Icon_tear_Crimson_Crystal.png/revision/latest?cb=20220411001942",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11004": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_cerulean_crystal_left.webp",
+          "alt": "Cerulean Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Cerulean Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cerulean_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9f/ER_Icon_tear_Cerulean_Crystal_%28Left%29.png/revision/latest?cb=20220411001953",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11006": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_speckled_hardtear.webp",
+          "alt": "Speckled Hardtear — authentic Elden Ring in-game icon",
+          "caption": "Speckled Hardtear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Speckled_Hardtear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/61/ER_Icon_tear_Speckled_Hardtear.png/revision/latest?cb=20220411002003",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11007": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_crimson_bubbletear.webp",
+          "alt": "Crimson Bubbletear — authentic Elden Ring in-game icon",
+          "caption": "Crimson Bubbletear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crimson_Bubbletear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8e/ER_Icon_tear_Crimson_Bubbletear.png/revision/latest?cb=20220411002008",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11008": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_opaline_bubbletear.webp",
+          "alt": "Opaline Bubbletear — authentic Elden Ring in-game icon",
+          "caption": "Opaline Bubbletear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Opaline_Bubbletear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fd/ER_Icon_tear_Opaline_Bubbletear.png/revision/latest?cb=20220411002014",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11009": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_crimsonburst_crystal.webp",
+          "alt": "Crimsonburst Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Crimsonburst Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crimsonburst_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/af/ER_Icon_tear_Crimsonburst_Crystal.png/revision/latest?cb=20220411002019",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11010": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_greenburst_crystal.webp",
+          "alt": "Greenburst Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Greenburst Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Greenburst_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/01/ER_Icon_tear_Greenburst_Crystal.png/revision/latest?cb=20220411002024",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11011": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_opaline_hardtear.webp",
+          "alt": "Opaline Hardtear — authentic Elden Ring in-game icon",
+          "caption": "Opaline Hardtear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Opaline_Hardtear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7c/ER_Icon_tear_Opaline_Hardtear.png/revision/latest?cb=20220411002027",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11012": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_winged_crystal.webp",
+          "alt": "Winged Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Winged Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Winged_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_Icon_tear_Winged_Crystal.png/revision/latest?cb=20220411002030",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11013": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_thorny_cracked.webp",
+          "alt": "Thorny Cracked Tear — authentic Elden Ring in-game icon",
+          "caption": "Thorny Cracked Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Thorny_Cracked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c9/ER_Icon_tear_Thorny_Cracked.png/revision/latest?cb=20220411002032",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11014": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_spiked_cracked.webp",
+          "alt": "Spiked Cracked Tear — authentic Elden Ring in-game icon",
+          "caption": "Spiked Cracked Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Spiked_Cracked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5f/ER_Icon_tear_Spiked_Cracked.png/revision/latest?cb=20220411002035",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11015": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_windy_crystal.webp",
+          "alt": "Windy Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Windy Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Windy_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ab/ER_Icon_tear_Windy_Crystal.png/revision/latest?cb=20220411002038",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11016": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_ruptured_crystal.webp",
+          "alt": "Ruptured Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Ruptured Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ruptured_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a5/ER_Icon_tear_Ruptured_Crystal_.png/revision/latest?cb=20220411002041",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11018": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_leaden_hardtear.webp",
+          "alt": "Leaden Hardtear — authentic Elden Ring in-game icon",
+          "caption": "Leaden Hardtear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Leaden_Hardtear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d7/ER_Icon_tear_Leaden_Hardtear.png/revision/latest?cb=20220411002046",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11019": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_twiggy_cracked.webp",
+          "alt": "Twiggy Cracked Tear — authentic Elden Ring in-game icon",
+          "caption": "Twiggy Cracked Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Twiggy_Cracked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2f/ER_Icon_tear_Twiggy_Cracked.png/revision/latest?cb=20220411002048",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11020": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_crimsonwhorl_bubbletear.webp",
+          "alt": "Crimsonwhorl Bubbletear — authentic Elden Ring in-game icon",
+          "caption": "Crimsonwhorl Bubbletear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crimsonwhorl_Bubbletear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/46/ER_Icon_tear_Crimsonwhorl_Bubbletear.png/revision/latest?cb=20220411002051",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11021": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_strength_knot_crystal.webp",
+          "alt": "Strength-knot Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Strength-knot Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Strength-knot_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/24/ER_Icon_tear_Strength-knot_Crystal.png/revision/latest?cb=20220411002053",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11022": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_dexterity_knot_crystal.webp",
+          "alt": "Dexterity-knot Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Dexterity-knot Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dexterity-knot_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5b/ER_Icon_tear_Dexterity-knot_Crystal.png/revision/latest?cb=20220411002055",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11023": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_intelligence_knot_crystal.webp",
+          "alt": "Intelligence-knot Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Intelligence-knot Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Intelligence-knot_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d2/ER_Icon_tear_Intelligence-knot_Crystal.png/revision/latest?cb=20220411002058",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11024": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_faith_knot_crystal.webp",
+          "alt": "Faith-knot Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Faith-knot Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Faith-knot_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a8/ER_Icon_tear_Faith-knot_Crystal.png/revision/latest?cb=20220411002100",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11025": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_cerulean_hidden.webp",
+          "alt": "Cerulean Hidden Tear — authentic Elden Ring in-game icon",
+          "caption": "Cerulean Hidden Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cerulean_Hidden_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/53/ER_Icon_tear_Cerulean_Hidden.png/revision/latest?cb=20220411002103",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11026": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_stonebarb_cracked.webp",
+          "alt": "Stonebarb Cracked Tear — authentic Elden Ring in-game icon",
+          "caption": "Stonebarb Cracked Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Stonebarb_Cracked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/56/ER_Icon_tear_Stonebarb_Cracked.png/revision/latest?cb=20220411002106",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11027": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_purifying_crystal.webp",
+          "alt": "Purifying Crystal Tear — authentic Elden Ring in-game icon",
+          "caption": "Purifying Crystal Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Purifying_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/92/ER_Icon_tear_Purifying_Crystal.png/revision/latest?cb=20220411002110",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11028": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_flame_shrouding_cracked.webp",
+          "alt": "Flame-Shrouding Cracked Tear — authentic Elden Ring in-game icon",
+          "caption": "Flame-Shrouding Cracked Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Flame-Shrouding_Cracked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/21/ER_Icon_tear_Flame-Shrouding_Cracked.png/revision/latest?cb=20220411002115",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11029": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_magic_shrouding_cracked.webp",
+          "alt": "Magic-Shrouding Cracked Tear — authentic Elden Ring in-game icon",
+          "caption": "Magic-Shrouding Cracked Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Magic-Shrouding_Cracked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/00/ER_Icon_tear_Magic-Shrouding_Cracked.png/revision/latest?cb=20220411002118",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11030": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_lightning_shrouding_cracked.webp",
+          "alt": "Lightning-Shrouding Cracked Tear — authentic Elden Ring in-game icon",
+          "caption": "Lightning-Shrouding Cracked Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lightning-Shrouding_Cracked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d1/ER_Icon_tear_Lightning-Shrouding_Cracked.png/revision/latest?cb=20220411002120",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_11031": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tear_holy_shrouding_cracked.webp",
+          "alt": "Holy-Shrouding Cracked Tear — authentic Elden Ring in-game icon",
+          "caption": "Holy-Shrouding Cracked Tear — Crystal Tear",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Holy-Shrouding_Cracked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/70/ER_Icon_tear_Holy-Shrouding_Cracked.png/revision/latest?cb=20220411002123",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2002900": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_wild_boar_rider.webp",
+          "alt": "Remembrance of the Wild Boar Rider — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Remembrance of the Wild Boar Rider — Remembrance",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Wild_Boar_Rider",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/97/ER_Icon_Remembrance_of_the_Wild_Boar_Rider.png/revision/latest?cb=20240624165618",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2002901": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_impaler.webp",
+          "alt": "Remembrance of the Impaler — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Remembrance of the Impaler — Remembrance",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Impaler",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ee/ER_Icon_Remembrance_of_the_Impaler.png/revision/latest?cb=20240624165619",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2002902": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_shadow_sunflower.webp",
+          "alt": "Remembrance of the Shadow Sunflower — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Remembrance of the Shadow Sunflower — Remembrance",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Shadow_Sunflower",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1d/ER_Icon_Remembrance_of_the_Shadow_Sunflower.png/revision/latest?cb=20240624165619",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2002903": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_twin_moon_knight.webp",
+          "alt": "Remembrance of the Twin Moon Knight — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Remembrance of the Twin Moon Knight — Remembrance",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Twin_Moon_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/65/ER_Icon_Remembrance_of_the_Twin_Moon_Knight.png/revision/latest?cb=20240624165620",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2002904": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_saint_of_the_bud.webp",
+          "alt": "Remembrance of the Saint of the Bud — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Remembrance of the Saint of the Bud — Remembrance",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Saint_of_the_Bud",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/71/ER_Icon_Remembrance_of_the_Saint_of_the_Bud.png/revision/latest?cb=20240624165621",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2002905": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_dancing_lion.webp",
+          "alt": "Remembrance of the Dancing Lion — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Remembrance of the Dancing Lion — Remembrance",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Dancing_Lion",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b3/ER_Icon_Remembrance_of_the_Dancing_Lion.png/revision/latest?cb=20240624165622",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2002907": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_a_god_and_a_lord.webp",
+          "alt": "Remembrance of a God and a Lord — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Remembrance of a God and a Lord — Remembrance",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_a_God_and_a_Lord",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a0/ER_Icon_Remembrance_of_a_God_and_a_Lord.png/revision/latest?cb=20240624165624",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2002908": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_lord_of_frenzied_flame.webp",
+          "alt": "Remembrance of the Lord of Frenzied Flame — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Remembrance of the Lord of Frenzied Flame — Remembrance",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Lord_of_Frenzied_Flame",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7a/ER_Icon_Remembrance_of_the_Lord_of_Frenzied_Flame.png/revision/latest?cb=20240624165625",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2002909": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_the_mother_of_fingers.webp",
+          "alt": "Remembrance of the Mother of Fingers — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Remembrance of the Mother of Fingers — Remembrance",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_the_Mother_of_Fingers",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6d/ER_Icon_Remembrance_of_the_Mother_of_Fingers.png/revision/latest?cb=20240624165626",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2002910": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/remembrance_of_putrescence.webp",
+          "alt": "Remembrance of Putrescence — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Remembrance of Putrescence — Remembrance",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Remembrance_of_Putrescence",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7c/ER_Icon_Remembrance_of_Putrescence.png/revision/latest?cb=20240624165626",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2008000": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/tool_miquella_s_great_rune.webp",
+          "alt": "Miquella's Great Rune — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Miquella's Great Rune — Great Rune",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Miquella%27s_Great_Rune",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f3/ER_Icon_Tool_Miquella%27s_Great_Rune.png/revision/latest?cb=20240624172226",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2010000": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/bolstering_material_scadutree_fragment.webp",
+          "alt": "Scadutree Fragment — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Scadutree Fragment — Shadow Realm Blessing",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Scadutree_Fragment",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2c/ER_Icon_Bolstering_Material_Scadutree_Fragment.png/revision/latest?cb=20240624171539",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2010100": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/bolstering_material_revered_spirit_ash.webp",
+          "alt": "Revered Spirit Ash — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Revered Spirit Ash — Shadow Realm Blessing",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Revered_Spirit_Ash",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9a/ER_Icon_Bolstering_Material_Revered_Spirit_Ash.png/revision/latest?cb=20240624171540",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2011000": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/crystal_tear_viridian_hidden_tear.webp",
+          "alt": "Viridian Hidden Tear — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Viridian Hidden Tear — Crystal Tear",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Viridian_Hidden_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f3/ER_Icon_Crystal_Tear_Viridian_Hidden_Tear.png/revision/latest?cb=20240825194934",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2011010": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/crystal_tear_crimsonburst_dried_tear.webp",
+          "alt": "Crimsonburst Dried Tear — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Crimsonburst Dried Tear — Crystal Tear",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crimsonburst_Dried_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2a/ER_Icon_Crystal_Tear_Crimsonburst_Dried_Tear.png/revision/latest?cb=20240825194930",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2011020": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/crystal_tear_crimson_sapping_cracked_tear.webp",
+          "alt": "Crimson-Sapping Cracked Tear — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Crimson-Sapping Cracked Tear — Crystal Tear",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crimson-Sapping_Cracked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/34/ER_Icon_Crystal_Tear_Crimson-Sapping_Cracked_Tear.png/revision/latest?cb=20240825194931",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2011030": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/crystal_tear_cerulean_sapping_cracked_tear.webp",
+          "alt": "Cerulean-Sapping Cracked Tear — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Cerulean-Sapping Cracked Tear — Crystal Tear",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cerulean-Sapping_Cracked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fd/ER_Icon_Crystal_Tear_Cerulean-Sapping_Cracked_Tear.png/revision/latest?cb=20240825194929",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2011040": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/crystal_tear_oil_soaked_tear.webp",
+          "alt": "Oil-Soaked Tear — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Oil-Soaked Tear — Crystal Tear",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Oil-Soaked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/00/ER_Icon_Crystal_Tear_Oil-Soaked_Tear.png/revision/latest?cb=20240825194933",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2011050": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/crystal_tear_bloodsucking_cracked_tear.webp",
+          "alt": "Bloodsucking Cracked Tear — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Bloodsucking Cracked Tear — Crystal Tear",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloodsucking_Cracked_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/90/ER_Icon_Crystal_Tear_Bloodsucking_Cracked_Tear.png/revision/latest?cb=20240825194928",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2011060": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/crystal_tear_glovewort_crystal_tear.webp",
+          "alt": "Glovewort Crystal Tear — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Glovewort Crystal Tear — Crystal Tear",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glovewort_Crystal_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2c/ER_Icon_Crystal_Tear_Glovewort_Crystal_Tear.png/revision/latest?cb=20240825194932",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2011070": {
+      "images": [
+        {
+          "file": "assets/img/items/magic/crystal_tear_deflecting_hardtear.webp",
+          "alt": "Deflecting Hardtear — authentic Shadow of the Erdtree in-game icon",
+          "caption": "Deflecting Hardtear — Crystal Tear",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Deflecting_Hardtear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_Icon_Crystal_Tear_Deflecting_Hardtear.png/revision/latest?cb=20240825194931",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    }
+  }
+}

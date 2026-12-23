@@ -1,0 +1,639 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Land of Shadow — Roundtable Hold & Tarnished",
+    "policy": "Authentic Elden Ring in-game screenshots, official FromSoftware/Bandai Namco renders/concept art, and canonical Spirit Ash / relic emblems only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "tarnished_of_no_renown": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/tarnished_of_no_renown_1.webp",
+          "alt": "The Tarnished of No Renown clad in Raging Wolf armor raising a torch in a shadowed cavern",
+          "caption": "The Tarnished of No Renown — Official Elden Ring Promotional Screenshot",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/The_Tarnished_(Protagonist)",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c7/ER_Promo_Screenshot_14.jpg/revision/latest?cb=20240206043742",
+          "kind": "official_art",
+          "position": "58% 48%",
+          "width": 820,
+          "height": 461,
+          "label": "Raging Wolf Explorer"
+        },
+        {
+          "file": "assets/img/characters/world/tarnished_of_no_renown_2.webp",
+          "alt": "The Tarnished resting at a Site of Grace with Melina beneath the glowing Erdtree",
+          "caption": "The Tarnished of No Renown & Melina — Official Elden Ring Promotional Screenshot",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring (Steam Store)",
+          "source_url": "https://store.steampowered.com/app/1245620/ELDEN_RING/",
+          "original_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_510a02cf3045e841e180f2b77fb87545e0c8b59d.1920x1080.jpg?t=1790290043",
+          "kind": "official_art",
+          "position": "48% 55%",
+          "width": 820,
+          "height": 461,
+          "label": "Accord at Grace"
+        }
+      ]
+    },
+    "torrent_spectral_steed": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/torrent_spectral_steed_1.webp",
+          "alt": "Official FromSoftware concept art of Torrent, the horned spectral steed",
+          "caption": "Torrent, the Spectral Steed — Official FromSoftware Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Torrent",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/46/ER_Concept_Art_Torrent.png/revision/latest?cb=20260102092735",
+          "kind": "official_art",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 748,
+          "label": "Official Concept Art"
+        },
+        {
+          "file": "assets/img/characters/world/torrent_spectral_steed_2.webp",
+          "alt": "In-game screenshot of Torrent, the spectral steed",
+          "caption": "Torrent, the Spectral Steed in the Lands Between",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Torrent",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/05/Eldenringtorrentidle.jpg/revision/latest?cb=20220428195756",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 560,
+          "height": 532,
+          "label": "In-Game Steed"
+        }
+      ]
+    },
+    "gideon_ofnir": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/gideon_ofnir_1.webp",
+          "alt": "Sir Gideon Ofnir standing in his library study at the Roundtable Hold",
+          "caption": "Sir Gideon Ofnir, the All-Knowing — Roundtable Hold Study",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Sir_Gideon_Ofnir,_the_All-Knowing",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/72/ER_NPC_Gideon_%28Roundtable_Hold%29_%289.16%29.png/revision/latest?cb=20230510054308",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 462,
+          "height": 820,
+          "label": "Roundtable Study"
+        },
+        {
+          "file": "assets/img/characters/world/gideon_ofnir_2.webp",
+          "alt": "Official FromSoftware concept art of Sir Gideon Ofnir in All-Knowing armor",
+          "caption": "Sir Gideon Ofnir, the All-Knowing — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Sir_Gideon_Ofnir,_the_All-Knowing",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4d/ER_Concept_Art_GideonOfnir.jpg/revision/latest?cb=20240819025542",
+          "kind": "official_art",
+          "position": "50% 18%",
+          "width": 404,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "nepheli_loux": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/nepheli_loux.webp",
+          "alt": "Nepheli Loux standing in Stormveil Castle with dual Stormhawk Axes",
+          "caption": "Nepheli Loux, Warrior — Stormveil Castle",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Nepheli_Loux,_Warrior",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/43/ER_NPC_Nepheli_%28Stormveil%29_%289.16%29.png/revision/latest?cb=20230713022502",
+          "kind": "screenshot",
+          "position": "50% 2%",
+          "width": 461,
+          "height": 820
+        }
+      ]
+    },
+    "brother_corhyn": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/brother_corhyn.webp",
+          "alt": "Brother Corhyn in his prophet wheel collar and robe at the Roundtable Hold",
+          "caption": "Brother Corhyn — Roundtable Hold",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Brother_Corhyn",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a9/ER_NPC_Corhyn_%28Roundtable_Hold%29_%289.16%29.png/revision/latest?cb=20230510054204",
+          "kind": "screenshot",
+          "position": "50% 2%",
+          "width": 461,
+          "height": 820
+        }
+      ]
+    },
+    "goldmask": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/goldmask_1.webp",
+          "alt": "The Ever-Brilliant Goldmask pointing toward the Erdtree from the Forest-Spanning Greatbridge",
+          "caption": "The Ever-Brilliant Goldmask — Forest-Spanning Greatbridge, Altus Plateau",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Goldmask",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c2/ER_NPC_Goldmask_%28Forest-Spanning_Greatbridge%29_%289.16%29.png/revision/latest?cb=20230713024000",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 461,
+          "height": 820,
+          "label": "Forest-Spanning Greatbridge"
+        },
+        {
+          "file": "assets/img/characters/world/goldmask_2.webp",
+          "alt": "Official FromSoftware concept art of the Ever-Brilliant Goldmask",
+          "caption": "The Ever-Brilliant Goldmask — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Goldmask",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/46/ER_Concept_Art_Goldmask.jpg/revision/latest?cb=20240819025554",
+          "kind": "official_art",
+          "position": "50% 18%",
+          "width": 545,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "fia": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/fia_1.webp",
+          "alt": "Fia, the Deathbed Companion seated in her chamber at the Roundtable Hold",
+          "caption": "Fia, the Deathbed Companion — Roundtable Hold Bedchamber",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Fia,_Deathbed_Companion",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/64/ER_NPC_Fia_%28Roundtable_Hold%29_%281.1%29.png/revision/latest?cb=20230510180420",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820,
+          "label": "Roundtable Hold"
+        },
+        {
+          "file": "assets/img/characters/world/fia_2.webp",
+          "alt": "Official FromSoftware concept art of Fia in her hooded Deathbed robe",
+          "caption": "Fia, the Deathbed Companion — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Fia,_Deathbed_Companion",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7a/ER_Concept_Art_Fia.jpg/revision/latest?cb=20240819025524",
+          "kind": "official_art",
+          "position": "50% 4%",
+          "width": 353,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "d_hunter_of_the_dead": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/d_hunter_of_the_dead_1.webp",
+          "alt": "D, Hunter of the Dead clad in golden and silver Twinned Armor",
+          "caption": "D, Hunter of the Dead (Darian) — Roundtable Hold",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/D,_Hunter_of_the_Dead",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8d/ER_NPC_Darian_%289.16%29.png/revision/latest?cb=20230510054128",
+          "kind": "screenshot",
+          "position": "50% 2%",
+          "width": 461,
+          "height": 820,
+          "label": "Roundtable Hold"
+        },
+        {
+          "file": "assets/img/characters/world/d_hunter_of_the_dead_2.webp",
+          "alt": "Official FromSoftware concept art of D in the interlocking gold-and-silver Twinned Armor",
+          "caption": "D, Hunter of the Dead — Official Twinned Armor Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/D,_Hunter_of_the_Dead",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/33/ER_Concept_Art_D.jpg/revision/latest?cb=20240819025450",
+          "kind": "official_art",
+          "position": "50% 18%",
+          "width": 604,
+          "height": 820,
+          "label": "Twinned Armor Concept"
+        }
+      ]
+    },
+    "devin_beholder_of_death": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/devin_beholder_of_death_1.webp",
+          "alt": "D, Beholder of Death sitting before the Valiant Gargoyle chamber in Siofra Aqueduct",
+          "caption": "D, Beholder of Death (Devin) — Siofra Aqueduct",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/D,_Beholder_of_Death",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/dd/ER_NPC_Devin_%28Siofra_Aqueduct%29_%281.1%29.png/revision/latest?cb=20230713023421",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 820,
+          "height": 820,
+          "label": "Siofra Aqueduct"
+        },
+        {
+          "file": "assets/img/characters/world/devin_beholder_of_death_2.webp",
+          "alt": "In-game emblem of the Inseparable Sword borne by D, Beholder of Death",
+          "caption": "Represented by Inseparable Sword",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Inseparable_Sword",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f3/ER_Icon_weapon_Inseparable_Sword.png/revision/latest?cb=20220411003932",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Inseparable Sword"
+        }
+      ]
+    },
+    "sorcerer_rogier": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/sorcerer_rogier_1.webp",
+          "alt": "Sorcerer Rogier standing beside the altar inside Stormveil Castle",
+          "caption": "Sorcerer Rogier — Stormveil Castle Chapel",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Sorcerer_Rogier",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/60/ER_NPC_Rogier_%28Stormveil%29_%289.16%29.png/revision/latest?cb=20230713021816",
+          "kind": "screenshot",
+          "position": "50% 4%",
+          "width": 461,
+          "height": 820,
+          "label": "Stormveil Chapel"
+        },
+        {
+          "file": "assets/img/characters/world/sorcerer_rogier_2.webp",
+          "alt": "Official FromSoftware concept art of Sorcerer Rogier in his Spellblade attire",
+          "caption": "Sorcerer Rogier — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Sorcerer_Rogier",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f9/ER_Concept_Art_Rogier.jpg/revision/latest?cb=20240819025659",
+          "kind": "official_art",
+          "position": "50% 4%",
+          "width": 466,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "dung_eater": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/dung_eater_1.webp",
+          "alt": "Dung Eater clad in scarred Omen Armor in the Roundtable Hold",
+          "caption": "The Loathsome Dung Eater — Roundtable Hold Invader Apparition",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Dung_Eater",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/44/ER_NPC_Dung_Eater_%28Roundtable_Hold%29_%281.1%29.png/revision/latest?cb=20230712224441",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820,
+          "label": "Roundtable Hold"
+        },
+        {
+          "file": "assets/img/characters/world/dung_eater_2.webp",
+          "alt": "Official FromSoftware concept art of Dung Eater wearing the Omen Armor and Sword of Milos",
+          "caption": "Dung Eater — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Dung_Eater",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9b/ER_Concept_Art_DungEater.jpg/revision/latest?cb=20240819025511",
+          "kind": "official_art",
+          "position": "50% 18%",
+          "width": 495,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "ensha": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/ensha_1.webp",
+          "alt": "Ensha of the Royal Remains leaning silently outside Sir Gideon Ofnir's study",
+          "caption": "Ensha of the Royal Remains — Roundtable Hold",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Ensha_of_the_Royal_Remains",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fd/ER_NPC_Ensha_%289.16%29.png/revision/latest?cb=20230510054711",
+          "kind": "screenshot",
+          "position": "50% 8%",
+          "width": 461,
+          "height": 820,
+          "label": "Roundtable Hold"
+        },
+        {
+          "file": "assets/img/characters/world/ensha_2.webp",
+          "alt": "Ensha of the Royal Remains invading inside the darkened Roundtable Hold",
+          "caption": "Ensha of the Royal Remains — Ambush in the Darkened Roundtable Hold",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Ensha_of_the_Royal_Remains",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/69/ER_Ensha_Invader.png/revision/latest?cb=20240212191415",
+          "kind": "screenshot",
+          "position": "50% 15%",
+          "width": 820,
+          "height": 820,
+          "label": "Roundtable Ambush"
+        }
+      ]
+    },
+    "master_hewg": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/master_hewg.webp",
+          "alt": "Smithing Master Hewg, the Misbegotten blacksmith chained in the Roundtable Hold",
+          "caption": "Smithing Master Hewg — Roundtable Hold Forge",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Smithing_Master_Hewg",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/48/ER_NPC_Closeup_Hewg.png/revision/latest?cb=20230710220234",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 500,
+          "height": 500
+        }
+      ]
+    },
+    "roderika": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/roderika_1.webp",
+          "alt": "Roderika, Spirit Tuner at the Roundtable Hold",
+          "caption": "Roderika, Spirit Tuner — Roundtable Hold",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Roderika,_Spirit_Tuner",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/39/ER_NPC_Roderika_%28Roundtable_Hold%29_%281.1%29.png/revision/latest?cb=20230510181654",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820,
+          "label": "Roundtable Hold"
+        },
+        {
+          "file": "assets/img/characters/world/roderika_2.webp",
+          "alt": "Close-up portrait of Roderika wearing her Crimson Hood",
+          "caption": "Roderika in her Crimson Hood — Stormhill Shack",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Roderika,_Spirit_Tuner",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9c/ER_NPC_Closeup_Roderika.png/revision/latest?cb=20230710220418",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 500,
+          "height": 500,
+          "label": "Stormhill Shack"
+        }
+      ]
+    },
+    "finger_reader_enia": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/finger_reader_enia_1.webp",
+          "alt": "Finger Reader Enia seated before the Two Fingers in the Roundtable Hold",
+          "caption": "Finger Reader Enia — Chamber of the Two Fingers",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Finger_Reader_Enia",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/86/ER_NPC_Closeup_Enia.png/revision/latest?cb=20230712224635",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 500,
+          "height": 500,
+          "label": "Roundtable Hold"
+        },
+        {
+          "file": "assets/img/characters/world/finger_reader_enia_2.webp",
+          "alt": "Full-figure model render of Finger Reader Enia with her staff",
+          "caption": "Finger Reader Enia — In-Game Model Render",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Finger_Reader_Enia",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/76/ER_Render_Enia.png/revision/latest?cb=20260115001045",
+          "kind": "official_art",
+          "position": "50% 20%",
+          "width": 579,
+          "height": 820,
+          "label": "Character Render"
+        }
+      ]
+    },
+    "twin_maiden_husks": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/twin_maiden_husks.webp",
+          "alt": "The Twin Maiden Husks seated together in the Roundtable Hold",
+          "caption": "The Twin Maiden Husks — Roundtable Hold",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Twin_Maiden_Husks",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/15/ER_NPC_Twin_Maiden_Husks_%281.1%29.png/revision/latest?cb=20230510180620",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "knight_vyke": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/knight_vyke_1.webp",
+          "alt": "Official Elden Ring poster art of Roundtable Knight Vyke wreathed in yellow flame",
+          "caption": "Roundtable Knight Vyke — Official Elden Ring Poster Artwork",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Vyke",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4e/VykePoster.png/revision/latest?cb=20230226233000",
+          "kind": "official_art",
+          "position": "50% 15%",
+          "width": 580,
+          "height": 820,
+          "label": "Official Key Art"
+        },
+        {
+          "file": "assets/img/characters/world/knight_vyke_2.webp",
+          "alt": "Roundtable Knight Vyke in combat inside the Lord Contender's Evergaol",
+          "caption": "Roundtable Knight Vyke — Lord Contender's Evergaol, Mountaintops of the Giants",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Vyke",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2d/ER_Vyke_Gaol.png/revision/latest?cb=20230601013319",
+          "kind": "screenshot",
+          "position": "50% 12%",
+          "width": 635,
+          "height": 820,
+          "label": "Lord Contender's Evergaol"
+        }
+      ]
+    },
+    "mad_tongue_alberich": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/mad_tongue_alberich.webp",
+          "alt": "Mad Tongue Alberich in his thorn-wreathed robes and pointed hat",
+          "caption": "Mad Tongue Alberich — Roundtable Hold Lower Hall",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Mad_Tongue_Alberich",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8e/ER_Mad_Tongue_Alberich_No_Aura.png/revision/latest?cb=20230613193902",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 462,
+          "height": 820
+        }
+      ]
+    },
+    "vargram_the_raging_wolf": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/vargram_the_raging_wolf.webp",
+          "alt": "Vargram the Raging Wolf clad in Raging Wolf Armor wielding the Godslayer's Greatsword",
+          "caption": "Vargram the Raging Wolf — Fortified Manor, Leyndell",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Vargram_the_Raging_Wolf",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/94/ER_Vargram_the_Raging_Wolf.png/revision/latest?cb=20230612213846",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 475,
+          "height": 820
+        }
+      ]
+    },
+    "errant_sorcerer_wilhelm": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/errant_sorcerer_wilhelm_1.webp",
+          "alt": "Errant Sorcerer Wilhelm wearing the Hierodas Glintstone Crown and travel robes",
+          "caption": "Errant Sorcerer Wilhelm — Fortified Manor, Leyndell",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Errant_Sorcerer_Wilhelm",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d0/ER_Errant_Sorcerer_Wilhelm.png/revision/latest?cb=20230612215716",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 459,
+          "height": 820,
+          "label": "Fortified Manor"
+        },
+        {
+          "file": "assets/img/characters/world/errant_sorcerer_wilhelm_2.webp",
+          "alt": "Official FromSoftware concept art of Errant Sorcerer Wilhelm",
+          "caption": "Errant Sorcerer Wilhelm — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Errant_Sorcerer_Wilhelm",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f9/ER_Concept_Art_Errant_Sorcerer_Wilhelm.png/revision/latest?cb=20260102085559",
+          "kind": "official_art",
+          "position": "50% 18%",
+          "width": 491,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "lionel_the_lionhearted": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/lionel_the_lionhearted_1.webp",
+          "alt": "Lionel the Lionhearted in bulbous dark iron plate and wide-brimmed helm",
+          "caption": "Lionel the Lionhearted — Summoned as Fia's Champion in Deeproot Depths",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Lionel_the_Lionhearted",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/05/ER_Fias_Lionel.png/revision/latest?cb=20240213203409",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820,
+          "label": "Fia's Champion"
+        },
+        {
+          "file": "assets/img/characters/world/lionel_the_lionhearted_2.webp",
+          "alt": "Official FromSoftware concept art of Lionel the Lionhearted's heavy armor",
+          "caption": "Lionel the Lionhearted — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Lionel_the_Lionhearted",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bb/ER_Concept_Art_Lionel_the_Lionhearted.png/revision/latest?cb=20251230054726",
+          "kind": "official_art",
+          "position": "50% 18%",
+          "width": 599,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "confessor_crepus": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/confessor_crepus.webp",
+          "alt": "In-game emblem of Crepus's Vial, relic of Head Confessor Crepus",
+          "caption": "Represented by Crepus's Vial",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Crepus's_Vial",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9e/ER_Icon_Talisman_Crepus%27s_Vial.png/revision/latest?cb=20220401205627",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "maidens_of_vyke_and_bernahl": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/maidens_of_vyke_and_bernahl_1.webp",
+          "alt": "Vyke's slain Finger Maiden seated within the Church of Inhibition",
+          "caption": "Vyke's Slain Finger Maiden — Church of Inhibition, Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Vyke's_Finger_Maiden",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/83/ER_Site_of_Grace_Church_of_Inhibition.png/revision/latest?cb=20230801183743",
+          "kind": "screenshot",
+          "position": "16% 42%",
+          "width": 820,
+          "height": 461,
+          "label": "Vyke's Finger Maiden"
+        },
+        {
+          "file": "assets/img/characters/world/maidens_of_vyke_and_bernahl_2.webp",
+          "alt": "In-game model render of Bernahl's Finger Maiden",
+          "caption": "Bernahl's Finger Maiden — Archived Character Model Render",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Bernahl's_Finger_Maiden",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2e/ER_Render_Bernahl%27s_Finger_Maiden.png/revision/latest?cb=20251126052614",
+          "kind": "official_art",
+          "position": "50% 12%",
+          "width": 694,
+          "height": 820,
+          "label": "Bernahl's Finger Maiden"
+        }
+      ]
+    }
+  }
+}

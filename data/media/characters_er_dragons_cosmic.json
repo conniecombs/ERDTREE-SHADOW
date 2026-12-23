@@ -1,0 +1,619 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Shadow — Ancient Dragons & Cosmic Bosses",
+    "policy": "Authentic Elden Ring / Shadow of the Erdtree in-game screenshots, official FromSoftware/Bandai Namco renders/art, and canonical in-game relics/statues only. Zero AI-generated artwork or fan art."
+  },
+  "entries": {
+    "godskin_apostles": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/godskin_apostle.webp",
+          "alt": "A tall, pale-robed Godskin Apostle wielding a twinblade stitched in godskin leather",
+          "caption": "Godskin Apostle — elongated disciple of the Gloam-Eyed Queen clad in stitched smooth skin and wielding black flame.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godskin_Apostle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/41/ER_Render_Godskin_Apostle.png/revision/latest?cb=20260118004323",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 759,
+          "height": 820,
+          "label": "Godskin Apostle"
+        },
+        {
+          "file": "assets/img/characters/royals/godskin_noble.webp",
+          "alt": "A hulking Godskin Noble bearing a Godskin Stitcher rapier and bloated apron of stitched skin",
+          "caption": "Godskin Noble — elder, Crucible-touched servant of Destined Death bearing a reptilian tail beneath pale robes.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godskin_Noble",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a0/ER_Godskin_Noble_Liurnia.jpeg/revision/latest?cb=20230320204903",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 508,
+          "height": 820,
+          "label": "Godskin Noble"
+        }
+      ]
+    },
+    "maliketh": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/maliketh_gurranq.webp",
+          "alt": "Gurranq, Beast Clergyman hooded in dark robes inside Caelid's Bestial Sanctum",
+          "caption": "Gurranq, Beast Clergyman — Maliketh's penitent guise devouring Deathroot to atone for the stolen Rune of Death.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gurranq,_Beast_Clergyman",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/ba/ER_NPC_Gurranq_%281.1%29.png/revision/latest?cb=20230710222640",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820,
+          "label": "Gurranq, Beast Clergyman"
+        },
+        {
+          "file": "assets/img/characters/royals/maliketh_black_blade.webp",
+          "alt": "Maliketh, the Black Blade leaping forward wielding the flaming crimson-black Destined Death blade",
+          "caption": "Maliketh, Queen Marika's shadowbound beast and keeper of Destined Death atop Crumbling Farum Azula.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Maliketh,_the_Black_Blade",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a3/ER_Maliketh_Phase_2.png/revision/latest?cb=20230703184322",
+          "kind": "screenshot",
+          "position": "55% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Maliketh, the Black Blade"
+        }
+      ]
+    },
+    "placidusax": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/placidusax.webp",
+          "alt": "Dragonlord Placidusax hovering in meditation above the storm beyond time in Farum Azula",
+          "caption": "Dragonlord Placidusax, the two-headed Ancient Dragon Elden Lord awaiting the return of his fled god beyond time.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dragonlord_Placidusax",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d1/Dragonlord-placidusax-boss-elden-ring.jpg/revision/latest?cb=20220404163816",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 550,
+          "height": 820
+        }
+      ]
+    },
+    "fortissax": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/fortissax.webp",
+          "alt": "Lichdragon Fortissax unleashing golden-black death lightning within Godwyn's Deathbed Dream",
+          "caption": "Lichdragon Fortissax, noble four-winged ancient dragon corrupted by deathblight while fighting for his friend Godwyn.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Lichdragon_Fortissax",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3c/ER_Lichdragon_Fortissax.png/revision/latest?cb=20230520213026",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 711,
+          "height": 820
+        }
+      ]
+    },
+    "lansseax": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/lansseax.webp",
+          "alt": "Ancient Dragon Lansseax descending onto the golden plains of Altus Plateau",
+          "caption": "Ancient Dragon Lansseax, sister of Fortissax who took human form to commune with Leyndell's dragon cult knights.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Dragon_Lansseax",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/45/ER_Ancient_Dragon_Lansseax.png/revision/latest?cb=20230520202924",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 712,
+          "height": 820
+        }
+      ]
+    },
+    "gransax": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/gransax.webp",
+          "alt": "The colossal petrified corpse of Ancient Dragon Gransax draped across Leyndell, Royal Capital",
+          "caption": "Ancient Dragon Gransax, whose cataclysmic assault breached Leyndell's walls and began the War of the Ancient Dragons.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Dragon_Gransax",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f5/ER_Object_Ancient_Dragon_Gransax01.png/revision/latest?cb=20250224052646",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "greyoll": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/greyoll.webp",
+          "alt": "Elder Dragon Greyoll lying immobile in Dragonbarrow, decayed by scarlet rot",
+          "caption": "Elder Dragon Greyoll, titanic mother of all modern drakes, crippled in Caelid's Dragonbarrow.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Elder_Dragon_Greyoll",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/76/ER_Greyoll.png/revision/latest?cb=20230611210337",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "borealis": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/borealis.webp",
+          "alt": "Borealis the Freezing Fog emerging from a whiteout blizzard on the Freezing Lake",
+          "caption": "Borealis the Freezing Fog, frost-armored dragon ruling the frozen lake of the Mountaintops of the Giants.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Borealis_the_Freezing_Fog",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fa/ER_Borealis_the_Freezing_Fog.png/revision/latest?cb=20230611205554",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "ekzykes": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/ekzykes.webp",
+          "alt": "Decaying Ekzykes encrusted with pale scarlet rot growths along the Caelid Highway",
+          "caption": "Decaying Ekzykes, a dragon consumed by Caelid's scarlet rot who exhales clouds of lethal crimson decay.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Decaying_Ekzykes",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/94/ER_Decaying_Ekzykes.png/revision/latest?cb=20230611204444",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "smarag": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/smarag.webp",
+          "alt": "Glintstone Dragon Smarag bristling with blue glintstone crystals in Liurnia of the Lakes",
+          "caption": "Glintstone Dragon Smarag, mutated by devouring Raya Lucarian sorcerers and guarding the Academy Glintstone Key.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Dragon_Smarag",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6d/ER_Glintstone_Dragon_Smarag.png/revision/latest?cb=20230611195154",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "adula": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/adula.webp",
+          "alt": "Glintstone Dragon Adula guarding the Moonlight Altar outside the Cathedral of Manus Celes",
+          "caption": "Glintstone Dragon Adula, sworn knightly dragon of Lunar Princess Ranni who wields a colossal glintstone moonblade.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Glintstone_Dragon_Adula",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b8/ER_Glintstone_Dragon_Adula.png/revision/latest?cb=20230611200939",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "agheel": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/agheel.webp",
+          "alt": "Flying Dragon Agheel descending in flames upon the waters of Agheel Lake in Limgrave",
+          "caption": "Flying Dragon Agheel, dread fire-breathing drake revered by scorched worshippers in Limgrave's marshes.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Flying_Dragon_Agheel",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/ca/ER_Flying_Dragon_Agheel.png/revision/latest?cb=20230611183838",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "fire_giant": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/fire_giant_phase1.webp",
+          "alt": "The last surviving Fire Giant brandishing a massive iron dish on the Mountaintops",
+          "caption": "The last Fire Giant, cursed by Queen Marika to tend the Flame of Ruin upon the snowy peaks forever.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fire_Giant",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/41/ER_Fire_Giant.png/revision/latest?cb=20241027153520",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461,
+          "label": "Last Fire Giant"
+        },
+        {
+          "file": "assets/img/characters/royals/fire_giant_fell_god.webp",
+          "alt": "The burning eye of the Fell God opening across the Fire Giant's chest in phase two",
+          "caption": "Awakening of the Fell God's fiery visage across the Fire Giant's torso after sacrificing his splintered leg.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fire_Giant",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/27/ER_One-Eyed_God_Awakened.png/revision/latest?cb=20240615234827",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Eye of the Fell God"
+        }
+      ]
+    },
+    "astel": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/astel_naturalborn.webp",
+          "alt": "Astel, Naturalborn of the Void suspended like a cosmic skeletal dragonfly in the starlit cavern",
+          "caption": "Astel, Naturalborn of the Void — malformed star that leveled an Eternal City and stole away its sky.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Astel,_Naturalborn_of_the_Void",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/93/ER_Astel%2C_Naturalborn_of_the_Void.png/revision/latest?cb=20230610202105",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461,
+          "label": "Naturalborn of the Void"
+        },
+        {
+          "file": "assets/img/characters/royals/astel_stars.webp",
+          "alt": "Astel, Stars of Darkness glowing with violet gravity rings inside the Yelough Anix Tunnel",
+          "caption": "Astel, Stars of Darkness — cosmic kin of the Naturalborn lurking deep within the Consecrated Snowfield.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Astel,_Stars_of_Darkness",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/80/ER_Astel%2C_Stars_of_Darkness.png/revision/latest?cb=20230610203017",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461,
+          "label": "Stars of Darkness"
+        }
+      ]
+    },
+    "regal_ancestor_spirit": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/regal_ancestor_spirit.webp",
+          "alt": "Regal Ancestor Spirit bounding across the cavern with luminous azure antlers and mist",
+          "caption": "The Regal Ancestor Spirit of Nokron — a spectral horned sovereign embodying a cycle of budding life beyond the Erdtree.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Regal_Ancestor_Spirit",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e3/ER_Regal_Ancestor_Spirit.png/revision/latest?cb=20230601181957",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "dragonkin_soldier": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/dragonkin_soldier.webp",
+          "alt": "Dragonkin Soldier of Nokstella kneeling beneath the giant throne of Ainsel River",
+          "caption": "Dragonkin Soldier of Nokstella, an Eternal City experiment that never attained true dragonhood and channels frozen lightning.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dragonkin_Soldier",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1d/ER_Dragonkin_Soldier_Ainsel_River.png/revision/latest?cb=20230531194817",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "mimic_tear": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/mimic_tear.webp",
+          "alt": "A liquid-silver humanoid Mimic Tear standing armed inside the halls of Nokron, Eternal City",
+          "caption": "Mimic Tear in humanoid form — Eternal City silver-tear progeny forged to mirror champions and birth an artificial Lord.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mimic_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d0/ER_Silver_Tear_Mimic.png/revision/latest?cb=20230719182058",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 618,
+          "height": 820,
+          "label": "Mimic Form"
+        },
+        {
+          "file": "assets/img/characters/royals/mimic_tear_core.webp",
+          "alt": "An amorphous swirling mercury-like Silver Tear lifeform",
+          "caption": "The primordial liquid Silver Tear form before mimicking the flesh, armor, and armaments of its challenger.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mimic_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fc/ER_Render_Silver_Tear.png/revision/latest?cb=20251224030727",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 820,
+          "label": "Silver Tear Core"
+        }
+      ]
+    },
+    "twinbird_deathbirds": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/death_rite_bird.webp",
+          "alt": "A skeletal Death Rite Bird wreathed in pale blue ghostflame wings",
+          "caption": "Death Rite Bird — winged funerary keeper of ghostflame spawned from the ancient Twinbird.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Death_Rite_Bird",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ae/DRB_-_Ghostflame_Ignition.png/revision/latest?cb=20230406211939",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461,
+          "label": "Death Rite Bird"
+        },
+        {
+          "file": "assets/img/characters/royals/twinbird_emblem.webp",
+          "alt": "Twinbird Kite Shield bearing red and blue heraldry of the unseen Twinbird",
+          "caption": "Represented by the Twinbird Kite Shield — sacred heraldry depicting the envoy of an outer god and mother of Deathbirds.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Twinbird_Kite_Shield",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_Icon_shield_Twinbird_Kite_Shield.png/revision/latest?cb=20220411002400",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Twinbird Emblem"
+        }
+      ]
+    },
+    "great_wyrm_theodorix": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/great_wyrm_theodorix.webp",
+          "alt": "Great Wyrm Theodorix crawling across the frozen riverbed of the Consecrated Snowfield",
+          "caption": "Great Wyrm Theodorix, once a troll war hero of the War against the Giants who succumbed to Dragon Communion.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/File:ER_Great_Wyrm_Theodorix.png",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/66/ER_Great_Wyrm_Theodorix.png/revision/latest?cb=20230602174756",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "magma_wyrm_makar": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/magma_wyrm_makar.webp",
+          "alt": "Magma Wyrm Makar spewing molten lava in the Ruin-Strewn Precipice",
+          "caption": "Magma Wyrm Makar, former Dragon Communion devotee cursed into a crawling wyrm guarding the ascent to Altus Plateau.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/File:ER_Magma_Wyrm_Makar.png",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6a/ER_Magma_Wyrm_Makar.png/revision/latest?cb=20230602173636",
+          "kind": "screenshot",
+          "position": "68% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "flying_dragon_greyll": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/flying_dragon_greyll.webp",
+          "alt": "Flying Dragon Greyll perched across Farum Greatbridge in Caelid's Dragonbarrow",
+          "caption": "Flying Dragon Greyll, fierce red-scaled drake defending the greatbridge below the Bestial Sanctum.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Flying_Dragon_Greyll",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/ca/ER_Flying_Dragon_Greyll.png/revision/latest?cb=20230611201724",
+          "kind": "screenshot",
+          "position": "85% 48%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "jagged_peak_drakes": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/jagged_peak_drakes.webp",
+          "alt": "A lightning-scarred Jagged Peak Drake rearing upright and breathing fire into the storm clouds",
+          "caption": "Jagged Peak Drake — fierce modern drake battling for dominance along the volcanic slopes toward Bayle the Dread.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Jagged_Peak_Drake",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/55/ER_Boss_Jagged_Peak_Drake_%28bottom%29_2.jpg/revision/latest?cb=20250106034347",
+          "kind": "screenshot",
+          "position": "55% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "red_wolf_of_radagon": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/red_wolf_of_radagon.webp",
+          "alt": "Red Wolf of Radagon summoning a glowing blue glintstone blade in its jaws",
+          "caption": "Red Wolf of Radagon, crimson-maned beast champion left behind at Raya Lucaria Academy after Radagon's departure.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Red_Wolf_of_Radagon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/43/ER_Red_Wolf_of_Radagon.png/revision/latest?cb=20230528122108",
+          "kind": "screenshot",
+          "position": "58% 30%",
+          "width": 692,
+          "height": 820
+        }
+      ]
+    },
+    "demi_human_queens_lands_between": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/demi_human_queen_gilika.webp",
+          "alt": "Demi-Human Queen Gilika looming in tattered robes with her glintstone staff",
+          "caption": "Demi-Human Queen Gilika of the Lux Ruins — towering matriarch gifted sorcerous staves during peaceful accords.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Demi-Human_Queen_Gilika",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/df/ER_Demihuman_Queen_Gilika.png/revision/latest?cb=20230528184837",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 708,
+          "height": 820,
+          "label": "Queen Gilika"
+        },
+        {
+          "file": "assets/img/characters/royals/demi_human_queen_maggie.webp",
+          "alt": "Demi-Human Queen Maggie channeling sorcery outside Hermit Village on Mt. Gelmir",
+          "caption": "Demi-Human Queen Maggie of Mt. Gelmir, matriarch presiding near the resting place of Primeval Sorcerer Azur.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Demi-Human_Queen_Maggie",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b5/ER_Demihuman_Queen_Maggie.png/revision/latest?cb=20230528190254",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 462,
+          "height": 820,
+          "label": "Queen Maggie"
+        }
+      ]
+    },
+    "black_blade_kindred_and_gargoyles": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/black_blade_kindred.webp",
+          "alt": "Black Blade Kindred standing sentinel in black corpse-wax armor outside the Bestial Sanctum",
+          "caption": "Black Blade Kindred — supreme gargoyle champion serving Maliketh with Destined Death-infused armaments.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Blade_Kindred",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1e/ER_Black_Blade_Kindred_Bestial_Sanctum.png/revision/latest?cb=20230611171337",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 691,
+          "height": 820,
+          "label": "Black Blade Kindred"
+        },
+        {
+          "file": "assets/img/characters/royals/valiant_gargoyle.webp",
+          "alt": "A towering Valiant Gargoyle patched in golden corpse-wax wielding a greatsword",
+          "caption": "Valiant Gargoyle — stone-and-wax sentinel guarding the thresholds of Leyndell and Nokron's aqueduct.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Valiant_Gargoyle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/ba/ER_Leyndell_Royal_Capital_Valiant_Gargoyle.jpg/revision/latest?cb=20230415132616",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 714,
+          "height": 820,
+          "label": "Valiant Gargoyle"
+        }
+      ]
+    },
+    "tree_sentinels": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/tree_sentinel.webp",
+          "alt": "A heavily gilded Tree Sentinel astride an armored warhorse wielding a golden halberd",
+          "caption": "Tree Sentinel — living rampart of the Erdtree clad in golden barding and sworn to guard the capital's approaches.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Tree_Sentinel",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cf/ER_Tree_Sentinel_w_Greatshield.jpg/revision/latest?cb=20230316224132",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 595,
+          "height": 820,
+          "label": "Tree Sentinel"
+        },
+        {
+          "file": "assets/img/characters/royals/draconic_tree_sentinel.webp",
+          "alt": "A Draconic Tree Sentinel clad in malformed dragon armor channeling red lightning",
+          "caption": "Draconic Tree Sentinel — elite guardian who forged armor from ancient dragon scales after Gransax's assault.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Draconic_Tree_Sentinel",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/be/ER_Draconic_Tree_Sentinel_Farum_Azula.png/revision/latest?cb=20240220021338",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 807,
+          "height": 807,
+          "label": "Draconic Tree Sentinel"
+        }
+      ]
+    },
+    "nights_cavalry": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/nights_cavalry.webp",
+          "alt": "A black-armored Night's Cavalry rider atop a funeral steed holding a glaive",
+          "caption": "Night's Cavalry — dark riders once led by the Fell Omen who stalk the Lands Between only under cover of night.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Night%27s_Cavalry",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8d/Night%27s_Cavalry_Glaive.png/revision/latest?cb=20230411051140",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 819
+        }
+      ]
+    },
+    "leonard_radahns_steed": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/leonard.webp",
+          "alt": "Leonard, Starscourge Radahn's tiny gaunt chestnut horse standing beneath the towering general",
+          "caption": "Leonard, Radahn's cherished childhood steed for whom the demigod mastered gravitational magic so he would never abandon him.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Leonard",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0a/ER_Leonard.png/revision/latest?cb=20240422030031",
+          "kind": "screenshot",
+          "position": "78% 45%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    }
+  }
+}

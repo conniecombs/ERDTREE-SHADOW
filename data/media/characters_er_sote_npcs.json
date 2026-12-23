@@ -1,0 +1,729 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Shadow — Miquella's Followers & Realm of Shadow NPCs",
+    "policy": "Authentic Elden Ring / Shadow of the Erdtree in-game screenshots, official FromSoftware/Bandai Namco renders/art, and canonical in-game relics/statues only. Zero AI-generated artwork or fan art."
+  },
+  "entries": {
+    "leda": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/leda.webp",
+          "alt": "Needle Knight Leda wearing her Oathseeker golden-white surcoat and knightly helm",
+          "caption": "Needle Knight Leda, devoted leader of Miquella's followers in the Realm of Shadow whose zeal turns perilous once Miquella's rune shatters.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Needle_Knight_Leda",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/30/ER_NPC_Leda.png/revision/latest?cb=20240701161414",
+          "kind": "screenshot",
+          "position": "62% 18%",
+          "width": 819,
+          "height": 820
+        }
+      ]
+    },
+    "ansbach": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/ansbach.webp",
+          "alt": "Sir Ansbach clad in dark Pureblood robes and the bearded Wise Man's Mask",
+          "caption": "Sir Ansbach, elder commander of the Pureblood Knights who unravels Miquella's designs for Lord Mohg's remains.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sir_Ansbach",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/78/ER_NPC_Ansbach.png/revision/latest?cb=20240701161039",
+          "kind": "screenshot",
+          "position": "68% 18%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "freyja": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/freyja.webp",
+          "alt": "Redmane Freyja in her gilded lion-crest helm and crimson Redmane cloak",
+          "caption": "Redmane Freyja, former gladiator and loyal warrior of General Radahn guided to the Land of Shadow by Miquella.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Redmane_Freyja",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a5/ER_NPC_Freyja_2.png/revision/latest?cb=20240728095056",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 442,
+          "height": 820
+        }
+      ]
+    },
+    "thiollier": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/thiollier.webp",
+          "alt": "Thiollier in his pale silver mask and midnight-violet garments",
+          "caption": "Thiollier, soft-spoken connoisseur of poisons and velvet-sleep devotee seeking the voice of St. Trina.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Thiollier",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e4/ER_NPC_Thiollier_2.png/revision/latest?cb=20240728092845",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 418,
+          "height": 820
+        }
+      ]
+    },
+    "moore": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/moore.webp",
+          "alt": "Moore clad in heavy verdigris plate armor beside the Main Gate Cross",
+          "caption": "Moore, gentle merchant in verdigris armor scavenging the Land of Shadow to care for his adopted kindred.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Moore",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/28/ER_NPC_Moore.png/revision/latest?cb=20240728093850",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 664,
+          "height": 808,
+          "label": "Moore"
+        },
+        {
+          "file": "assets/img/characters/royals/forager_brood.webp",
+          "alt": "A peaceful Kindred of Rot Forager Brood crouching among the plains of the Realm of Shadow",
+          "caption": "One of the Forager Brood — abandoned Kindred of Rot befriended by Moore who share rare crafting cookbooks.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Forager_Brood",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/dc/ER_NPC_Forager_Brood.png/revision/latest?cb=20240701161316",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 819,
+          "height": 820,
+          "label": "Forager Brood"
+        }
+      ]
+    },
+    "hornsent": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/hornsent.webp",
+          "alt": "Hornsent wearing the braided caterpillar mask and tattered robes of Belurat",
+          "caption": "The Hornsent — vengeful survivor of Messmer's purge following Miquella in hopes of redressing his people's slaughter.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Hornsent_(NPC)",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/de/ER_NPC_Hornsent_2.png/revision/latest?cb=20240728094625",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 459,
+          "height": 820
+        }
+      ]
+    },
+    "dryleaf_dane": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/dryleaf_dane.webp",
+          "alt": "Dryleaf Dane wearing his broad woven hat and pale monk's tunic",
+          "caption": "Dryleaf Dane, silent martial ascetic of the Dryleaf Sect who tests challengers with barehanded hand-to-hand arts.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dryleaf_Dane",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b2/ER_NPC_Dane.png/revision/latest?cb=20240701161233",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 819,
+          "height": 820
+        }
+      ]
+    },
+    "dryleaf_sect": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/dryleaf_sect_emblem.webp",
+          "alt": "Dryleaf Seal sacred talisman representing the ascetic Dryleaf Sect monk lineage",
+          "caption": "Represented by the Dryleaf Seal — sacred emblem of the ascetic Dryleaf Sect who forsook orthodoxy when the Erdtree's leaves dried.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dryleaf_Seal",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0c/ER_Icon_Weapon_Dryleaf_Seal.png/revision/latest?cb=20240624171740",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "hornsent_grandam": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/hornsent_grandam.webp",
+          "alt": "The Hornsent Grandam seated behind Belurat's storeroom veiled in horned ceremonial vestments",
+          "caption": "Hornsent Grandam, aged Empyrean seer of Belurat who curses Queen Marika's strumpet progeny and prepares scorpion stew.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Hornsent_Grandam",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/96/ER_NPC_Hornsent_Grandam.png/revision/latest?cb=20240701161342",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 819,
+          "height": 820
+        }
+      ]
+    },
+    "igon": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/igon.webp",
+          "alt": "Drake Warrior Igon in his battered drake-hunter rags along the road to Jagged Peak",
+          "caption": "Drake Warrior Igon, maimed dragon hunter consumed by a thunderous vow to pierce Bayle the Dread's hide.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Igon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6b/ER_NPC_Igon.png/revision/latest?cb=20240701161358",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 819,
+          "height": 820
+        }
+      ]
+    },
+    "florissax": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/florissax.webp",
+          "alt": "The Dragon Communion Priestess standing in dragon-scaled drake form before the Grand Altar",
+          "caption": "Ancient Dragon Florissax, Dragonlord Placidusax's devoted priestess who took mortal form to guide Dragon Communion warriors against Bayle.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dragon_Communion_Priestess",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/15/ER_NPC_Dragon_Communion_Priestess.png/revision/latest?cb=20240701161316",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 819,
+          "height": 820
+        }
+      ]
+    },
+    "count_ymir": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/count_ymir_priest.webp",
+          "alt": "Count Ymir enthroned inside the Cathedral of Manus Metyr cradling a pale finger-creeper",
+          "caption": "Count Ymir, High Priest of Manus Metyr and former mentor to Rellana, obsessed with becoming a true Mother of Fingers.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Count_Ymir",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d1/ER_NPC_Ymir.png/revision/latest?cb=20240701161453",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 819,
+          "height": 820,
+          "label": "High Priest Ymir"
+        },
+        {
+          "file": "assets/img/characters/royals/count_ymir_boss.webp",
+          "alt": "Ymir, Mother of Fingers conjuring glinting finger sorceries within the Cathedral",
+          "caption": "Count Ymir confronting the Tarnished as self-proclaimed Mother of Fingers after Metyr's defeat.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Count_Ymir",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ad/ER_Boss_Ymir%2C_Mother_of_Fingers.png/revision/latest?cb=20240826005539",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Mother of Fingers"
+        }
+      ]
+    },
+    "jolan": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/jolan.webp",
+          "alt": "Swordhand of Night Jolán standing guard in pitch-black plate armor inside Manus Metyr",
+          "caption": "Swordhand of Night Jolán, stern gaol-born sentinel serving Count Ymir with a lightless blade of night.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Jol%C3%A1n,_Swordhand_of_Night",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/64/ER_NPC_Jolan.png/revision/latest?cb=20240701161407",
+          "kind": "screenshot",
+          "position": "78% 18%",
+          "width": 819,
+          "height": 820
+        }
+      ]
+    },
+    "anna": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/anna.webp",
+          "alt": "Swordhand of Night Anna invading in dark night-forged armor with the Claws of Night",
+          "caption": "Swordhand of Night Anna, Jolán's silent younger sister turned into a lifeless puppet by Count Ymir.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Swordhand_of_Night_Anna",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/3f/ER_Invader_Swordhand_of_Night_Anna.png/revision/latest?cb=20240826001341",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "queelign": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/queelign.webp",
+          "alt": "Fire Knight Queelign in scarlet crusader robes and pointed metallic helm",
+          "caption": "Fire Knight Queelign, fanatical spear-wielding crusader of Messmer the Impaler seeking the grace of light.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fire_Knight_Queelign",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1d/ER_Character_Fire_Knight_Queelign_Profile.png/revision/latest?cb=20240824002721",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 521,
+          "height": 820
+        }
+      ]
+    },
+    "nanaya": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/nanaya.webp",
+          "alt": "The mummified seated remains of Lady Nanaya holding vigil inside the darkened attic of Midra's Manse",
+          "caption": "Lady Nanaya's silent, veiled remains seated inside Midra's Manse, clutching the relic of her whispered command to endure.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Nanaya",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f3/ER_Character_Nanaya.png/revision/latest?cb=20240701160947",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 818,
+          "height": 820
+        }
+      ]
+    },
+    "fire_knight_hilde": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/fire_knight_hilde.webp",
+          "alt": "Spirit Ash of Fire Knight Hilde, scholar and sage of Messmer's crusading order",
+          "caption": "Represented by Fire Knight Hilde's Spirit Ash — scholarly guardian of the Shadow Keep's Specimen Storehouse.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fire_Knight_Hilde",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/ce/ER_Icon_Ash_Fire_Knight_Hilde.png/revision/latest?cb=20240624172202",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "fire_knights_salza_kood_wego": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/fire_knights_vanguard.webp",
+          "alt": "A crimson-cloaked Fire Knight of Messmer's elite noble vanguard wielding flame sorceries",
+          "caption": "Fire Knights of Messmer's crusade — noble exiles led by Captain Kood and Chief Sage Salza inside Shadow Keep.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fire_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/18/Fire_Knight.jpg/revision/latest?cb=20240918004850",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Fire Knights (Kood & Salza)"
+        },
+        {
+          "file": "assets/img/characters/royals/fire_knight_wego.webp",
+          "alt": "Fire Knight Elder Wego wearing the Death Mask Helm and summoning spirits of Messmer's flame",
+          "caption": "Elder Wego, veteran Fire Knight who kept vigil over the spirits of fallen crusaders in the Shadow Keep.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fire_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fd/SOTE_Enemy_Fire_Knight_Elder_01.png/revision/latest?cb=20250928043932",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820,
+          "label": "Elder Wego"
+        }
+      ]
+    },
+    "black_knights_andreas_huw": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/black_knight_andreas.webp",
+          "alt": "Black Knight Commander Andreas in blackened plate wielding a Black Steel Greathammer and Greatshield",
+          "caption": "Black Knight Commander Andreas, first leader of Messmer's Black Knights who rebelled upon learning of his lord's serpentine nature.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/11/ER_Render_Black_Knight_Great_Hammer.png/revision/latest?cb=20260113061905",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820,
+          "label": "Commander Andreas"
+        },
+        {
+          "file": "assets/img/characters/royals/black_knight_huw.webp",
+          "alt": "Black Knight Captain Huw armed with the sacred Black Steel Twinblade",
+          "caption": "Knight-Captain Huw, son of Andreas and celebrated champion of Messmer's vanguard armed with a Black Steel Twinblade.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Black_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2e/ER_Render_Black_Knight_Twinblade.png/revision/latest?cb=20260113061936",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820,
+          "label": "Captain Huw"
+        }
+      ]
+    },
+    "demi_human_yosh": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/demi_human_yosh.webp",
+          "alt": "Demi-Human Swordsman Yosh crouching with a glowing glintstone star-lined katana",
+          "caption": "Demi-Human Swordsman Yosh, agile apprentice of Swordmaster Onze who mastered glintstone swordsmanship.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Demi-Human_Swordsman",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6c/ER_Enemy_Demi-Human_Swordsman.png/revision/latest?cb=20240823234947",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 746,
+          "height": 746
+        }
+      ]
+    },
+    "rakshasa": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/rakshasa.webp",
+          "alt": "Rakshasa clad in blood-red segmented armor gripping Rakshasa's Great Katana",
+          "caption": "Rakshasa, relentless warrior of the Eastern Nameless Mausoleum bound to cut down and devour all in her path.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rakshasa",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f6/ER_Render_Rakshasa.png/revision/latest?cb=20251129044642",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 729,
+          "height": 820
+        }
+      ]
+    },
+    "red_bear": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/red_bear.webp",
+          "alt": "Red Bear standing inside the Northern Nameless Mausoleum wearing the horned bear-pelt helm and Iron Rivet armor",
+          "caption": "Red Bear, ferocious warrior of the Northern Nameless Mausoleum who shed humanity in devotion to the Great Red Bears.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fextralife)",
+          "source_url": "https://eldenring.wiki.fextralife.com/Red+Bear",
+          "original_url": "https://static0.fextralifeimages.com/file/eldenring/2/24/Mr-teddy.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 300,
+          "height": 169
+        }
+      ]
+    },
+    "dancer_of_ranah": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/dancer_of_ranah.webp",
+          "alt": "Dancer of Ranah spinning in crimson silk veils with twin curved dancing blades",
+          "caption": "Dancer of Ranah, flame-veiled sword dancer preserving a burning tradition inside the Southern Nameless Mausoleum.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Dancer_of_Ranah",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/85/ER_Boss_Dancer_of_Ranah.png/revision/latest?cb=20240818190504",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 612,
+          "height": 820
+        }
+      ]
+    },
+    "blackgaol_knight": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/blackgaol_knight.webp",
+          "alt": "The Blackgaol Knight in heavy iron Armor of Solitude holding a massive greatsword",
+          "caption": "Knight of the Solitary Gaol, nameless champion of the Western Nameless Mausoleum who casts aside all hesitation.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Knight_of_the_Solitary_Gaol",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a9/ER_Boss_Blackgaol_Knight_profile.png/revision/latest?cb=20240822042249",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "ancient_dragon_man": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/ancient_dragon_man.webp",
+          "alt": "Ancient Dragon-Man wielding the Dragon-Hunter's Great Katana inside Dragon's Pit",
+          "caption": "Ancient Dragon-Man, fierce Dragon Communion sentinel testing all challengers seeking passage toward Jagged Peak.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ancient_Dragon-Man",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7e/ER_Boss_Ancient-Dragon_Man_3.png/revision/latest?cb=20240819193747",
+          "kind": "screenshot",
+          "position": "62% 10%",
+          "width": 629,
+          "height": 820
+        }
+      ]
+    },
+    "logur": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/logur.webp",
+          "alt": "Logur, the Beast Claw prowling through the forest glade of Gravesite Plain",
+          "caption": "Logur, the Beast Claw — feral hunter stalking the woods east of Gravesite Plain with savage beast claws.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Logur,_the_Beast_Claw",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c0/SOTE_Character_Logur%2C_the_Beast_Claw01.png/revision/latest?cb=20250224051209",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "moonrithyll": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/moonrithyll.webp",
+          "alt": "Moonrithyll, Carian Knight's stern noble visage beneath her silver-brown hair",
+          "caption": "Moonrithyll, devoted Carian Knight who followed Rellana into the Realm of Shadow to guard Castle Ensis.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Moonrithyll,_Carian_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/70/SE_Character_Face_Moonrithyll%2C_Carian_Knight.png/revision/latest?cb=20251127054326",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 571,
+          "height": 641
+        }
+      ]
+    },
+    "hornsent_potentates": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/hornsent_potentates.webp",
+          "alt": "A Hornsent Greater Potentate wearing a caterpillar mask and hoisting a massive cleaver",
+          "caption": "Hornsent Greater Potentate — masked butcher of Bonny Village who oversaw the gruesome jar-saint rituals.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Greater_Potentate",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/43/ER_Enemy_Greater_Potentate.png/revision/latest?cb=20240912011452",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 568,
+          "height": 568
+        }
+      ]
+    },
+    "taylew": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/taylew.webp",
+          "alt": "Taylew the Golem Smith, colossal stone forge-construct bearing an anvil hammer",
+          "caption": "Taylew the Golem Smith — primeval smithing construct enshrined at the altar of Taylew's Ruined Forge.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Golem_Smith",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/93/ER_Enemy_Forge_Golem1.png/revision/latest?cb=20240824222533",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 783,
+          "height": 783
+        }
+      ]
+    },
+    "ornis": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/ornis.webp",
+          "alt": "Divine Bird Warrior Ornis clad in resplendent golden feathered armor and avian helm",
+          "caption": "Divine Bird Warrior Ornis, legendary founder of the Horned Warriors who first invoked the celestial divine bird.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Divine_Bird_Warrior",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/97/ER_Render_Divine_Bird_Warrior.png/revision/latest?cb=20251223001407",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "madding_hand": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/madding_hand.webp",
+          "alt": "The Madding Hand zealot with madness-seared eyes roaming the Abyssal Woods",
+          "caption": "The Madding Hand — vengeance-crazed Abyssal Woods zealot wielding the frenzied hand-to-hand art of despair.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Madding_Hand",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/45/SE_Character_Face_Madding_Hand.png/revision/latest?cb=20251127054324",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 573,
+          "height": 573
+        }
+      ]
+    },
+    "sanguine_noble_nataan": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/sanguine_noble_nataan.webp",
+          "alt": "Sanguine Noble Nataan in crimson-trimmed black assassin vestments",
+          "caption": "Sanguine Noble Nataan, blood-sworn noble of Lord Mohg who pursued Ansbach and Miquella into the Realm of Shadow.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Sanguine_Noble",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/33/ER_Enemy_Sanguine_Noble.png/revision/latest?cb=20240208050205",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 809,
+          "height": 809
+        }
+      ]
+    },
+    "crucible_knight_devonia": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/crucible_knight_devonia.webp",
+          "alt": "Crucible Knight Devonia standing vigil in bronze Crucible armor wielding Devonia's Hammer",
+          "caption": "Crucible Knight Devonia, eldest of Godfrey's Crucible Knights who journeyed to the Ancient Ruins of Rauh to seek the Crucible's origin.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Crucible_Knight_Devonia",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/41/ER_NPC_Devonia.png/revision/latest?cb=20240809005647",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 608,
+          "height": 820
+        }
+      ]
+    },
+    "spellmachinist_rabbath": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/spellmachinist_rabbath.webp",
+          "alt": "Rabbath's Cannon representing the unseen sorcerer-engineer Spellmachinist Rabbath",
+          "caption": "Represented by Rabbath's Cannon — glintstone-guided siege cannon engineered by the eccentric Spellmachinist Rabbath.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rabbath%27s_Cannon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/70/ER_Icon_Weapon_Rabbath%27s_Cannon.png/revision/latest?cb=20240624171747",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "yuri_beloved_child": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/yuri_beloved_child.webp",
+          "alt": "Cherishing Fingers sorcery icon depicting protective stone fingers rising around a weathered gravestone",
+          "caption": "Represented by Cherishing Fingers — Ymir's sorrowful sorcery crafted in memory of his beloved child Yuri, taken before his time.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Cherishing_Fingers",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e8/ER_Icon_Spell_Cherishing_Fingers.png/revision/latest?cb=20240624170524",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "shaman_village_grandmother": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/shaman_village_grandmother.webp",
+          "alt": "The petrified wooden Grandmother fused inside an ancient tree in Shaman Village",
+          "caption": "The Grandmother of Shaman Village — silent matriarch merged into the village tree, where Marika left her Golden Braid.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Grandmother",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ab/ER_Object_Grandmother.png/revision/latest?cb=20240824200841",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 369,
+          "height": 369
+        }
+      ]
+    },
+    "gravebirds_of_charo": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/gravebirds_of_charo.webp",
+          "alt": "A verdigris stone Gravebird perched with outstretched wings over Charo's Hidden Grave",
+          "caption": "Gravebird — ancient stone avian golem sculpted as a tireless sentinel of spiritgraves across the Realm of Shadow.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gravebird",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/68/ER_Enemy_Gravebird.png/revision/latest?cb=20240822043444",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "horned_and_divine_bird_warriors": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/horned_warrior.webp",
+          "alt": "A towering Horned Warrior of Belurat clad in tarnished gold armor crowned with tangled horns",
+          "caption": "Horned Warrior — ascetic tower sentinel of Belurat and Enir-Ilim channeling celestial invocation through horn crowns.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Horned_Warrior",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7b/ER_Render_Horned_Warrior01.png/revision/latest?cb=20251223001306",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 820,
+          "label": "Horned Warrior"
+        },
+        {
+          "file": "assets/img/characters/royals/divine_beast_warrior.webp",
+          "alt": "A Divine Beast Warrior wearing the lion-visaged Divine Beast Helm atop Enir-Ilim",
+          "caption": "Divine Beast Warrior — chosen sculpted keeper channeling frost, storm, and lightning upon the upper stairs of Enir-Ilim.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Divine_Beast_Warrior",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e1/ER_Render_Divine_Beast_Warrior.png/revision/latest?cb=20251223001441",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 820,
+          "label": "Divine Beast Warrior"
+        }
+      ]
+    }
+  }
+}

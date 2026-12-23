@@ -1,0 +1,735 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Shadow — Gods, Vessels, Royal Consorts & Demigods",
+    "policy": "Authentic Elden Ring / Shadow of the Erdtree in-game screenshots, official FromSoftware/Bandai Namco renders/art, and canonical in-game relics/statues only. Zero AI-generated artwork or fan art."
+  },
+  "entries": {
+    "marika": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/marika_eternal.webp",
+          "alt": "Queen Marika the Eternal shattering the Elden Ring with her hammer",
+          "caption": "Queen Marika the Eternal in the opening chronicle, striking the Elden Ring at the heart of the Erdtree.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Queen_Marika_the_Eternal",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5b/Marika_the_Eternal_cutscene_art.webp/revision/latest?cb=20250801005909",
+          "kind": "official_art",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 644,
+          "label": "Shattering the Ring"
+        },
+        {
+          "file": "assets/img/characters/royals/marika_statue.webp",
+          "alt": "Weathered stone statue of Queen Marika the Eternal standing inside the Church of the Crusade",
+          "caption": "Headless effigy of Queen Marika the Eternal in the Realm of Shadow — sacred monument of the Golden Order's sovereign.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Queen_Marika_the_Eternal",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d6/Marika_Statue_Church_Crusade.jpg/revision/latest?cb=20250730130011",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Effigy of Marika"
+        }
+      ]
+    },
+    "radagon": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/radagon_order.webp",
+          "alt": "Radagon of the Golden Order holding Marika's Hammer with the Elden Ring burning inside his chest",
+          "caption": "Radagon of the Golden Order rising within the Erdtree, his fractured body illuminated by the Golden Order's lattice.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Radagon_of_the_Golden_Order",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8d/Radagon-of-the-golden-order-boss-elden-ring-wiki-guide.jpg/revision/latest?cb=20220301184412",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 724,
+          "height": 820,
+          "label": "Radagon of the Golden Order"
+        },
+        {
+          "file": "assets/img/characters/royals/radagon_statue.webp",
+          "alt": "Monumental stone statue of Radagon of the Golden Order in Leyndell",
+          "caption": "The sculpted statue of Radagon in Leyndell, Royal Capital, concealing his deepest secret beneath Regression.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Radagon_of_the_Golden_Order",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/67/ER_Radagon_Statue.png/revision/latest?cb=20230705171550",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 643,
+          "height": 820,
+          "label": "Statue of Radagon"
+        }
+      ]
+    },
+    "elden_beast": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/elden_beast_cosmic.webp",
+          "alt": "Elden Beast looming in the starry golden sea within the Erdtree",
+          "caption": "The Elden Beast, living incarnation of the concept of Order and vassal of the Greater Will.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Elden_Beast",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2a/Elden-beast-boss-elden-ring-wiki-guide.jpg/revision/latest?cb=20220302171816",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 555,
+          "label": "Incarnation of Order"
+        },
+        {
+          "file": "assets/img/characters/royals/elden_beast_blade.webp",
+          "alt": "Elden Beast manifesting its cosmic nervous system and golden starry silhouette",
+          "caption": "Translucent celestial form of the Elden Beast, wielding the Sacred Relic forged from its fallen vessel.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Elden_Beast",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2a/ER_Render_Elden_Beast02.png/revision/latest?cb=20260104050052",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 571,
+          "height": 820,
+          "label": "Celestial Sovereign"
+        }
+      ]
+    },
+    "metyr": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/metyr_mother.webp",
+          "alt": "Metyr, Mother of Fingers towering inside the Finger Ruins beneath Manus Metyr",
+          "caption": "Metyr, Mother of Fingers — the first shooting star to fall upon the Lands Between, abandoned by the Greater Will.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Metyr,_Mother_of_Fingers",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/10/ER_Boss_Metyr%2C_Mother_of_Fingers.png/revision/latest?cb=20240826000509",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Mother of Fingers"
+        },
+        {
+          "file": "assets/img/characters/royals/metyr_microcosm.webp",
+          "alt": "Metyr channeling a miniature black-hole microcosm beam of golden light",
+          "caption": "Metyr opening her wounded microcosm to unleash twin beams of celestial light in the subterranean Finger Ruins.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Metyr,_Mother_of_Fingers",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/12/ER_Boss_Metyr%2C_Mother_of_Fingers_black_hole_laser.png/revision/latest?cb=20240826000504",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461,
+          "label": "Microcosm"
+        }
+      ]
+    },
+    "gloam_eyed_queen": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/gloam_eyed_queen_sigil.webp",
+          "alt": "Godslayer Black Flame sigil representing the unseen Gloam-Eyed Queen",
+          "caption": "Represented by the Godslayer Black Flame Sigil — emblem of the unseen Empyrean who commanded the Godskin Apostles.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Gloam-Eyed_Queen",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/ce/ER_Spell_Sigil_Godslayer.png/revision/latest?cb=20231105145949",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 562,
+          "height": 562
+        }
+      ]
+    },
+    "two_fingers": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/two_fingers.webp",
+          "alt": "The Two Fingers poised inside the inner chamber of Roundtable Hold",
+          "caption": "The Two Fingers of Roundtable Hold, silent envoys interpreting the will of the Greater Will through ciphers of light.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Two_Fingers",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/02/ER_Roundtable_Hold_Two_Fingers.png/revision/latest?cb=20230612201104",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "three_fingers": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/three_fingers.webp",
+          "alt": "The charred, smoldering Three Fingers inside the Frenzied Flame Proscription",
+          "caption": "The Three Fingers sealed beneath Leyndell, waiting to brand a new Lord of Frenzied Flame with yellow chaos.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Three_Fingers",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7d/Three_Fingers.webp/revision/latest?cb=20230913234550",
+          "kind": "screenshot",
+          "position": "58% 42%",
+          "width": 820,
+          "height": 410
+        }
+      ]
+    },
+    "godfrey": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/godfrey_elden_lord.webp",
+          "alt": "Godfrey, First Elden Lord wielding his great axe with Beast Regent Serosh upon his shoulder",
+          "caption": "Godfrey, First Elden Lord returning to Leyndell's Elden Throne as a Tarnished champion.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godfrey,_First_Elden_Lord",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f9/ER_Godfrey%2C_First_Elden_Lord.png/revision/latest?cb=20230704162405",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Godfrey, First Elden Lord"
+        },
+        {
+          "file": "assets/img/characters/royals/godfrey_hoarah_loux.webp",
+          "alt": "Hoarah Loux, Warrior drenched in blood after slaying Serosh to unleash his barehanded fury",
+          "caption": "Hoarah Loux, chieftain of the badlands, casting off lordly restraint to fight with savage martial might.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godfrey,_First_Elden_Lord",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0c/ER_Godfrey_Phase_2.png/revision/latest?cb=20230704162603",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Hoarah Loux, Warrior"
+        }
+      ]
+    },
+    "serosh": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/serosh.webp",
+          "alt": "Beast Regent Serosh, the spectral white-maned lion perched behind Godfrey's shoulder",
+          "caption": "Serosh, ancient Lord of Beasts, bound upon Godfrey's back to quell the warrior chieftain's ceaseless bloodlust.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Serosh",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8b/ER_Serosh_Profile_1.png/revision/latest?cb=20240223003731",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "rennala": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/rennala_phase1.webp",
+          "alt": "Rennala, Queen of the Full Moon cradling the golden Amber Egg in the Grand Library",
+          "caption": "Rennala of the Carian Royal Family, lost in sorrowful rebirth rites inside Raya Lucaria's Grand Library.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rennala,_Queen_of_the_Full_Moon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4b/ER_Rennala_Phase_1.png/revision/latest?cb=20230620201159",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Queen of the Full Moon"
+        },
+        {
+          "file": "assets/img/characters/royals/rennala_phase2.webp",
+          "alt": "Rennala conjured in her prime beneath the radiant Full Moon over a mirror-still lake",
+          "caption": "The astral conjuration of Queen Rennala at the height of her lunar sorcery, woven by Ranni to guard her mother.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rennala,_Queen_of_the_Full_Moon",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/82/ER_Rennala_Phase_2.png/revision/latest?cb=20230627195938",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Full Moon Illusion"
+        }
+      ]
+    },
+    "eiglay": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/eiglay_serpent.webp",
+          "alt": "Eiglay, the colossal God-Devouring Serpent coiling in Mt. Gelmir's volcanic cavern",
+          "caption": "Eiglay, the immortal God-Devouring Serpent worshipped at Mt. Gelmir before devouring Praetor Rykard.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/God-Devouring_Serpent",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/26/ER_God-Devouring_Serpent.png/revision/latest?cb=20230622193830",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 461,
+          "label": "God-Devouring Serpent"
+        },
+        {
+          "file": "assets/img/characters/royals/eiglay_temple.webp",
+          "alt": "The shed molted serpent skin draped across the altar of the Temple of Eiglay",
+          "caption": "Eiglay's colossal shed skin venerated inside Volcano Manor's Temple of Eiglay.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Temple_of_Eiglay",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8e/ER_Site_of_Grace_Temple_of_Eiglay.png/revision/latest?cb=20230710180944",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Temple of Eiglay"
+        }
+      ]
+    },
+    "godwyn": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/godwyn_assassination.webp",
+          "alt": "Black Knife Assassins carving the Cursemark of Death into Godwyn the Golden on the Night of the Black Knives",
+          "caption": "Godwyn the Golden struck down by Black Knife Assassins on the Night of the Black Knives — first demigod to perish in soul.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godwyn_the_Golden",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a0/Godwyn%27s_assassination.jpg/revision/latest?cb=20221229204548",
+          "kind": "official_art",
+          "position": "55% 25%",
+          "width": 820,
+          "height": 462,
+          "label": "Night of the Black Knives"
+        },
+        {
+          "file": "assets/img/characters/royals/godwyn_prince_of_death.webp",
+          "alt": "Official FromSoftware concept art of Godwyn's mutated corpse sprawling as the Prince of Death beneath Deeproot Depths",
+          "caption": "Godwyn's soulless, deathroot-twisted body sprawling beneath the Erdtree's roots as the Prince of Death.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godwyn_the_Golden",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0f/ER_Concept_Art_Godwyn.jpg/revision/latest?cb=20251230024910",
+          "kind": "official_art",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 486,
+          "label": "Prince of Death"
+        }
+      ]
+    },
+    "morgott": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/morgott_margit.webp",
+          "alt": "Margit, the Fell Omen descending onto the bridge of Stormveil Castle",
+          "caption": "Margit, the Fell Omen — Morgott's projected guise hunting ambitious Tarnished before Stormveil's gates.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Margit,_the_Fell_Omen",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d0/ER_Margit_Boss.png/revision/latest?cb=20230627194208",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Margit, the Fell Omen"
+        },
+        {
+          "file": "assets/img/characters/royals/morgott_king.webp",
+          "alt": "Morgott, the Omen King standing resolute before the Elden Throne of Leyndell",
+          "caption": "Morgott, the Veiled Monarch and Last of All Kings, defending the Erdtree despite his cursed Omen blood.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Morgott,_the_Omen_King",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/51/Morgott.jpg/revision/latest?cb=20220725162919",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 702,
+          "label": "Morgott, the Omen King"
+        }
+      ]
+    },
+    "mohg": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/mohg_phase1.webp",
+          "alt": "Mohg, Lord of Blood gripping his sacred spear beneath the dynasty's bloodstained altar",
+          "caption": "Mohg, Lord of Blood — Omen demigod who communed with the Formless Mother to found the Mohgwyn Dynasty.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mohg,_Lord_of_Blood",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/83/Mohg.jpg/revision/latest?cb=20220310114653",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 706,
+          "label": "Mohg, Lord of Blood"
+        },
+        {
+          "file": "assets/img/characters/royals/mohg_phase2.webp",
+          "alt": "Mohg spreading massive black Omen wings wreathed in cursed bloodflame",
+          "caption": "Mohg's winged ascension after his Nihil blood-curse ritual, channeling the Formless Mother's burning blood.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Mohg,_Lord_of_Blood",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fb/ER_Mohg_Phase_2.png/revision/latest?cb=20230625151152",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461,
+          "label": "Winged Ascension"
+        }
+      ]
+    },
+    "godrick": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/godrick_phase1.webp",
+          "alt": "Godrick the Grafted hoisting his golden axe amid a tangle of grafted limbs in Stormveil",
+          "caption": "Godrick the Grafted, runt of the Golden Lineage, desperately grafting warriors' limbs onto himself.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godrick_the_Grafted",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/43/ER_Godrick_the_Grafted.jpg/revision/latest?cb=20220417190541",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Godrick the Grafted"
+        },
+        {
+          "file": "assets/img/characters/royals/godrick_phase2.webp",
+          "alt": "Godrick the Grafted roaring with a fire-breathing dragon head grafted to his severed arm",
+          "caption": "Godrick's second phase after grafting the Stormveil dragon's head onto his arm: 'Forefathers, one and all... Bear witness!'",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godrick_the_Grafted",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7f/ER_Godrick_Phase_2.png/revision/latest?cb=20230627183517",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461,
+          "label": "Dragon-Grafted"
+        }
+      ]
+    },
+    "godefroy": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/godefroy.webp",
+          "alt": "Godefroy the Grafted wielding his greataxe within the Golden Lineage Evergaol",
+          "caption": "Godefroy the Grafted, Golden Lineage rebel captured during the First Defense of Leyndell by Ancient Dragon Knight Kristoff.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Godefroy_the_Grafted",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b8/ER_Godefroy_the_Grafted.png/revision/latest?cb=20230217230200",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "rykard": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/rykard_serpent.webp",
+          "alt": "The God-Devouring Serpent rearing its cavernous jaws in Volcano Manor's audience chamber",
+          "caption": "Phase one of the Volcano Manor audience: the immortal serpent bearing Praetor Rykard within its coils.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/God-Devouring_Serpent",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fd/Eldenringgoddevserpent.jpg/revision/latest?cb=20220513005857",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 549,
+          "label": "God-Devouring Serpent"
+        },
+        {
+          "file": "assets/img/characters/royals/rykard_blasphemy.webp",
+          "alt": "Praetor Rykard's pale bearded face awakening beneath the serpent's scales as Lord of Blasphemy",
+          "caption": "Praetor Rykard awakening inside the God-Devouring Serpent's flesh as Lord of Blasphemy: 'Join the Serpent King, as family...'",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Rykard,_Lord_of_Blasphemy",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e5/Eldenringrykardcutscene1.jpg/revision/latest?cb=20220414211013",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 460,
+          "label": "Lord of Blasphemy"
+        }
+      ]
+    },
+    "ranni": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/ranni_witch.webp",
+          "alt": "Lunar Princess Ranni seated in her four-armed porcelain doll body with her spectral twin visage",
+          "caption": "Lunar Princess Ranni the Witch, Empyrean who slew her own flesh to defy the Two Fingers.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ranni_the_Witch",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/77/ER_snow_witch.png/revision/latest?cb=20220204232337",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Ranni the Witch"
+        },
+        {
+          "file": "assets/img/characters/royals/ranni_stars.webp",
+          "alt": "Lunar Princess Ranni standing before the vast luminous Dark Moon in the Age of Stars ending",
+          "caption": "Ranni ushering in her thousand-year voyage of wisdom, doubt, and chill night beneath the Dark Moon.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Ranni_the_Witch",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d9/ER.Ranni_AotS_cutscene_7.jpg/revision/latest?cb=20231008181011",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Age of Stars"
+        }
+      ]
+    },
+    "radahn": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/radahn_starscourge.webp",
+          "alt": "Starscourge Radahn towering above Caelid's Wailing Dunes with twin gravity greatswords",
+          "caption": "General Radahn, Conqueror of the Stars, reduced by Malenia's scarlet rot to a howling titan in Caelid.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Starscourge_Radahn",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/68/ER_Starscourge_Radahn.png/revision/latest?cb=20230621193533",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Starscourge Radahn"
+        },
+        {
+          "file": "assets/img/characters/royals/radahn_promised_consort.webp",
+          "alt": "Promised Consort Radahn in his youthful golden-lion armor at the Gate of Divinity",
+          "caption": "Radahn resurrected as Miquella's Promised Consort atop the divine stairs of Enir-Ilim.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Starscourge_Radahn",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f0/Promised_Consort_Radahn_CloseUp.jpg/revision/latest?cb=20240723015511",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Promised Consort Radahn"
+        }
+      ]
+    },
+    "malenia": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/malenia_blade.webp",
+          "alt": "Malenia, Blade of Miquella in her winged golden valkyrie helm and unalloyed prosthetic arm",
+          "caption": "Malenia, Blade of Miquella — undefeated Empyrean swordswoman awaiting her brother's return at the Haligtree roots.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Malenia,_Blade_of_Miquella",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/54/Elden_Ring_Screenshot_07.jpg/revision/latest?cb=20210120142808",
+          "kind": "official_art",
+          "position": "86% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Blade of Miquella"
+        },
+        {
+          "file": "assets/img/characters/royals/malenia_goddess.webp",
+          "alt": "Malenia blooming into the Goddess of Rot with radiant wings of scarlet butterflies",
+          "caption": "Malenia ascending as the Goddess of Rot amidst her Scarlet Aeonia bloom.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Malenia,_Blade_of_Miquella",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6b/ER_Malenia_Phase_2.png/revision/latest?cb=20230626210543",
+          "kind": "screenshot",
+          "position": "78% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Goddess of Rot"
+        }
+      ]
+    },
+    "miquella": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/miquella_ascended.webp",
+          "alt": "Miquella the Kind ascending in radiant golden light with braided hair and four ethereal arms",
+          "caption": "Miquella the Kind returning through the Gate of Divinity as a newly ascended god of compassion.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/File:Miquella_Appearance_Profile.jpg",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/79/Miquella_Appearance_Profile.jpg/revision/latest?cb=20240710140806",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820,
+          "label": "Miquella the Kind"
+        },
+        {
+          "file": "assets/img/characters/royals/miquella_cocoon.webp",
+          "alt": "Miquella's withered arm hanging from the cracked Haligtree cocoon in Mohgwyn Palace",
+          "caption": "Miquella's abandoned mortal cocoon within Mohgwyn Palace — the gateway into the Realm of Shadow.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/File:Miquella-lore-npc-elden-ring-wiki.jpg",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5a/Miquella-lore-npc-elden-ring-wiki.jpg/revision/latest?cb=20220322120412",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 794,
+          "height": 820,
+          "label": "Cocoon of the Empyrean"
+        }
+      ]
+    },
+    "st_trina": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/st_trina.webp",
+          "alt": "St. Trina blooming as a serene purple velvet-lily figure in the Garden of Deep Purple",
+          "caption": "St. Trina — Miquella's discarded other half and love, resting at the bottom of the Stone Coffin Fissure.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/St._Trina",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/03/ER_NPC_St._Trina.png/revision/latest?cb=20240701161431",
+          "kind": "screenshot",
+          "position": "72% 25%",
+          "width": 819,
+          "height": 820
+        }
+      ]
+    },
+    "messmer": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/messmer_impaler.webp",
+          "alt": "Messmer the Impaler wielding his crimson flame spear beside his winged serpents",
+          "caption": "Messmer the Impaler, Marika's hidden firstborn son consigned to wage an endless crusade in the Realm of Shadow.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Messmer_the_Impaler",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/10/Messmer_Phase_1.webp/revision/latest?cb=20240820061413",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Messmer the Impaler"
+        },
+        {
+          "file": "assets/img/characters/royals/messmer_base_serpent.webp",
+          "alt": "Base Serpent Messmer unleashed after crushing Marika's golden seal of grace from his eye",
+          "caption": "Base Serpent Messmer, surrendering to the abyssal serpent long sealed behind his mother's Soreseal.",
+          "game": "Shadow of the Erdtree",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Messmer_the_Impaler",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c2/Messmer_Phase_2.webp/revision/latest?cb=20240820061626",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461,
+          "label": "Base Serpent Messmer"
+        }
+      ]
+    },
+    "melina": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/melina_maiden.webp",
+          "alt": "Melina revealing her tattooed closed left eye beside a Site of Grace",
+          "caption": "Melina, the burned and bodiless maiden who offers the Tarnished an accord to reach the foot of the Erdtree.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Melina",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/49/ER_Melina_intro_2.png/revision/latest?cb=20240119170341",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Kindling Maiden"
+        },
+        {
+          "file": "assets/img/characters/royals/melina_frenzied.webp",
+          "alt": "Melina standing in her dark hooded traveler's cloak beneath the night sky of the Lands Between",
+          "caption": "Melina veiled in her dark traveler's cloak, quietly guiding the Tarnished toward the Foot of the Erdtree.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Melina",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/07/ER_melina_hood.jpg/revision/latest?cb=20220204232326",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Cloaked Maiden"
+        }
+      ]
+    },
+    "fell_twins": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/fell_twins_axe.webp",
+          "alt": "The axe-wielding Fell Twin emerging from pitch-black mist on the Divine Tower bridge",
+          "caption": "The axe-bearing Omen of the Fell Twins guarding the shrouded bridge to the Divine Tower of East Altus.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fell_Twins",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4d/ER_Fell_Twin_w_Axe.jpg/revision/latest?cb=20230322012336",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 576,
+          "height": 820,
+          "label": "Fell Twin (Axe)"
+        },
+        {
+          "file": "assets/img/characters/royals/fell_twins_cleaver.webp",
+          "alt": "The cleaver-wielding Fell Twin conjuring cursed wraiths in the dark bridge ambush",
+          "caption": "The cleaver-bearing Omen of the Fell Twins, twin guardian bound to the shared tower of Morgott and Mohg.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Fell_Twins",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c5/ER_Fell_Twin_w_Cleaver.jpg/revision/latest?cb=20230322012552",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 778,
+          "height": 820,
+          "label": "Fell Twin (Cleaver)"
+        }
+      ]
+    },
+    "godwyns_wet_nurse": {
+      "images": [
+        {
+          "file": "assets/img/characters/royals/godwyns_wet_nurse.webp",
+          "alt": "Godwyn's Wet Nurse, the Finger Reader Crone mourning beside the roots of Deeproot Depths",
+          "caption": "The Finger Reader Crone in Deeproot Depths who once nursed Godwyn the Golden and laments his soulless half-death.",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Wiki (Fandom)",
+          "source_url": "https://eldenring.fandom.com/wiki/Finger_Reader_Crone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cb/ER_NPC_Closeup_Finger_Reader_Crone_%28Deeproot_Depths%29.png/revision/latest?cb=20230723090110",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 500,
+          "height": 500
+        }
+      ]
+    }
+  }
+}

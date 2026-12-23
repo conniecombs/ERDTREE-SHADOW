@@ -1,0 +1,602 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Land of Shadow — Quest NPCs & Wanderers",
+    "policy": "Authentic Elden Ring in-game screenshots, official FromSoftware/Bandai Namco renders/concept art, and canonical Spirit Ash / relic emblems only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "kenneth_haight": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/kenneth_haight.webp",
+          "alt": "Kenneth Haight standing atop the ruined arch in Limgrave",
+          "caption": "Kenneth Haight — Mistwood Outskirts, Limgrave",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Kenneth_Haight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1e/ER_NPC_Kenneth_%28Mistwood_Outskirts%29_%289.16%29.png/revision/latest?cb=20230510053920",
+          "kind": "screenshot",
+          "position": "50% 4%",
+          "width": 461,
+          "height": 820
+        }
+      ]
+    },
+    "gatekeeper_gostoc": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/gatekeeper_gostoc.webp",
+          "alt": "Gatekeeper Gostoc lurking inside the dark archway of Stormveil Castle",
+          "caption": "Gatekeeper Gostoc — Stormveil Castle Gateside Chamber",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Gatekeeper_Gostoc",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5b/ER_NPC_Gostoc_%28Gateside_Chamber%29_%289.16%29.png/revision/latest?cb=20230713022451",
+          "kind": "screenshot",
+          "position": "50% 2%",
+          "width": 461,
+          "height": 820
+        }
+      ]
+    },
+    "merchant_kale": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/merchant_kale_1.webp",
+          "alt": "Merchant Kalé seated by his campfire at the Church of Elleh",
+          "caption": "Merchant Kalé — Church of Elleh, Limgrave",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Merchant_Kal%C3%A9",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cf/ER_NPC_Closeup_Kal%C3%A9.png/revision/latest?cb=20230712225834",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 500,
+          "height": 500,
+          "label": "Church of Elleh"
+        },
+        {
+          "file": "assets/img/characters/world/merchant_kale_2.webp",
+          "alt": "Merchant Kalé sitting with his wares beside a glowing campfire in the Church of Elleh",
+          "caption": "Merchant Kalé Beside His Campfire — Church of Elleh, Limgrave",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Merchant_Kal%C3%A9",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/47/ER_NPC_Kal%C3%A9_%2816.9%29.png/revision/latest?cb=20230510053655",
+          "kind": "screenshot",
+          "position": "74% 48%",
+          "width": 820,
+          "height": 461,
+          "label": "Campfire at Elleh"
+        }
+      ]
+    },
+    "boc_the_seamster": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/boc_the_seamster_1.webp",
+          "alt": "Boc the Seamster crouching in his tunic in Limgrave",
+          "caption": "Boc the Seamster — Loyal Demi-Human Tailor",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Boc_the_Seamster",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2b/Eldenringbocseamster.jpg/revision/latest?cb=20220416040504",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 497,
+          "height": 436,
+          "label": "Demi-Human Seamster"
+        },
+        {
+          "file": "assets/img/characters/world/boc_the_seamster_2.webp",
+          "alt": "Boc the Seamster after rebirth through Rennala's Great Rune of the Unborn",
+          "caption": "Boc the Seamster — Reborn as a Human at Raya Lucaria Grand Library",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Boc_the_Seamster",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/8a/BocReborn.webp/revision/latest?cb=20260323193652",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 676,
+          "height": 367,
+          "label": "Reborn Form"
+        }
+      ]
+    },
+    "irina_of_morne": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/irina_of_morne.webp",
+          "alt": "Irina of Morne seated beside the road on the Weeping Peninsula",
+          "caption": "Irina of Morne — Bridge of Sacrifice, Weeping Peninsula",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Irina_of_Morne",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/bc/ER_NPC_Irina_%289.16%29.png/revision/latest?cb=20230510055501",
+          "kind": "screenshot",
+          "position": "50% 4%",
+          "width": 461,
+          "height": 820
+        }
+      ]
+    },
+    "edgar_the_revenger": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/edgar_the_revenger_1.webp",
+          "alt": "Castellan Edgar seated atop the ramparts of Castle Morne",
+          "caption": "Castellan Edgar — Ramparts of Castle Morne",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Castellan_Edgar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fd/ER_NPC_Edgar_%28Castle_Morne%29_%289.16%29.png/revision/latest?cb=20230510055445",
+          "kind": "screenshot",
+          "position": "50% 10%",
+          "width": 461,
+          "height": 820,
+          "label": "Castle Morne"
+        },
+        {
+          "file": "assets/img/characters/world/edgar_the_revenger_2.webp",
+          "alt": "Edgar the Revenger invading in madness at the Revenger's Shack",
+          "caption": "Edgar the Revenger — Invader at the Revenger's Shack, Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Castellan_Edgar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7a/ER_Edgar_the_Revenger.png/revision/latest?cb=20240213204108",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 818,
+          "label": "Edgar the Revenger"
+        }
+      ]
+    },
+    "latenna_the_albinauric": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/latenna_the_albinauric_1.webp",
+          "alt": "Latenna the Albinauric mourning beside her direwolf Lobo",
+          "caption": "Latenna the Albinauric — Slumbering Wolf's Shack, Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Latenna_the_Albinauric",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4a/ER_NPC_Closeup_Latenna.png/revision/latest?cb=20230712224552",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 500,
+          "height": 500,
+          "label": "Slumbering Wolf's Shack"
+        },
+        {
+          "file": "assets/img/characters/world/latenna_the_albinauric_2.webp",
+          "alt": "Latenna the Albinauric seated beside her slain wolf companion Lobo",
+          "caption": "Latenna the Albinauric Beside Direwolf Lobo — Slumbering Wolf's Shack",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Latenna_the_Albinauric",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4c/Eldenringlatennanpc.jpg/revision/latest?cb=20220406172302",
+          "kind": "screenshot",
+          "position": "55% 22%",
+          "width": 512,
+          "height": 377,
+          "label": "With Direwolf Lobo"
+        }
+      ]
+    },
+    "old_albus": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/old_albus.webp",
+          "alt": "Old Albus hiding beneath the cliff in the Village of the Albinaurics",
+          "caption": "Old Albus — Village of the Albinaurics, Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Old_Albus",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/47/ER_NPC_Albus_%281.1%29.png/revision/latest?cb=20230713021127",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "hyetta": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/hyetta.webp",
+          "alt": "Hyetta standing blindfolded at the Lake-Facing Cliffs in Liurnia",
+          "caption": "Lightseeker Hyetta — Lake-Facing Cliffs, Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Lightseeker_Hyetta",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c8/ER_NPC_Hyetta_%28Lake-Facing_Cliffs%29_%281.1%29.png/revision/latest?cb=20230510180454",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "shabriri": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/shabriri.webp",
+          "alt": "Shabriri inhabiting Yura's body at the Zamor Ruins Site of Grace",
+          "caption": "Shabriri — Zamor Ruins, Mountaintops of the Giants",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Shabriri",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/09/ER_NPC_Shabriri_%28Zamor_Ruins%29_%289.16%29.png/revision/latest?cb=20230510054345",
+          "kind": "screenshot",
+          "position": "50% 4%",
+          "width": 461,
+          "height": 820
+        }
+      ]
+    },
+    "bloody_finger_hunter_yura": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/bloody_finger_hunter_yura_1.webp",
+          "alt": "Bloody Finger Hunter Yura wearing his Iron Kasa under the ruins in Limgrave",
+          "caption": "Bloody Finger Hunter Yura — Limgrave Camp",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloody_Finger_Hunter_Yura",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e2/ER_NPC_Yura_%28Agheel_Lake_South%29_%289.16%29.png/revision/latest?cb=20230510053758",
+          "kind": "screenshot",
+          "position": "50% 4%",
+          "width": 461,
+          "height": 820,
+          "label": "Agheel Lake South"
+        },
+        {
+          "file": "assets/img/characters/world/bloody_finger_hunter_yura_2.webp",
+          "alt": "Official FromSoftware concept art of Yura in his Ronin armor and Iron Kasa",
+          "caption": "Bloody Finger Hunter Yura — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloody_Finger_Hunter_Yura",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/07/ER_Concept_Art_Yura.jpg/revision/latest?cb=20240819025716",
+          "kind": "official_art",
+          "position": "50% 4%",
+          "width": 467,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "millicent": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/millicent_1.webp",
+          "alt": "Millicent afflicted by Scarlet Rot in the Church of the Plague",
+          "caption": "Millicent — Church of the Plague, Caelid",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Millicent",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4a/ER_NPC_Millicent_%28Church_of_the_Plague%29_%281.1%29.png/revision/latest?cb=20230713021530",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 800,
+          "height": 800,
+          "label": "Church of the Plague"
+        },
+        {
+          "file": "assets/img/characters/world/millicent_2.webp",
+          "alt": "Millicent lunging with her golden Valkyrie's Prosthesis and curved sword",
+          "caption": "Millicent — Bearing the Valkyrie's Prosthesis and Shamshir",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Millicent",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/aa/ER_Millicent_Charge.png/revision/latest?cb=20240208031417",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 799,
+          "height": 820,
+          "label": "Valkyrie's Prosthesis"
+        }
+      ]
+    },
+    "sage_gowry": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/sage_gowry.webp",
+          "alt": "Sage Gowry seated inside his shack outside Sellia, Town of Sorcery",
+          "caption": "Sage Gowry — Gowry's Shack, Sellia Outskirts",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Sage_Gowry",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d7/ER_NPC_Closeup_Gowry.png/revision/latest?cb=20230710220216",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 500,
+          "height": 500
+        }
+      ]
+    },
+    "alexander": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/alexander_1.webp",
+          "alt": "Iron Fist Alexander the Warrior Jar on Stormhill in Limgrave",
+          "caption": "Iron Fist Alexander — Stuck in the Earth on Stormhill",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Alexander,_Warrior_Jar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fa/ER_NPC_Alexander_%28Stormhill%29_%281.1%29.png/revision/latest?cb=20230710221001",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 820,
+          "label": "Stormhill"
+        },
+        {
+          "file": "assets/img/characters/world/alexander_2.webp",
+          "alt": "Iron Fist Alexander standing tall with crossed arms in the Lands Between",
+          "caption": "Iron Fist Alexander — Crossing the Lands Between",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Alexander,_Warrior_Jar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b8/Eldenringalexander.jpg/revision/latest?cb=20220407223854",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 743,
+          "label": "Warrior Jar"
+        }
+      ]
+    },
+    "jar_bairn": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/jar_bairn.webp",
+          "alt": "Jar-Bairn seated peacefully on the porch in Jarburg",
+          "caption": "Jar-Bairn — Village of Jarburg, Eastern Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Jar-Bairn",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0f/ER_NPC_Jar-Bairn_%281.1%29.png/revision/latest?cb=20230510180516",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "rya_zorayas": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/rya_zorayas_1.webp",
+          "alt": "Rya the Scout standing in human disguise in Liurnia of the Lakes",
+          "caption": "Rya the Scout — Liurnia of the Lakes Pavilion",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Rya_the_Scout",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/f3/ER_NPC_Rya_%28Liurnia%29_%289.16%29.png/revision/latest?cb=20230510054428",
+          "kind": "screenshot",
+          "position": "50% 3%",
+          "width": 461,
+          "height": 820,
+          "label": "Rya the Scout"
+        },
+        {
+          "file": "assets/img/characters/world/rya_zorayas_2.webp",
+          "alt": "Zorayas revealed in her true Man-Serpent form inside Volcano Manor",
+          "caption": "Zorayas in Her True Man-Serpent Form — Volcano Manor",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Rya_the_Scout",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1e/Eldenringzorayasnpc.jpg/revision/latest?cb=20220505184525",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 671,
+          "height": 634,
+          "label": "Zorayas (True Form)"
+        }
+      ]
+    },
+    "diallos_hoslow": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/diallos_hoslow.webp",
+          "alt": "Diallos Hoslow standing in the Roundtable Hold",
+          "caption": "Diallos Hoslow — Roundtable Hold",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Knight_Diallos",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_NPC_Diallos_%28Roundtable_Hold%29_%289.16%29.png/revision/latest?cb=20230510054238",
+          "kind": "screenshot",
+          "position": "50% 2%",
+          "width": 462,
+          "height": 820
+        }
+      ]
+    },
+    "patches": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/patches.webp",
+          "alt": "Patches squatting in his trademark pose inside Murkwater Cave",
+          "caption": "Patches the Untethered — Murkwater Cave, Limgrave",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Patches",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/5a/ER_NPC_Patches_%28Murkwater_Cave%29_%281.1%29.png/revision/latest?cb=20230510180537",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "blackguard_big_boggart": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/blackguard_big_boggart.webp",
+          "alt": "Blackguard Big Boggart wearing his iron mask at Boilprawn Shack",
+          "caption": "Blackguard Big Boggart — Boilprawn Shack, Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Blackguard_Big_Boggart",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6c/ER_NPC_Boggart_%281.1%29.png/revision/latest?cb=20230510180408",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "great_horned_tragoth": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/great_horned_tragoth_1.webp",
+          "alt": "In-game emblem of the horned Bull-Goat Helm worn by Great Horned Tragoth",
+          "caption": "Represented by Bull-Goat Helm",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Bull-Goat_Set",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b2/ER_Icon_Armor_Bull-Goat_Helm.png/revision/latest?cb=20220410225621",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Bull-Goat Helm"
+        },
+        {
+          "file": "assets/img/characters/world/great_horned_tragoth_2.webp",
+          "alt": "Unhelmed in-game character portrait of Great Horned Tragoth",
+          "caption": "Great Horned Tragoth — In-Game Character Face Model",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Great_Horned_Tragoth",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d9/TragothFace.png/revision/latest?cb=20240324025054",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 668,
+          "height": 820,
+          "label": "Character Portrait"
+        }
+      ]
+    },
+    "maleigh_marais": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/maleigh_marais.webp",
+          "alt": "Maleigh Marais wearing the Marais Mask and Robe west of the Shaded Castle",
+          "caption": "Maleigh Marais, Shaded Castle Castellan — Altus Plateau",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Maleigh_Marais,_Shaded_Castle_Castellan",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fb/MaleighEnemy.jpg/revision/latest?cb=20230620000816",
+          "kind": "screenshot",
+          "position": "50% 12%",
+          "width": 615,
+          "height": 820
+        }
+      ]
+    },
+    "the_great_jar": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/the_great_jar.webp",
+          "alt": "The colossal Great-Jar sitting silently before the Caelid Colosseum",
+          "caption": "The Great-Jar — Before the Caelid Colosseum",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Great_Jar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/19/ER_NPC_Great_Jar_%281.1%29.png/revision/latest?cb=20230510180441",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "asimi_silver_tear": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/asimi_silver_tear.webp",
+          "alt": "In-game model render of a Silver Tear representing cut companion Asimi",
+          "caption": "Asimi, Silver Tear — Sentient Silver Tear Model Render",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Asimi,_Silver_Tear",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fc/ER_Render_Silver_Tear.png/revision/latest?cb=20251224030727",
+          "kind": "official_art",
+          "position": "50% 24%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "monk_rhico": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/monk_rhico.webp",
+          "alt": "In-game restored appearance of Monk Rhico wearing the Ragged Set",
+          "caption": "Monk Rhico (Reeling Rico) — Restored Cut-Content Appearance",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Reeling_Rico",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d6/Rico_in_Ragged_Set.png/revision/latest?cb=20230502004141",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 304,
+          "height": 657
+        }
+      ]
+    },
+    "viscount_shanehaight": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/viscount_shanehaight.webp",
+          "alt": "In-game emblem of Erdtree's Favor representing cut Leyndell aristocrat Viscount Shanehaight",
+          "caption": "Represented by Erdtree's Favor",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Erdtree's_Favor",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/42/ER_Icon_Talisman_Erdtree%27s_Favor.png/revision/latest?cb=20220402044434",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "phillia_towering_sister": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/phillia_towering_sister.webp",
+          "alt": "Phillia, the towering slumbering Albinauric maiden enthroned in the Apostate Derelict",
+          "caption": "Phillia, Towering Little Sister — Apostate Derelict, Consecrated Snowfield",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Latenna_the_Albinauric",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1e/Eldenringlatennaend.jpg/revision/latest?cb=20220512233117",
+          "kind": "screenshot",
+          "position": "68% 20%",
+          "width": 820,
+          "height": 630
+        }
+      ]
+    },
+    "lanya_of_house_hoslow": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/lanya_of_house_hoslow.webp",
+          "alt": "Lanya of House Hoslow in Liurnia of the Lakes",
+          "caption": "Lanya, Servant of House Hoslow — Academy Gate Town, Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Lanya",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/52/ER_NPC_Lanya_%281.1%29.png/revision/latest?cb=20240524232145",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 493,
+          "height": 493
+        }
+      ]
+    }
+  }
+}

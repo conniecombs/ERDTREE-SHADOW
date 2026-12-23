@@ -1,0 +1,449 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Land of Shadow — Sorcerers & Carian Retainers",
+    "policy": "Authentic Elden Ring in-game screenshots, official FromSoftware/Bandai Namco renders/concept art, and canonical Spirit Ash / relic emblems only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "blaidd": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/blaidd_1.webp",
+          "alt": "Blaidd the Half-Wolf standing in armor among the Mistwood Ruins",
+          "caption": "Blaidd the Half-Wolf — Mistwood Ruins, Limgrave",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Blaidd_the_Half-Wolf",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/67/ER_NPC_Blaidd_%28Mistwood_Ruins%29_%289.16%29.png/revision/latest?cb=20230510053947",
+          "kind": "screenshot",
+          "position": "50% 6%",
+          "width": 461,
+          "height": 820,
+          "label": "Mistwood Ruins"
+        },
+        {
+          "file": "assets/img/characters/world/blaidd_2.webp",
+          "alt": "Official FromSoftware concept art of Blaidd the Half-Wolf with the Royal Greatsword",
+          "caption": "Blaidd the Half-Wolf — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Blaidd_the_Half-Wolf",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/be/ER_Concept_Art_Blaidd.jpg/revision/latest?cb=20240819025442",
+          "kind": "official_art",
+          "position": "50% 18%",
+          "width": 654,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "war_counselor_iji": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/war_counselor_iji.webp",
+          "alt": "War Counselor Iji forging weapons beside his anvil wearing his Mirrorhelm",
+          "caption": "War Counselor Iji — Road to the Manor, Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/War_Counselor_Iji",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/ef/ER_NPC_Iji_%281.1%29.png/revision/latest?cb=20230510180505",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "preceptor_seluvis": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/preceptor_seluvis.webp",
+          "alt": "Preceptor Seluvis standing in his broad-brimmed hat and masked Carian robe",
+          "caption": "Preceptor Seluvis — Seluvis's Rise, Three Sisters",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Preceptor_Seluvis",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/61/ER_NPC_Seluvis_%281.1%29.png/revision/latest?cb=20230510180612",
+          "kind": "screenshot",
+          "position": "50% 8%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "pidia": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/pidia.webp",
+          "alt": "Pidia, Carian Servant hunched amid puppet workshops above Caria Manor",
+          "caption": "Pidia, Carian Servant — Caria Manor Upper Balcony",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Pidia,_Carian_Servant",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d4/ER_NPC_Closeup_Pidia.png/revision/latest?cb=20230710220355",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 500,
+          "height": 500
+        }
+      ]
+    },
+    "royal_knight_loretta": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/royal_knight_loretta_1.webp",
+          "alt": "Royal Knight Loretta as a blue spectral projection drawing Loretta's Greatbow in Caria Manor",
+          "caption": "Royal Knight Loretta — Spectral Projection at Caria Manor",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Loretta",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b4/ER_Royal_Knight_Loretta_2.png/revision/latest?cb=20230531231214",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 600,
+          "height": 820,
+          "label": "Caria Manor Spirit"
+        },
+        {
+          "file": "assets/img/characters/world/royal_knight_loretta_2.webp",
+          "alt": "Loretta, Knight of the Haligtree in silver royal plate at Miquella's Haligtree",
+          "caption": "Loretta, Knight of the Haligtree — Haligtree Promenade",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Loretta",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/26/ER%2C_Knight_of_the_Haligtree_Loretta.png/revision/latest?cb=20230601003210",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 563,
+          "height": 820,
+          "label": "Knight of the Haligtree"
+        }
+      ]
+    },
+    "old_snow_witch": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/old_snow_witch.webp",
+          "alt": "In-game emblem of the Snow Witch Hat enshrined in Renna's Rise",
+          "caption": "Represented by Snow Witch Hat",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Snowy_Crone",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c1/ER_Icon_Armor_Snow_Witch_Hat.png/revision/latest?cb=20220410232852",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "moongrum_carian_knight": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/moongrum_carian_knight_1.webp",
+          "alt": "Official FromSoftware render of the Carian Knight panoply worn by Moongrum",
+          "caption": "Moongrum, Carian Knight — Official Carian Knight Armor Render",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Carian_Knights",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/46/ER_CNT_Character_Selection_Enchanted_Knight.png/revision/latest?cb=20231115034405",
+          "kind": "official_art",
+          "position": "50% 12%",
+          "width": 589,
+          "height": 820,
+          "label": "Carian Knight Panoply"
+        },
+        {
+          "file": "assets/img/characters/world/moongrum_carian_knight_2.webp",
+          "alt": "In-game emblem of the silver Carian Knight Helm worn by Moongrum",
+          "caption": "Represented by Carian Knight Helm",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Carian_Knight_Set",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/6f/ER_Icon_Armor_Carian_Knight_Helm.png/revision/latest?cb=20220410232804",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820,
+          "label": "Carian Knight Helm"
+        }
+      ]
+    },
+    "bols_carian_knight": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/bols_carian_knight.webp",
+          "alt": "Bols, the enchanted Carian troll knight inside the Cuckoo's Evergaol",
+          "caption": "Bols, Carian Knight — Cuckoo's Evergaol, Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Bols,_Carian_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/20/ER_Bols%2C_Carian_Knight.png/revision/latest?cb=20230606125545",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "preceptor_miriam": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/preceptor_miriam.webp",
+          "alt": "Official FromSoftware concept art of the Carian Study Hall Preceptor",
+          "caption": "Preceptor Miriam — Official Carian Preceptor Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Preceptor_Miriam",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/62/ER_Concept_Art_Preceptor.jpg/revision/latest?cb=20240819025634",
+          "kind": "official_art",
+          "position": "50% 10%",
+          "width": 563,
+          "height": 820
+        }
+      ]
+    },
+    "sorceress_sellen": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/sorceress_sellen_1.webp",
+          "alt": "Sorceress Sellen wearing the Witch's Glintstone Crown in Waypoint Ruins",
+          "caption": "Sorceress Sellen — Waypoint Ruins Cellar, Limgrave",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Sorceress_Sellen",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9b/ER_NPC_Sellen_%28Waypoint_Ruins%29_%289.16%29.png/revision/latest?cb=20230510053844",
+          "kind": "screenshot",
+          "position": "50% 2%",
+          "width": 461,
+          "height": 820,
+          "label": "Waypoint Ruins"
+        },
+        {
+          "file": "assets/img/characters/world/sorceress_sellen_2.webp",
+          "alt": "In-game model render of Sorceress Sellen transmuted into a floating Graven Mass",
+          "caption": "Sorceress Sellen — Transmuted into a School of Graven Mages",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Sorceress_Sellen",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/54/ER_Render_Sellen_Graven_Mass.png/revision/latest?cb=20251224033702",
+          "kind": "official_art",
+          "position": "50% 50%",
+          "width": 659,
+          "height": 659,
+          "label": "Graven Mass"
+        }
+      ]
+    },
+    "witch_hunter_jerren": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/witch_hunter_jerren_1.webp",
+          "alt": "Witch-Hunter Jerren in his jester-hooded Eccentric Armor at Redmane Castle",
+          "caption": "Witch-Hunter Jerren — Herald of the Radahn Festival, Redmane Castle",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Castellan_Jerren",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/66/ER_NPC_Jerren_%28Redmane_Castle%29_%289.16%29.png/revision/latest?cb=20230713023150",
+          "kind": "screenshot",
+          "position": "50% 3%",
+          "width": 461,
+          "height": 820,
+          "label": "Redmane Castle"
+        },
+        {
+          "file": "assets/img/characters/world/witch_hunter_jerren_2.webp",
+          "alt": "Official FromSoftware concept art of Witch-Hunter Jerren",
+          "caption": "Witch-Hunter Jerren — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Castellan_Jerren",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/76/ER_Concept_Art_Jerren.jpg/revision/latest?cb=20240819025600",
+          "kind": "official_art",
+          "position": "50% 3%",
+          "width": 544,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "sorcerer_thops": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/sorcerer_thops.webp",
+          "alt": "Sorcerer Thops seated patiently inside the Church of Irith",
+          "caption": "Sorcerer Thops — Church of Irith, Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Sorcerer_Thops",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/0e/ER_NPC_Closeup_Thops.png/revision/latest?cb=20230710220608",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 500,
+          "height": 500
+        }
+      ]
+    },
+    "primeval_sorcerer_azur": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/primeval_sorcerer_azur_1.webp",
+          "alt": "Primeval Sorcerer Azur crystallized in cerulean glintstone at Hermit Village",
+          "caption": "Primeval Sorcerer Azur — Crystallized Sage of Hermit Village",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Primeval_Sorcerer_Azur",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/3/33/ER_NPC_Azur_%289.16%29.png/revision/latest?cb=20230510054459",
+          "kind": "screenshot",
+          "position": "50% 2%",
+          "width": 461,
+          "height": 820,
+          "label": "Hermit Village"
+        },
+        {
+          "file": "assets/img/characters/world/primeval_sorcerer_azur_2.webp",
+          "alt": "In-game oil portrait of Karolos Conspectus founder Azur in Raya Lucaria Academy",
+          "caption": "Primeval Sorcerer Azur — Karolos Conspectus Oil Portrait in Raya Lucaria",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Primeval_Sorcerer_Azur",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/9c/ER_Academy_Portrait_Karolos.png/revision/latest?cb=20230510174733",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 528,
+          "height": 789,
+          "label": "Academy Portrait"
+        }
+      ]
+    },
+    "primeval_sorcerer_lusat": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/primeval_sorcerer_lusat_1.webp",
+          "alt": "Primeval Sorcerer Lusat crystallized with glowing glintstone clusters in Sellia Hideaway",
+          "caption": "Primeval Sorcerer Lusat — Sealed Behind Sellia Hideaway",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Primeval_Sorcerer_Lusat",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/9/93/ER_NPC_Lusat_%289.16%29.png/revision/latest?cb=20230510054509",
+          "kind": "screenshot",
+          "position": "50% 8%",
+          "width": 461,
+          "height": 820,
+          "label": "Sellia Hideaway"
+        },
+        {
+          "file": "assets/img/characters/world/primeval_sorcerer_lusat_2.webp",
+          "alt": "In-game oil portrait of Olivinus Conspectus founder Lusat in Raya Lucaria Academy",
+          "caption": "Primeval Sorcerer Lusat — Olivinus Conspectus Oil Portrait in Raya Lucaria",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Primeval_Sorcerer_Lusat",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a4/ER_Academy_Portrait_Olivinus.png/revision/latest?cb=20230510172212",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 481,
+          "height": 714,
+          "label": "Academy Portrait"
+        }
+      ]
+    },
+    "miriel_pastor_of_vows": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/miriel_pastor_of_vows.webp",
+          "alt": "Miriel, Pastor of Vows wearing his golden mitre inside the Church of Vows",
+          "caption": "Miriel, Pastor of Vows — Church of Vows, Eastern Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Miriel,_Pastor_of_Vows",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1e/ER_NPC_Miriel_%281.1%29.png/revision/latest?cb=20230510180527",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "battlemage_hugues": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/battlemage_hugues.webp",
+          "alt": "Battlemage Hugues wearing the Haima Glintstone Crown wielding his Stone Club",
+          "caption": "Battlemage Hugues — Sellia Evergaol, Caelid",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Battlemage",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/84/ER_Battlemage_Hugues.png/revision/latest?cb=20230522052906",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 631,
+          "height": 820
+        }
+      ]
+    },
+    "raya_lucaria_conspectus_sages": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/raya_lucaria_conspectus_sages_1.webp",
+          "alt": "Row of oil portraits depicting the Conspectus Founders in Raya Lucaria Debate Parlor",
+          "caption": "The Conspectus Founders — Oil Portraits of Raya Lucaria Academy",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Academy_of_Raya_Lucaria_Conspectuses",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/07/ER_Academy_Portraits.jpeg/revision/latest?cb=20230407214545",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 632,
+          "height": 820,
+          "label": "Debate Parlor Portraits"
+        },
+        {
+          "file": "assets/img/characters/world/raya_lucaria_conspectus_sages_2.webp",
+          "alt": "In-game oil painting texture of a Raya Lucaria Conspectus founder",
+          "caption": "Raya Lucaria Conspectus Founder — In-Game Academy Canvas",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Academy_of_Raya_Lucaria_Conspectuses",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/b8/Painting-AET250_431_a1.png/revision/latest?cb=20240314050728",
+          "kind": "official_art",
+          "position": "50% 25%",
+          "width": 316,
+          "height": 492,
+          "label": "Conspectus Painting"
+        }
+      ]
+    },
+    "knight_leontiel": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/knight_leontiel_1.webp",
+          "alt": "Official Elden Ring image of Knight Leontiel in her feathered hat and leather armor",
+          "caption": "Knight Leontiel — Elden Ring Tarnished Pack Panoply",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Knight_Leontiel",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4d/Knight_Leontiel.png/revision/latest?cb=20260829065922",
+          "kind": "official_art",
+          "position": "50% 20%",
+          "width": 245,
+          "height": 438,
+          "label": "Tarnished Pack Portrait"
+        },
+        {
+          "file": "assets/img/characters/world/knight_leontiel_2.webp",
+          "alt": "Official promotional screenshot of Knight Leontiel fighting in a courtyard",
+          "caption": "Knight Leontiel in Action — Elden Ring Tarnished Pack Promotional Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Elden_Ring:_Tarnished_Pack",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/d/d8/Tarnished_Pack_Promotional_2.png/revision/latest?cb=20261215204615",
+          "kind": "official_art",
+          "position": "32% 42%",
+          "width": 820,
+          "height": 461,
+          "label": "In-Game Action"
+        }
+      ]
+    }
+  }
+}

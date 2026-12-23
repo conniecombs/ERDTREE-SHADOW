@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "title": "The Codex of the Erdtree & Land of Shadow — Recusants, Bloody Fingers & Invaders",
+    "policy": "Authentic Elden Ring in-game screenshots, official FromSoftware/Bandai Namco renders/concept art, and canonical Spirit Ash / relic emblems only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "white_mask_varre": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/white_mask_varre_1.webp",
+          "alt": "White Mask Varré greeting the Tarnished at the First Step in Limgrave",
+          "caption": "White Mask Varré — The First Step, Limgrave",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/White_Mask_Varr%C3%A9",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e3/ER_NPC_Varre_%28First_Step%29_%289.16%29.png/revision/latest?cb=20230510053612",
+          "kind": "screenshot",
+          "position": "50% 2%",
+          "width": 461,
+          "height": 820,
+          "label": "The First Step"
+        },
+        {
+          "file": "assets/img/characters/world/white_mask_varre_2.webp",
+          "alt": "White Mask Varré in combat wielding Varré's Bouquet",
+          "caption": "White Mask Varré — Wielding Varré's Bouquet at Mohgwyn Palace",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/White_Mask_Varr%C3%A9",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7e/ER_Varre_invasion.png/revision/latest?cb=20240305215111",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 707,
+          "height": 707,
+          "label": "Mohgwyn Dynasty"
+        }
+      ]
+    },
+    "eleonora_violet_bloody_finger": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/eleonora_violet_bloody_finger.webp",
+          "alt": "Eleonora, Violet Bloody Finger in Drake Knight Armor wielding her bloodflame Poleblade",
+          "caption": "Eleonora, Violet Bloody Finger — Second Church of Marika, Altus Plateau",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Eleonora,_Violet_Bloody_Finger",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/56/Eldenringeleonorainvader.jpg/revision/latest?cb=20220504190502",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 670,
+          "height": 508
+        }
+      ]
+    },
+    "lady_tanith": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/lady_tanith.webp",
+          "alt": "Lady Tanith wearing her golden Consort's Mask inside Volcano Manor",
+          "caption": "Lady Tanith, Volcano Manor Proprietress — Mt. Gelmir",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Tanith,_Volcano_Manor_Proprietress",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fa/ER_NPC_Tanith_%28Volcano_Manor%29_%289.16%29.png/revision/latest?cb=20230713020613",
+          "kind": "screenshot",
+          "position": "50% 2%",
+          "width": 461,
+          "height": 820
+        }
+      ]
+    },
+    "knight_bernahl": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/knight_bernahl_1.webp",
+          "alt": "Knight Bernahl standing in Beast Champion Armor at Warmaster's Shack",
+          "caption": "Knight Bernahl — Warmaster's Shack, Stormhill",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Knight_Bernahl",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/c2/ER_NPC_Bernahl_%28Warmaster%27s_Shack%29_%289.16%29.png/revision/latest?cb=20230510054059",
+          "kind": "screenshot",
+          "position": "50% 2%",
+          "width": 461,
+          "height": 820,
+          "label": "Warmaster's Shack"
+        },
+        {
+          "file": "assets/img/characters/world/knight_bernahl_2.webp",
+          "alt": "Recusant Bernahl wearing his silver Beast Champion Helm and wielding Devourer's Scepter",
+          "caption": "Recusant Bernahl — Clad in Beast Champion Helm with Devourer's Scepter",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Knight_Bernahl",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/48/Eldenringrecusantbernahl2.jpg/revision/latest?cb=20220505134132",
+          "kind": "screenshot",
+          "position": "55% 18%",
+          "width": 808,
+          "height": 727,
+          "label": "Recusant Bernahl"
+        }
+      ]
+    },
+    "juno_hoslow": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/juno_hoslow.webp",
+          "alt": "Juno Hoslow clad in silver Hoslow Armor wielding twin Petal Whips",
+          "caption": "Juno Hoslow, Knight of Blood — Mountaintops of the Giants",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Juno_Hoslow,_Knight_of_Blood",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7e/ER_Juno_Hoslow%2C_Knight_of_Blood.png/revision/latest?cb=20230613203311",
+          "kind": "screenshot",
+          "position": "50% 6%",
+          "width": 418,
+          "height": 820
+        }
+      ]
+    },
+    "rileigh_the_idle": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/rileigh_the_idle.webp",
+          "alt": "Rileigh the Idle in Confessor cloak aiming Crepus's Black-Key Crossbow",
+          "caption": "Rileigh the Idle — Shaded Castle Valley, Altus Plateau",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Rileigh_the_Idle",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/8/86/ER_Rileigh_the_Idle.png/revision/latest?cb=20230613200456",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 525,
+          "height": 820
+        }
+      ]
+    },
+    "old_knight_istvan": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/old_knight_istvan.webp",
+          "alt": "Old Knight Istvan clad in Scaled Armor wielding a curved greatsword",
+          "caption": "Old Knight Istvan — Northern Stormhill, Limgrave",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Old_Knight_Istvan",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/02/ER_Old_Knight_Istvan.png/revision/latest?cb=20230613124552",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 485,
+          "height": 820
+        }
+      ]
+    },
+    "recusant_henricus": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/recusant_henricus.webp",
+          "alt": "Recusant Henricus invading with the Battle Hammer on Stormhill",
+          "caption": "Recusant Henricus — Limgrave Colosseum Approach",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Recusant_Henricus",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a2/ER_Henricus.png/revision/latest?cb=20240208032212",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 749,
+          "height": 781
+        }
+      ]
+    },
+    "inquisitor_ghiza": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/inquisitor_ghiza.webp",
+          "alt": "Inquisitor Ghiza wielding Ghiza's spinning serrated Wheel inside Volcano Manor",
+          "caption": "Inquisitor Ghiza — Volcano Manor Upper Hall",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Inquisitor_Ghiza",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/6/61/ER_Inquisitor_Ghiza.png/revision/latest?cb=20240208030915",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "anastasia_tarnished_eater": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/anastasia_tarnished_eater.webp",
+          "alt": "Anastasia, Tarnished-Eater disguised in Traveling Maiden attire with her Butchering Knife",
+          "caption": "Anastasia, Tarnished-Eater — Smoldering Church & Mt. Gelmir",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Anastasia,_Tarnished-Eater",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1b/Anastasia%2C_Tarnished_Eater.png/revision/latest?cb=20230412033938",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 819,
+          "height": 820
+        }
+      ]
+    },
+    "magnus_the_beast_claw": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/magnus_the_beast_claw.webp",
+          "alt": "Magnus the Beast Claw wielding the spiked Great Stars mace",
+          "caption": "Magnus the Beast Claw — Writheblood Ruins, Altus Plateau",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Magnus_the_Beast_Claw",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/c/cd/ER_Magnus_Beast_Claw.png/revision/latest?cb=20240208172354",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 362,
+          "height": 820
+        }
+      ]
+    },
+    "bloody_finger_nerijus": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/bloody_finger_nerijus.webp",
+          "alt": "Bloody Finger Nerijus brandishing the Reduvia dagger in Murkwater Ravine",
+          "caption": "Bloody Finger Nerijus — Murkwater Ravine, Limgrave",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloody_Finger_Nerijus",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/1e/ER_Nerijus.png/revision/latest?cb=20240208062215",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "ravenmount_assassin": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/ravenmount_assassin_1.webp",
+          "alt": "Bloody Finger Ravenmount Assassin clad in black feathers and Skeletal Mask",
+          "caption": "Bloody Finger Ravenmount Assassin — Main Academy Gate Bridge",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloody_Finger_Ravenmount_Assassin",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/e/e0/ER_Ranvenmount_Assassin.png/revision/latest?cb=20240212191156",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820,
+          "label": "Raya Lucaria Bridge"
+        },
+        {
+          "file": "assets/img/characters/world/ravenmount_assassin_2.webp",
+          "alt": "Official FromSoftware concept art of the Ravenmount Raptor Assassin",
+          "caption": "Raptor of Ravenmount — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Bloody_Finger_Ravenmount_Assassin",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/7d/ER_Concept_Art_Ravenmount.jpg/revision/latest?cb=20240819025653",
+          "kind": "official_art",
+          "position": "50% 18%",
+          "width": 558,
+          "height": 820,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "okina": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/okina.webp",
+          "alt": "Bloody Finger Okina wearing the fanged Okina Mask wielding Rivers of Blood",
+          "caption": "Bloody Finger Okina — Church of Repose, Mountaintops of the Giants",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Okina",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a6/Okina_Rivers_of_Blood.png/revision/latest?cb=20230412073735",
+          "kind": "screenshot",
+          "position": "18% 45%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "elemer_of_the_briar": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/elemer_of_the_briar_1.webp",
+          "alt": "Elemer of the Briar in thorn-wrapped iron armor wielding the Marais Executioner's Sword",
+          "caption": "Elemer of the Briar — Lord's Chamber of the Shaded Castle",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Elemer_of_the_Briar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/5/56/ER_Elemer_of_the_Briar_2.png/revision/latest?cb=20230529150902",
+          "kind": "screenshot",
+          "position": "56% 24%",
+          "width": 820,
+          "height": 461,
+          "label": "Shaded Castle"
+        },
+        {
+          "file": "assets/img/characters/world/elemer_of_the_briar_2.webp",
+          "alt": "Official FromSoftware concept art of Elemer of the Briar",
+          "caption": "Elemer of the Briar (Bell Bearing Hunter) — Official Concept Art",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Elemer_of_the_Briar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4b/ER_Concept_Art_Elemer.jpg/revision/latest?cb=20240819025520",
+          "kind": "official_art",
+          "position": "14% 20%",
+          "width": 820,
+          "height": 416,
+          "label": "Official Concept Art"
+        }
+      ]
+    },
+    "adan_thief_of_fire": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/adan_thief_of_fire.webp",
+          "alt": "Adan, Thief of Fire in Fire Monk Armor invoking the Flame of the Fell God",
+          "caption": "Adan, Thief of Fire — Malefactor's Evergaol, Southern Liurnia",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Adan,_Thief_of_Fire",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/4/4e/ER_Adan%2C_Thief_of_Fire.png/revision/latest?cb=20230605200321",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 518,
+          "height": 820
+        }
+      ]
+    },
+    "necromancer_garris": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/necromancer_garris.webp",
+          "alt": "Necromancer Garris cloaked in black wielding the Family Heads flail",
+          "caption": "Necromancer Garris — Sage's Cave, Altus Plateau",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Necromancer_Garris",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/19/ER_Necromancer_Garris.png/revision/latest?cb=20230605193600",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 535,
+          "height": 820
+        }
+      ]
+    },
+    "esgar_priest_of_blood": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/esgar_priest_of_blood.webp",
+          "alt": "Esgar, Priest of Blood in gold-trimmed Sanguine Noble vestments",
+          "caption": "Esgar, Priest of Blood — Leyndell Catacombs",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Esgar,_Priest_of_Blood",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/b/ba/ER_Esgar%2C_Priests_of_Blood.png/revision/latest?cb=20230605174912",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "redeemer_guilbert": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/redeemer_guilbert.webp",
+          "alt": "In-game emblem of the Redmane Knight Helm representing cut Redmane avenger Redeemer Guilbert",
+          "caption": "Represented by Redmane Knight Helm",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Redeemer_Guilbert",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/a/a0/ER_Icon_Armor_Redmane_Knight_Helm.png/revision/latest?cb=20220410233555",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "daedicar": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/daedicar.webp",
+          "alt": "In-game emblem of Daedicar's Woe depicting the flayed smiling face of Daedicar",
+          "caption": "Represented by Daedicar's Woe",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Daedicar",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/7/71/ER_Icon_Talisman_Daedicar%27s_Woe.png/revision/latest?cb=20220402025237",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "inaba_disciple_of_okina": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/inaba_disciple_of_okina.webp",
+          "alt": "Inaba, Disciple of Okina summoned in Spiritcaller Cave wearing White Reed Armor",
+          "caption": "Inaba, Disciple of Okina — Spiritcaller Cave, Mountaintops of the Giants",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Inaba,_Disciple_of_Okina",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/2/2c/ER_Enemy_Inaba.png/revision/latest?cb=20240208062646",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 817,
+          "height": 817
+        }
+      ]
+    },
+    "millicents_sisters": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/millicents_sisters_1.webp",
+          "alt": "Millicent's four sisters confronting Millicent in Elphael, Brace of the Haligtree",
+          "caption": "Millicent's Four Sisters — Mary, Maureen, Amy & Polyanna at Elphael",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Millicent's_Sisters",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/11/ER_Millicent%27s_Sisters.png/revision/latest?cb=20240219042306",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 571,
+          "label": "Elphael Rot Pond"
+        },
+        {
+          "file": "assets/img/characters/world/millicents_sisters_2.webp",
+          "alt": "Polyanna, youngest of Millicent's sisters, summoned in Caelid",
+          "caption": "Polyanna, Youngest Sister — Swamp of Aeonia Cooperator",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Millicent's_Sisters",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fc/ER_Co-operator_Polyanna.png/revision/latest?cb=20240208140649",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820,
+          "label": "Polyanna, Youngest Sister"
+        }
+      ]
+    },
+    "baleful_shadow": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/baleful_shadow.webp",
+          "alt": "The crimson-wreathed Baleful Shadow wielding a black-flamed Royal Greatsword",
+          "caption": "The Baleful Shadow — Nokstella Approach to the Lake of Rot",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Baleful_Shadow",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/1/17/ER_Enemy_Baleful_Shadow_2.png/revision/latest?cb=20240215000446",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "taniths_crucible_knight": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/taniths_crucible_knight.webp",
+          "alt": "Tanith's Crucible Knight standing guard in Volcano Manor",
+          "caption": "Tanith's Knight — Crucible Knight Sentinel of Volcano Manor",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Crucible_Knight",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/0/02/ER_Tanith%27s_Knight.jpg/revision/latest?cb=20230222135129",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 483,
+          "height": 820
+        }
+      ]
+    },
+    "nameless_white_masks": {
+      "images": [
+        {
+          "file": "assets/img/characters/world/nameless_white_masks.webp",
+          "alt": "A Nameless White Mask war surgeon stalking the blood marsh of Mohgwyn Palace",
+          "caption": "The Nameless White Masks — Mohgwyn Palace Blood Marsh",
+          "game": "Elden Ring",
+          "source_name": "Elden Ring Fandom Wiki",
+          "source_url": "https://eldenring.fandom.com/wiki/Nameless_White_Mask",
+          "original_url": "https://static.wikia.nocookie.net/eldenring/images/f/fc/ER_White_Mask_3.png/revision/latest?cb=20240305215246",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 428,
+          "height": 820
+        }
+      ]
+    }
+  }
+}
